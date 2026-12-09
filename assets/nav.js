@@ -95,8 +95,25 @@ if(typeof go === 'function'){
   go = function(v){ _goNav(v); markActiveNav(v); };
 }
 
+/* keep every panel inside the window. A closed panel is only hidden, so one
+   that runs past the right edge (For buyers, below ~1360px) still made the
+   whole page scroll sideways. Desktop only; the mobile tray has no panels. */
+function fitMegaPanels(){
+  const edge = document.documentElement.clientWidth - 12;
+  document.querySelectorAll('.mega-p').forEach(p => {
+    p.style.marginLeft = '';
+    if(isMobileNav()) return;
+    const r = p.getBoundingClientRect();
+    const over = r.right - edge;
+    if(over > 0) p.style.marginLeft = (-Math.min(over, Math.max(0, r.left - 12))) + 'px';
+  });
+}
+var MEGA_FIT_TIMER = null;
+window.addEventListener('resize', () => { clearTimeout(MEGA_FIT_TIMER); MEGA_FIT_TIMER = setTimeout(fitMegaPanels, 120); });
+
 window.addEventListener('load', () => {
   initMegaNav();
+  fitMegaPanels();
   markActiveNav(
     (typeof PATH_TO_VIEW !== 'undefined' &&
      PATH_TO_VIEW[location.pathname.replace(/\/+$/,'') || '/']) || 'home');

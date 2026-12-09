@@ -107,7 +107,7 @@ function renderPost_inner(){
       <div class="demo-pick">
         <span class="lb">Demo with:</span>
         ${Object.values(VITEMS).map(x=>
-          `<button class="${V.item===x.key?'on':''}" onclick="V.item='${x.key}';drawThumbs();renderPost()">${x.pick}</button>`).join('')}
+          `<button class="${V.item===x.key?'on':''}" onclick="V.item='${x.key}';P.photos=Math.max(P.photos||0,1);renderPost()">${x.pick}</button>`).join('')}
       </div>
       <div class="flow-actions">
         <button class="btn urgent sp" id="p-next" ${P.photos?'':'disabled'} onclick="P.step=1;renderPost()">Continue</button>
