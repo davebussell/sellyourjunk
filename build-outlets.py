@@ -34,6 +34,9 @@ CATS = ['furniture', 'appliance', 'electronics', 'clothing', 'kitchen', 'tools',
 # its own buys list names watches.
 GENERAL_CATS = [c for c in CATS if c != 'watches']
 WATCH = re.compile(r'\bwatch|rolex|omega|timepiece|\bmontres?\b', re.I)
+# Smartwatches are electronics, and the watches pages tell readers old ones are
+# rarely worth anything, so a phone shop buying Apple Watches is not a watch buyer.
+SMARTWATCH = re.compile(r'\b(?:apple|smart) ?watch(?:es)?\b', re.I)
 
 # Free text -> canonical. An organization gets every category it matches;
 # "kitchen cabinets" is legitimately both kitchen and building.
@@ -165,7 +168,7 @@ def sell_cats(o):
     if not cats and HOUSEHOLD.search(' '.join(o.get('buys', []))):
         cats |= {'furniture', 'kitchen', 'electronics', 'appliance', 'books', 'toys'}
     cats |= set(o.get('cats') or [])
-    if WATCH.search(' ; '.join(o.get('buys', []))):
+    if WATCH.search(SMARTWATCH.sub('', ' ; '.join(o.get('buys', [])))):
         cats.add('watches')
     return sorted(cats)
 
