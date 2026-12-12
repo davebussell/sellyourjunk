@@ -26,7 +26,14 @@ OUT = os.path.join(ROOT, 'assets', 'outlets-data.js')
 # kitchen/textile/electronics, so a category here can address an item there
 # without a translation layer in between.
 CATS = ['furniture', 'appliance', 'electronics', 'clothing', 'kitchen', 'tools',
-        'bike', 'vehicle', 'books', 'building', 'metal', 'toys', 'music']
+        'bike', 'vehicle', 'books', 'building', 'metal', 'toys', 'music', 'watches']
+# 'watches' is a selling category only (December 2026). It is deliberately not
+# in PATTERNS: a charity that takes "jewellery and watches" is not a watch
+# buyer, and generalists (auction houses, estate buyers) are not either. A
+# record lands in it only by its researched `cats`, or on the sell side when
+# its own buys list names watches.
+GENERAL_CATS = [c for c in CATS if c != 'watches']
+WATCH = re.compile(r'\bwatch|rolex|omega|timepiece|\bmontres?\b', re.I)
 
 # Free text -> canonical. An organization gets every category it matches;
 # "kitchen cabinets" is legitimately both kitchen and building.
@@ -148,6 +155,21 @@ def tag(strings):
     return sorted(c for c, rx in COMPILED.items() if rx.search(blob))
 
 
+def sell_cats(o):
+    """Categories for a business that buys: the free-text tags, plus the
+    categories the December 2026 research confirmed (`cats`), plus watches when
+    its own buys list names them."""
+    if o.get('takesAnything'):
+        return list(GENERAL_CATS)
+    cats = set(tag(o.get('buys', [])))
+    if not cats and HOUSEHOLD.search(' '.join(o.get('buys', []))):
+        cats |= {'furniture', 'kitchen', 'electronics', 'appliance', 'books', 'toys'}
+    cats |= set(o.get('cats') or [])
+    if WATCH.search(' ; '.join(o.get('buys', []))):
+        cats.add('watches')
+    return sorted(cats)
+
+
 def load(path):
     p = os.path.join(ROOT, path)
     return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else None
@@ -197,20 +219,15 @@ def main():
                 # everything is the accurate answer, not a shortcut; outlets.js
                 # ranks them last so they never displace a specialist.
                 generalist = 0
+                # "Second-hand household goods, per their current accepting
+                # list" is a real answer for a sofa and a kettle and useless
+                # as a category list; sell_cats falls back to the things that
+                # actually come out of a house — not clothing, not scrap, not a car.
+                cats = sell_cats(o)
                 if o.get('takesAnything'):
-                    cats = list(CATS)
                     generalist = 1
-                else:
-                    cats = tag(o.get('buys', []))
-                    # "Second-hand household goods, per their current accepting
-                    # list" is a real answer for a sofa and a kettle and useless
-                    # as a category list. Fall back to the things that actually
-                    # come out of a house — not clothing, not scrap, not a car.
-                    if not cats and HOUSEHOLD.search(' '.join(o.get('buys', []))):
-                        cats = ['furniture', 'kitchen', 'electronics',
-                                'appliance', 'books', 'toys']
-                    if not cats:
-                        stats['untagged'].append(f"{m['slug']}/{o['name']}")
+                elif not cats:
+                    stats['untagged'].append(f"{m['slug']}/{o['name']}")
 
                 # collects is a real enum by the time it reaches here, and the
                 # widget's vocabulary is its own. Testing it against 'yes' —

@@ -381,3 +381,27 @@
   font-size:.85rem;line-height:1.4;color:var(--ink-2);
   background:var(--paper-2);border:1px solid var(--line);border-radius:999px;padding:7px 13px;
 }
+
+/* December 2026: listyourcar hand-off, how-to-sell steps, featured label, item hubs */
+.s-lyc{
+  border:1px solid var(--calm-line);background:var(--calm-soft);
+  border-radius:20px;padding:22px 26px;margin:0 0 24px;
+}
+.s-lyc h2{font-family:var(--display);font-size:1.22rem;letter-spacing:-.024em;margin:0 0 10px}
+.s-lyc p{font-size:.94rem;line-height:1.65;margin:0 0 11px;color:var(--ink-2)}
+.s-lyc a:not(.btn){color:inherit;font-weight:600}
+.s-lyc .s-lyc-note{font-size:.84rem}
+.s-howto{
+  border:1px solid var(--line-2);background:var(--paper-2);
+  border-radius:20px;padding:22px 26px;margin:0 0 24px;
+}
+.s-howto h2{font-family:var(--display);font-size:1.22rem;letter-spacing:-.024em;margin:0 0 10px}
+.s-howto ol{margin:0;padding-left:1.25em}
+.s-howto li{font-size:.94rem;line-height:1.6;margin:0 0 8px;color:var(--ink-2)}
+.s-feat{
+  display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;
+  background:var(--amber-soft);border:1px solid var(--amber-line);color:#734D08;
+  border-radius:999px;padding:2px 9px;
+}
+.g-checked{font-size:.8rem;color:var(--ink-2);margin:0 0 10px}
+@media (max-width:600px){ .s-lyc,.s-howto{padding:19px 18px;border-radius:16px} }

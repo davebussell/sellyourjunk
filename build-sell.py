@@ -21,6 +21,14 @@ _spec.loader.exec_module(_g)
 head, FOOT, IC, E, tel, SITE = _g.head, _g.FOOT, _g.IC, _g.E, _g.tel, _g.SITE
 city_label, title_clause, fit_title = _g.city_label, _g.title_clause, _g.fit_title
 
+# The item guides decide which /sell/<city>/<item> pages exist; the city pages
+# link to the ones that do, so every item guide is one click from its city.
+_ts = importlib.util.spec_from_file_location(
+    'topics', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'build-topics.py'))
+_t = importlib.util.module_from_spec(_ts)
+_ts.loader.exec_module(_t)
+from sell_shared import lyc_box, featured_first
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, 'data', 'sell-outlets.json')
 OUT = os.path.join(ROOT, 'sell')
@@ -33,6 +41,7 @@ KINDS = [
     ('auction',       'Auction houses',              'They sell it for you to whoever bids. It can beat every other route here, and it can also fetch almost nothing — the price is decided in the room, not by them, and you find out weeks later.'),
     ('building-salvage','Architectural and building salvage','Doors, windows, cabinetry, fixtures and hardware pulled out of a renovation.'),
     ('jeweller',      'Gold and jewellery buyers' ,  'Paid against the daily spot price, minus a margin almost nobody publishes.'),
+    ('watch-buyer',   'Watch buyers',                'Pre-owned watch dealers and jewellers that buy watches. Many work by appointment, so book before you go, and bring the box and any papers.'),
     ('scrap-metal',   'Scrap metal yards',           'Paid by weight and grade at the scale. Appliances, copper, aluminum, radiators.'),
     ('auto-salvage',  'Auto salvage and scrap cars',       'Non-running vehicles, usually towed free. Often the single most valuable thing on a property.'),
     ('books-records', 'Book and record shops'     ,    'They buy selectively. Most general paperbacks are worth nothing to anyone.'),
@@ -74,7 +83,7 @@ PAWN_BOX = '''      <div class="s-pawn">
 PAYOUT_BOX = '''      <div class="s-payout">
         <h2>What will they actually pay?</h2>
         <p><b>We do not publish an average payout, because nobody publishes one.</b> Any site quoting
-          you "typically 60% of retail" invented it. Across 189 businesses in fourteen cities, a
+          you "typically 60% of retail" invented it. In our first check of 189 businesses in fourteen cities, a
           handful publish a consignment split, one publishes a per-gram gold table, and not one pawn
           shop, scrap yard or electronics buyer publishes what it pays relative to resale value.</p>
         <p>What we can tell you is the shape of it. Consignment pays the most and pays last, often on a
@@ -116,10 +125,13 @@ def outlet_html(o):
     foot = [f'<a class="btn sm" href="{E(o["url"])}" target="_blank" rel="noopener nofollow">Visit their site &rarr;</a>']
     if o.get('phone'):
         foot.append(f'<a class="g-tel" href="tel:{E(tel(o["phone"]))}">{IC["phone"]}{E(o["phone"])}</a>')
+    if o.get('checked'):
+        flags += f'<p class="g-checked">Checked on their own website on {E(o["checked"])}.</p>'
+    feat = '<span class="s-feat">Featured</span>' if o.get('featured') else ''
 
     return f'''      <article class="g-org">
         <div class="g-org-top">
-          <h3><a href="{E(o["url"])}" target="_blank" rel="noopener nofollow">{E(o["name"])}</a></h3>
+          <h3><a href="{E(o["url"])}" target="_blank" rel="noopener nofollow">{E(o["name"])}</a></h3>{feat}
           <span class="s-deal {d[0]}">{d[1]}</span>
           <span class="s-col {c[0]}">{c[1]}</span>
         </div>
@@ -130,6 +142,14 @@ def outlet_html(o):
         <div class="g-org-foot">{"".join(foot)}</div>
       </article>
 '''
+
+
+def item_counts(orgs):
+    out = []
+    for it in _t.ITEMS:
+        cat = _t.TO_CAT[it[0]]
+        out.append((it, sum(1 for o in orgs if cat in _t.cats_of(o, 'buys'))))
+    return out
 
 
 def city_page(m, all_metros, checked):
@@ -145,7 +165,7 @@ def city_page(m, all_metros, checked):
 
     body = []
     for kind, label, blurb in KINDS:
-        group = [o for o in orgs if o.get('kind') == kind]
+        group = featured_first([o for o in orgs if o.get('kind') == kind])
         if not group:
             continue
         body.append(f'''    <div class="g-sec">
@@ -154,6 +174,10 @@ def city_page(m, all_metros, checked):
     </div>
 ''')
         body.extend(outlet_html(o) for o in group)
+
+    items = ''.join(
+        f'<a class="g-city" href="/sell/{slug}/{it[0]}">{E(it[1].capitalize())}<small>{n} buyers</small></a>'
+        for it, n in item_counts(orgs) if n >= _t.floor('sell', it[0]))
 
     cities = ''.join(
         f'<a class="g-city{" here" if x["slug"] == slug else ""}" href="/sell/{x["slug"]}">{E(x["name"])}'
@@ -166,8 +190,8 @@ def city_page(m, all_metros, checked):
          'and the shop keeps and sells your item. An outright sale is final. Ask for both numbers '
          'separately and compare them.'),
         ('How much will I actually get?',
-         'Less than you think, and nobody publishes a reliable average — we checked 189 businesses '
-         'across fourteen cities. Consignment pays most and pays last. An outright sale pays least '
+         'Less than you think, and nobody publishes a reliable average. We checked 189 businesses '
+         'across fourteen cities in our first pass. Consignment pays most and pays last. An outright sale pays least '
          'and pays today. Scrap and gold are weight and purity against the day’s market, minus a '
          'margin almost nobody states.'),
         (f'Will any of them collect from my house in {name}?',
@@ -218,12 +242,16 @@ def city_page(m, all_metros, checked):
       {IC["info"]}
       <span><b>Verified {E(checked)} from each business&#39;s own website.</b> Prices, terms and what
       they take change without notice. We are not affiliated with any business listed here, none of
-      them pay to be included, and we receive nothing if you sell to them.</span>
+      them pay to be included, and we receive nothing if you sell to them.{' Listings added since then show the date we checked them.' if any(o.get('checked') for o in orgs) else ''}</span>
     </div>
 
 {PAWN_BOX.format(ic=IC["info"]) if has_pawn else ''}
 {PAYOUT_BOX}
+{f'''    <div class="g-sec"><h2>Sell by item in {E(name)}</h2></div>
+    <div class="g-cities">{items}</div>
+''' if items else ''}
 {''.join(body)}
+{lyc_box(slug, name, E)}
     <div class="g-check">
       <h2>Before you go</h2>
       <ul>
@@ -269,6 +297,11 @@ def hub_page(metros, checked):
     cities = ''.join(
         f'<a class="g-city" href="/sell/{m["slug"]}">{E(m["name"])}<small>{len(m["orgs"])} buyers · {E(m["prov"])}</small></a>'
         for m in metros)
+    allorgs = [o for m in metros for o in m['orgs']]
+    hubs = _t.hub_slugs(_t.collect_index())
+    items = ''.join(
+        f'<a class="g-city" href="/sell/{it[0]}">{E(it[1].capitalize())}<small>{n} listings, all cities</small></a>'
+        for it, n in item_counts(allorgs) if it[0] in hubs)
     ld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'url': canon, 'name': title,
           'description': desc, 'inLanguage': 'en-CA', 'dateModified': checked,
           'hasPart': [{'@type': 'WebPage', 'name': f'Where to sell used goods in {m["name"]}',
@@ -289,13 +322,18 @@ def hub_page(metros, checked):
 
     <div class="g-meta">
       {IC["info"]}
-      <span><b>Verified {E(checked)}.</b> Nobody here pays to be listed and we receive nothing if you
-      sell to them. Terms change constantly — always check the business&#39;s own site first.</span>
+      <span><b>First checked {E(checked)}, with new listings checked {E(ADDED)}.</b> Nobody here pays to be listed and we receive nothing if you
+      sell to them. Terms change constantly, so always check the business&#39;s own site first.</span>
     </div>
 
 {PAYOUT_BOX}
     <div class="g-sec"><h2>Pick your city</h2></div>
     <div class="g-cities">{cities}</div>
+
+    <div class="g-sec"><h2>Or pick what you are selling</h2></div>
+    <div class="g-cities">{items}</div>
+
+{lyc_box('', '', E)}
 
     <div class="g-cta">
       <h2>Giving it away instead?</h2>
@@ -306,6 +344,9 @@ def hub_page(metros, checked):
   </div>
 </section>
 ''' + FOOT
+
+
+ADDED = ''
 
 
 def sync_sitemap(metros, checked):
@@ -333,6 +374,8 @@ def main():
     d = json.load(open(DATA, encoding='utf-8'))
     metros = sorted(d['metros'], key=lambda m: m['name'])
     checked = d['lastChecked']
+    global ADDED
+    ADDED = d.get('additionsChecked') or checked
 
     known = {k for k, _, _ in KINDS}
     orphans = [(m['slug'], o['name'], o.get('kind'))
@@ -347,7 +390,7 @@ def main():
         open(os.path.join(OUT, m['slug'] + '.html'), 'w', encoding='utf-8').write(
             city_page(m, metros, checked))
     open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(hub_page(metros, checked))
-    sync_sitemap(metros, checked)
+    sync_sitemap(metros, d.get('additionsChecked') or checked)
 
     print(f'built {len(metros)} sell pages + hub · {sum(len(m["orgs"]) for m in metros)} outlets')
     for m in metros:

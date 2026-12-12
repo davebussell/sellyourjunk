@@ -29,12 +29,22 @@ city_label, fit_title = _g.city_label, _g.fit_title
 
 _bo = importlib.util.spec_from_file_location('outlets', os.path.join(ROOT, 'build-outlets.py'))
 _o = importlib.util.module_from_spec(_bo); _bo.loader.exec_module(_o)
+sys.path.insert(0, ROOT)
+from sell_shared import howto_box, lyc_box, featured_first
 
 # A page needs enough real organizations to be worth landing on. Below this
 # it is a thin page dressed as a guide, which is both useless to the reader
 # and the exact pattern search engines demote as a doorway. The guard is the
 # point: we would rather publish 120 good pages than 364 padded ones.
 MIN_ORGS = 3
+# The one exception: a sell page for cars carries the listyourcar.ca box for
+# working cars as well as the yards, so one verified yard is enough to make it
+# useful. Every other page keeps the floor of three.
+SELL_FLOOR = {'cars': 1}
+
+
+def floor(route, pslug):
+    return SELL_FLOOR.get(pslug, MIN_ORGS) if route == 'sell' else MIN_ORGS
 
 # slug, display noun, the phrase people actually search
 ITEMS = [
@@ -51,13 +61,14 @@ ITEMS = [
     ('scrap-metal',        'scrap metal',         'scrap metal'),
     ('toys',               'toys',                'toys and baby equipment'),
     ('instruments',        'musical instruments', 'musical instruments'),
+    ('watches',            'watches',             'watches'),
 ]
 # page slug -> the canonical category key used by the tagger
 TO_CAT = {
     'furniture': 'furniture', 'appliances': 'appliance', 'electronics': 'electronics',
     'clothes': 'clothing', 'kitchenware': 'kitchen', 'tools': 'tools', 'bikes': 'bike',
     'cars': 'vehicle', 'books': 'books', 'building-materials': 'building',
-    'scrap-metal': 'metal', 'toys': 'toys', 'instruments': 'music',
+    'scrap-metal': 'metal', 'toys': 'toys', 'instruments': 'music', 'watches': 'watches',
 }
 ITEM_BY_SLUG = {s: (s, n, p) for s, n, p in ITEMS}
 
@@ -72,6 +83,16 @@ COLLECT = {'conditional': ('cond', 'May collect — ask'), 'no': ('no', 'Bring i
            'unknown': ('unk', 'Not stated — ask')}
 
 
+def hub_rows(idx, pslug):
+    rows = [(cs, len(idx[cs]['sell'].get(TO_CAT[pslug], []))) for cs in idx]
+    return sorted([r for r in rows if r[1] >= floor('sell', pslug)], key=lambda r: idx[r[0]]['n'])
+
+
+def hub_slugs(idx):
+    """An item gets a /sell/<item> hub when at least two cities have a page for it."""
+    return {it[0] for it in ITEMS if len(hub_rows(idx, it[0])) >= 2}
+
+
 def load(p):
     f = os.path.join(ROOT, p)
     return json.load(open(f, encoding='utf-8')) if os.path.exists(f) else None
@@ -79,8 +100,10 @@ def load(p):
 
 def cats_of(o, key):
     """Re-tag from source so we keep the full record, not the slim index entry."""
+    if key == 'buys':
+        return _o.sell_cats(o)
     if o.get('takesAnything'):
-        return list(_o.CATS)
+        return list(_o.GENERAL_CATS)
     c = _o.tag(o.get(key) or [])
     if not c and key == 'buys' and _o.HOUSEHOLD.search(' '.join(o.get('buys') or [])):
         c = ['furniture', 'kitchen', 'electronics', 'appliance', 'books', 'toys']
@@ -167,12 +190,15 @@ def org_sell(o):
                   'We could not find a street address or phone on their site.</span></div>')
     if o.get('caution'):
         flags += f'<div class="g-flag not-charity">{IC["info"]}<span>{E(o["caution"])}</span></div>'
+    if o.get('checked'):
+        flags += f'<p class="g-checked">Checked on their own website on {E(o["checked"])}.</p>'
     foot = [f'<a class="btn sm" href="{E(o["url"])}" target="_blank" rel="noopener nofollow">Visit their site &rarr;</a>']
     if o.get('phone'):
         foot.append(f'<a class="g-tel" href="tel:{E(tel(o["phone"]))}">{IC["phone"]}{E(o["phone"])}</a>')
+    feat = '<span class="s-feat">Featured</span>' if o.get('featured') else ''
     return f'''      <article class="g-org">
         <div class="g-org-top">
-          <h3><a href="{E(o["url"])}" target="_blank" rel="noopener nofollow">{E(o["name"])}</a></h3>
+          <h3><a href="{E(o["url"])}" target="_blank" rel="noopener nofollow">{E(o["name"])}</a></h3>{feat}
           <span class="s-deal {d[0]}">{d[1]}</span>
           <span class="s-col {c[0]}">{c[1]}</span>
         </div>
@@ -328,7 +354,7 @@ def page(route, city, slug, item, orgs, ed, idx, checked, siblings):
     other = 'sell' if route == 'donate' else 'donate'
     otherN = len(idx[slug][other].get(TO_CAT[pslug], []))
     cross = ''
-    if otherN >= MIN_ORGS:
+    if otherN >= floor(other, pslug):
         cross = (f'<a class="btn ghost" href="/{other}/{slug}/{pslug}">'
                  f'{"Sell" if other == "sell" else "Donate"} it instead &rarr;</a>')
 
@@ -339,7 +365,7 @@ def page(route, city, slug, item, orgs, ed, idx, checked, siblings):
         f'<a class="g-city" href="/{route}/{cs}/{pslug}">{E(idx[cs]["n"])}'
         f'<small>{len(idx[cs][route].get(TO_CAT[pslug], []))} places</small></a>'
         for cs in sorted(idx, key=lambda k: idx[k]['n'])
-        if cs != slug and len(idx[cs][route].get(TO_CAT[pslug], [])) >= MIN_ORGS)
+        if cs != slug and len(idx[cs][route].get(TO_CAT[pslug], [])) >= floor(route, pslug))
 
     faqs = [(f.get('q'), f.get('a')) for f in (ed.get('faqs') if ed else []) or []][:6]
     faq_html = ''.join(
@@ -369,6 +395,9 @@ def page(route, city, slug, item, orgs, ed, idx, checked, siblings):
           + '\n</script>')
 
     render = org_donate if route == 'donate' else org_sell
+    sell_boxes = ''
+    if route == 'sell':
+        sell_boxes = howto_box(pslug, cityname, E) + (lyc_box(slug, cityname, E) if pslug == 'cars' else '')
     return head(title, desc, canon, ld) + f'''
 <section class="band" style="padding-bottom:0">
   <div class="g-wrap">
@@ -388,12 +417,12 @@ def page(route, city, slug, item, orgs, ed, idx, checked, siblings):
       {IC["info"]}
       <span><b>Verified {E(checked)} from each organization&#39;s own website.</b> We are not
       affiliated with anyone listed here, nobody pays to be included, and we receive nothing
-      if you {verb} to them.</span>
+      if you {verb} to them.{' Listings added since then show the date we checked them.' if any(o.get('checked') for o in orgs) else ''}</span>
     </div>
 
-{ed_block(ed, route, orgs)}
+{ed_block(ed, route, orgs)}{sell_boxes}
     <div class="g-sec">
-      <h2>{n} places in {E(cityname)} that take {E(noun)}</h2>
+      <h2>{n} {'place' if n == 1 else 'places'} in {E(cityname)} that {'takes' if n == 1 else 'take'} {E(noun)}</h2>
     </div>
 {''.join(render(o) for o in orgs)}
 {f'    <div class="s-reg">{IC["info"]} <span>{E(city["reg"])}</span></div>' if route == 'sell' and city.get('reg') else ''}
@@ -404,7 +433,8 @@ def page(route, city, slug, item, orgs, ed, idx, checked, siblings):
         honest answer is that it is worth nothing.</p>
       <a class="btn urgent" href="/whats-it-worth">See what it&#39;s worth</a>
       {cross}
-      <a class="btn ghost" href="/{route}/{slug}">Everything in {E(cityname)} &rarr;</a>
+      <a class="btn ghost" href="/{route}/{slug}">Everything in {E(cityname)} &rarr;</a>{f'''
+      <a class="btn ghost" href="/sell/{pslug}">{E(noun.title())} in every city &rarr;</a>''' if route == 'sell' and pslug in hub_slugs(idx) else ''}
     </div>
 
 {f'''    <div class="g-sec"><h2>Common questions</h2></div>
@@ -418,13 +448,85 @@ def page(route, city, slug, item, orgs, ed, idx, checked, siblings):
 ''' + FOOT
 
 
+def hub_page(item, rows, nat, idx, ed, checked):
+    pslug, noun, phrase = item
+    canon = f'{SITE}/sell/{pslug}'
+    total = sum(c for _, c in rows)
+    title = fit_title(f'Sell used {noun} in Canada', [f'buyers in {len(rows)} cities', 'by city'],
+                      f'{len(rows)} cities')
+    desc = (f'Businesses that buy used {noun} in {len(rows)} Canadian cities, each checked on its own '
+            f'website: who pays outright, who consigns and who lends.')
+    cities = ''.join(
+        f'<a class="g-city" href="/sell/{cs}/{pslug}">{E(idx[cs]["n"])}'
+        f'<small>{c} {"buyer" if c == 1 else "buyers"}</small></a>' for cs, c in rows)
+    nat_html = ''.join(org_sell(o) for o in featured_first(nat))
+    nat_block = ''
+    if nat_html:
+        nat_block = ('    <div class="g-sec"><h2>Buyers that work across Canada by mail</h2></div>\n'
+                     + nat_html)
+    graph = [
+        {'@type': 'WebPage', '@id': canon + '#webpage', 'url': canon, 'name': title,
+         'description': desc, 'inLanguage': 'en-CA', 'dateModified': checked},
+        {'@type': 'ItemList', '@id': canon + '#list', 'name': title, 'numberOfItems': len(rows),
+         'itemListElement': [{'@type': 'ListItem', 'position': i + 1,
+                              'name': f'{noun.title()} in {idx[cs]["n"]}',
+                              'url': f'{SITE}/sell/{cs}/{pslug}'} for i, (cs, _) in enumerate(rows)]},
+        {'@type': 'BreadcrumbList', 'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': 'Sell', 'item': f'{SITE}/sell/'},
+            {'@type': 'ListItem', 'position': 2, 'name': noun.title(), 'item': canon}]},
+    ]
+    ld = ('<script type="application/ld+json">\n'
+          + json.dumps({'@context': 'https://schema.org', '@graph': graph}, indent=2, ensure_ascii=False)
+          + '\n</script>')
+    cars = lyc_box('', '', E) if pslug == 'cars' else ''
+    return head(title, desc, canon, ld) + f'''
+<section class="band" style="padding-bottom:0">
+  <div class="g-wrap">
+    <nav class="t-crumb">
+      <a href="/sell/">Sell</a> ›
+      <span>{E(noun)}</span>
+    </nav>
+
+    <div class="g-hero">
+      <div class="kicker">{E(noun)} · Canada</div>
+      <h1>Where to sell used {E(phrase)} in Canada</h1>
+      <p class="lede">{total} listings across {len(rows)} cities of businesses that buy {E(noun)} from
+        the public. Pick your city to see what each one takes and whether it pays outright,
+        consigns or lends.</p>
+    </div>
+
+    <div class="g-meta">
+      {IC["info"]}
+      <span><b>Each business was checked on its own website.</b> We are not affiliated with
+      anyone listed, nobody pays to be included, and we receive nothing if you sell to them.</span>
+    </div>
+
+    <div class="g-sec"><h2>Pick your city</h2></div>
+    <div class="g-cities">{cities}</div>
+
+{cars}
+{howto_box(pslug, '', E)}
+{nat_block}
+{ed_block(ed, 'sell', [])}
+    <div class="g-cta">
+      <h2>Not sure what you have got?</h2>
+      <p>Photograph it and we will tell you what it is and what it is worth, including when the
+        honest answer is that it is worth nothing.</p>
+      <a class="btn urgent" href="/whats-it-worth">See what it&#39;s worth</a>
+      <a class="btn ghost" href="/sell/">All cities &rarr;</a>
+    </div>
+  </div>
+</section>
+''' + FOOT
+
+
 def sync_sitemap(urls, checked):
     p = os.path.join(ROOT, 'sitemap.xml')
     s = open(p, encoding='utf-8').read()
     kept = [ln for ln in s.split(chr(10))
             if not any(('<loc>' + u + '</loc>') in ln for u in urls)]
     s = chr(10).join(kept)
-    rows = [f'  <url><loc>{u}</loc><lastmod>{checked}</lastmod>'
+    rows = [f'  <url><loc>{u}</loc><lastmod>{checked.get(u, checked["*"]) if isinstance(checked, dict) else checked}</lastmod>'
             f'<changefreq>monthly</changefreq><priority>0.6</priority></url>' for u in urls]
     s = s.replace('</urlset>', chr(10).join(rows) + chr(10) + '</urlset>')
     open(p, 'w', encoding='utf-8').write(s)
@@ -449,10 +551,10 @@ def main():
         for slug in sorted(idx, key=lambda k: idx[k]['n']):
             city = idx[slug]
             counts = [(it, len(city[route].get(TO_CAT[it[0]], []))) for it in ITEMS]
-            viable = [(it, c) for it, c in counts if c >= MIN_ORGS]
+            viable = [(it, c) for it, c in counts if c >= floor(route, it[0])]
             for it, c in counts:
-                orgs = sorted(city[route].get(TO_CAT[it[0]], []), key=lambda o: o['name'])
-                if c < MIN_ORGS:
+                orgs = featured_first(sorted(city[route].get(TO_CAT[it[0]], []), key=lambda o: o['name']))
+                if c < floor(route, it[0]):
                     if c:
                         skipped.append(f'{route}/{slug}/{it[0]} ({c})')
                     continue
@@ -465,7 +567,21 @@ def main():
                 built.append(f'{route}/{slug}/{it[0]}')
                 urls.append(f'{SITE}/{route}/{slug}/{it[0]}')
 
-    missing_ed = sorted({TO_CAT[b.split('/')[2]] for b in built} - set(ed_all))
+    # Category hubs: /sell/<item> lists every city with buyers for that item.
+    sell_data = load('data/sell-outlets.json') or {}
+    for it in ITEMS:
+        rows = hub_rows(idx, it[0])
+        if len(rows) < 2:
+            continue
+        nat = [o for o in sell_data.get('national', []) if TO_CAT[it[0]] in cats_of(o, 'buys')]
+        html = hub_page(it, rows, nat, idx, ed_all.get(TO_CAT[it[0]]),
+                        sell_data.get('additionsChecked') or checked)
+        if not dry:
+            open(os.path.join(ROOT, 'sell', it[0] + '.html'), 'w', encoding='utf-8').write(html)
+        built.append(f'sell-hub/{it[0]}')
+        urls.append(f'{SITE}/sell/{it[0]}')
+
+    missing_ed = sorted({TO_CAT[b.split('/')[-1]] for b in built} - set(ed_all))
     print(('DRY RUN — nothing written\n' if dry else '')
           + f'{len(built)} item guides ({sum(1 for b in built if b.startswith("donate"))} donate, '
             f'{sum(1 for b in built if b.startswith("sell"))} sell)')
@@ -473,7 +589,9 @@ def main():
     if missing_ed:
         print('!! no editorial for: ' + ', '.join(missing_ed))
     if not dry:
-        sync_sitemap(urls, checked)
+        # Sell pages changed with the December additions; donate pages did not.
+        sell_mod = sell_data.get('additionsChecked') or checked
+        sync_sitemap(urls, {'*': checked, **{u: sell_mod for u in urls if '/sell/' in u}})
 
 
 if __name__ == '__main__':

@@ -410,6 +410,259 @@
      "phone": "416-368-4861",
      "caution": "This is a lender, not a buyer, as far as their own site goes — arriving expecting to sell is likely to be a wasted trip. \"Low-interest\" is their own uncosted word; no rate and no redemption period appear anywhere on the site, so get both in writing on the ticket. An unredeemed pledge is forfeited.",
      "pawnWarning": true
+    },
+    {
+     "name": "Van Rijk Estate Jewellers",
+     "kind": "watch-buyer",
+     "url": "https://www.vanrijkestatejewellers.com/pages/sell-your-watch-toronto",
+     "buys": [
+      "Rolex, Patek Philippe, Audemars Piguet, Cartier, Omega",
+      "IWC, Breitling, Vacheron Constantin, Jaeger-LeCoultre, Hublot, Tudor",
+      "watches in any condition, running or not",
+      "watches with or without box and papers"
+     ],
+     "deal": "sell-outright",
+     "dealNote": "Book an appointment for a no-obligation appraisal at the Eglinton Avenue East shop. If you accept the offer you are paid on the spot by cash, bank wire or e-transfer. The site says prices can move with gold prices and the Canadian dollar.",
+     "collects": "no",
+     "singleAddress": "90 Eglinton Avenue East, Toronto, ON",
+     "phone": "416-440-0123",
+     "caution": "Appointments are required, and the shop is closed Sundays and Mondays, so book before you go.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.vanrijkestatejewellers.com/pages/sell-your-watch-toronto"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Oliver Jewellery (Yorkville)",
+     "kind": "jeweller",
+     "url": "https://www.oliverjewellery.ca/pages/sell-watches-in-yorkville",
+     "buys": [
+      "Rolex, Cartier, Omega, Patek Philippe, Audemars Piguet",
+      "TAG Heuer, Tudor, Breitling and other luxury brands",
+      "designer handbags and jewellery"
+     ],
+     "deal": "both",
+     "dealNote": "Walk in with no appointment, staff evaluate the watch while you wait and make an offer in minutes. Accept it and you are paid by cash or e-transfer on the spot. Box and papers help but are not always required. The company also offers loans against items.",
+     "collects": "no",
+     "singleAddress": "88 Yorkville Ave, Toronto, ON",
+     "locationsNote": "Seven stores across the GTA and Hamilton: Yorkville, Midtown Toronto, Oakville, Pickering, Woodbridge, Etobicoke and Hamilton.",
+     "caution": "The site lists no phone number, and extra documentation may be needed for some watches, so bring whatever paperwork you have.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.oliverjewellery.ca/pages/sell-watches-in-yorkville",
+      "https://www.oliverjewellery.ca/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12",
+     "pawnWarning": true
+    },
+    {
+     "name": "WatchCash MidTown",
+     "kind": "watch-buyer",
+     "url": "https://watchcash.ca/sell-my-watch/toronto-midtown/",
+     "buys": [
+      "Rolex (main focus), Patek Philippe, Audemars Piguet, Richard Mille",
+      "Omega, Cartier, Tudor, Hublot, Breitling, IWC",
+      "worn, scratched, non-running or unserviced watches",
+      "watches with papers only, box only, or neither"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Get an online quote or book a visit, or ship the watch with a prepaid insured label. After authentication you are paid in full by bank transfer, wire or certified cheque, with no commission or fees taken off. If you decline, the watch is returned insured at their cost.",
+     "collects": "no",
+     "singleAddress": "2300 Yonge St #1600, Toronto, ON",
+     "phone": "(647) 726-3994",
+     "caution": "The site does not list opening hours, and payment is by transfer or cheque rather than cash, so book ahead and confirm timing.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://watchcash.ca/sell-my-watch/toronto-midtown/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Johny Watches",
+     "kind": "watch-buyer",
+     "url": "https://www.johnywatches.com/pages/sell-your-watch",
+     "buys": [
+      "pre-owned luxury watches, mainly Rolex",
+      "Omega, Cartier, Breitling, Tudor, Patek Philippe, Audemars Piguet",
+      "IWC, Panerai, TAG Heuer",
+      "select new pieces"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Send details of the watch for a review and offer, or trade it toward a watch in their stock. Box, papers, receipts, extra links and service history are not required but help support a better offer.",
+     "collects": "no",
+     "singleAddress": "353 Eglinton Ave W, Toronto, ON",
+     "phone": "(416) 322-4994",
+     "caution": "The sell page does not say how sellers are paid, so ask about payment method and timing before you hand the watch over.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.johnywatches.com/pages/sell-your-watch"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "A & C Games",
+     "kind": "buyback",
+     "url": "https://acgamesonline.com/pages/trade-ins",
+     "buys": [
+      "video games, new and retro",
+      "consoles and accessories",
+      "trading cards and sports cards",
+      "figures and other video game items"
+     ],
+     "refuses": [
+      "PC games",
+      "used headsets, earphones and apparel",
+      "very dirty or dusty items",
+      "bootleg or knockoff items"
+     ],
+     "deal": "trade-credit",
+     "dealNote": "Email the trade form and photos, or walk in with up to five non-console items. You choose cash value (cash, e-transfer or cheque) or store credit, and store credit is always worth more. Consoles must be tested, and processing can take up to 72 hours.",
+     "collects": "no",
+     "singleAddress": "452 Spadina Avenue, Toronto, ON",
+     "caution": "You need government photo ID and must be 18 or older, and once you pick cash or credit you cannot switch.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://acgamesonline.com/pages/trade-ins",
+      "https://acgamesonline.com/"
+     ],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Vistek (used gear buying)",
+     "kind": "buyback",
+     "url": "https://www.vistek.ca/sell-your-used-photography-gear",
+     "buys": [
+      "DSLR, mirrorless and film cameras",
+      "lenses and flash units",
+      "cinema cameras and audio gear",
+      "tripods and lighting"
+     ],
+     "refuses": [
+      "enlargers and darkroom equipment",
+      "hard drives and monitors",
+      "drones and gimbals",
+      "printers",
+      "gear that needs repair or has unreadable serial numbers"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Fill in the online form for an estimate, then drop the gear at a store or ship it. After inspection, accepted gear is paid by electronic funds transfer, usually within 5 business days, or you can use the value toward new gear.",
+     "collects": "no",
+     "singleAddress": "496 Queen Street East, Toronto, ON",
+     "locationsNote": "Also has stores in Mississauga, Ottawa, Edmonton and Calgary.",
+     "phone": "416-365-1777",
+     "caution": "Payment is by EFT, not cash, and gear must be in working order.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.vistek.ca/sell-your-used-photography-gear",
+      "https://www.vistek.ca/about/contact"
+     ],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "MIW Vintage",
+     "kind": "used-dealer",
+     "url": "https://www.miwvintage.com/pages/sell-your-stuff-to-miw",
+     "buys": [
+      "mid-century modern and Scandinavian furniture",
+      "credenzas, dressers, dining sets, seating",
+      "vintage lighting and hi-fi consoles",
+      "whole houses and estates across the GTA"
+     ],
+     "refuses": [
+      "brand-new furniture and mattresses",
+      "water-damaged or mouldy pieces",
+      "modern reproductions",
+      "current retail furniture"
+     ],
+     "deal": "sell-outright",
+     "dealNote": "Text or email photos for an offer. Most pieces are bought outright and paid by cash or e-transfer when they collect, and rarer designer pieces may go on consignment instead.",
+     "collects": "conditional",
+     "singleAddress": "110 Hollinger Rd, East York, ON",
+     "locationsNote": "Collects across Toronto, Mississauga, Vaughan, Markham, Richmond Hill, Oakville and Hamilton.",
+     "phone": "647-888-6373",
+     "caution": "The showroom is by appointment only, so send photos first rather than turning up.",
+     "cats": [
+      "furniture"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.miwvintage.com/pages/sell-your-stuff-to-miw"
+     ],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Vintage Home Boutique",
+     "kind": "used-dealer",
+     "url": "https://vintagehomeboutique.ca/pages/selling-to-vhb",
+     "buys": [
+      "authentic mid-century modern furniture",
+      "Scandinavian modern furniture",
+      "rare antiques and select 1970s and 1980s designer pieces"
+     ],
+     "refuses": [
+      "anything made after 1990",
+      "lighting or accessories alone, unless you deliver them"
+     ],
+     "deal": "sell-outright",
+     "dealNote": "Send clear photos, your general location and an asking price for the lot. If they accept, they buy outright and pay at pickup, with furniture collected by a professional moving service.",
+     "collects": "conditional",
+     "phone": "647-349-8430",
+     "caution": "Do not bring items or photos to the store unannounced, the site asks you to get approval first.",
+     "cats": [
+      "furniture"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://vintagehomeboutique.ca/pages/selling-to-vhb",
+      "https://vintagehomeboutique.ca/"
+     ],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Mid Century Modern Toronto",
+     "kind": "used-dealer",
+     "url": "https://midcenturymoderntoronto.com/pages/avada-faqs",
+     "buys": [
+      "vintage mid-century modern furniture"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Send photos, a short condition description, the maker, your asking price and whether you need pickup. They buy depending on design, condition and price. The site does not say how sellers are paid.",
+     "collects": "unknown",
+     "singleAddress": "1074 Barmac Drive, North York, ON",
+     "locationsNote": "Workshop only, no walk-in showroom.",
+     "caution": "No phone number or payment method is listed, so confirm payment before arranging pickup.",
+     "cats": [
+      "furniture"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://midcenturymoderntoronto.com/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
     }
    ]
   },
@@ -644,6 +897,308 @@
      "phone": "514-842-0569",
      "caution": "The site states you must bring valid photo ID. Pawning and selling are two different contracts with different consequences — establish which one you are being offered before you hand the item over, and ask for the loan cost in writing if it is a pawn loan.",
      "pawnWarning": true
+    },
+    {
+     "name": "Honos Watches",
+     "kind": "watch-buyer",
+     "url": "https://honoswatches.com/pages/sell",
+     "buys": [
+      "Rolex",
+      "Patek Philippe",
+      "Audemars Piguet",
+      "other prestige watch brands, new or used"
+     ],
+     "deal": "quote-first",
+     "dealNote": "You describe your watch in an online form and the team contacts you to set up an evaluation, either in the store or by pick-up. You can take a direct sale or trade the value toward another watch from their inventory. The page does not say how payment is made.",
+     "collects": "conditional",
+     "singleAddress": "6500 Saint-Laurent Boulevard, Montréal, QC",
+     "phone": "438 867-9597",
+     "caution": "The sell page does not say how you are paid, so ask about payment method and timing before you hand the watch over. Mondays are by appointment only.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://honoswatches.com/pages/sell"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Le Lion d'Or",
+     "kind": "watch-buyer",
+     "url": "https://www.leliondor.ca/sell-watches",
+     "buys": [
+      "Rolex",
+      "Cartier",
+      "Patek Philippe",
+      "Audemars Piguet",
+      "Omega",
+      "Tudor",
+      "Breitling",
+      "IWC",
+      "Jaeger-LeCoultre",
+      "Vacheron Constantin",
+      "Panerai",
+      "TAG Heuer",
+      "gold, diamonds and antique jewellery"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Evaluations are free and without obligation, and any purchase offer is subject to examining the watch and verifying it is authentic. They also tell you to ask about makers not on their list. The site promises fast, secure payment but does not name the method.",
+     "collects": "no",
+     "singleAddress": "5840 Boulevard Décarie, Montréal, QC",
+     "phone": "514-814-8915",
+     "caution": "Closed Saturdays and open only until 2 p.m. on Fridays. Call ahead, since the final offer is set only after the in-store exam.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.leliondor.ca/sell-watches",
+      "https://www.leliondor.ca/fr/contactez-nous/quebec"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Achat Or Montréal",
+     "kind": "jeweller",
+     "url": "https://www.achatormontreal.com/",
+     "buys": [
+      "luxury watches (Rolex, Patek Philippe, Audemars Piguet and other Swiss brands)",
+      "modern, vintage and non-working watches, with or without box and papers",
+      "gold jewellery in any condition",
+      "natural diamonds 0.50 ct and up with GIA certificate"
+     ],
+     "refuses": [
+      "diamonds under 0.50 ct or without a GIA certificate"
+     ],
+     "deal": "sell-outright",
+     "dealNote": "You bring items to their evaluation counter, they test them in front of you and make an offer, and you are paid right away by your preferred method. A government photo ID is required. Clients outside Montréal can mail items in and are paid by bank transfer after evaluation.",
+     "collects": "no",
+     "singleAddress": "801 Rue Sherbrooke Est, Suite 200, Montréal, QC",
+     "phone": "514-965-6130",
+     "caution": "Visits are by appointment, so book before going, and bring photo ID.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.achatormontreal.com/",
+      "https://www.achatormontreal.com/ce-que-nous-achetons"
+     ],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Bijouterie Jamil",
+     "kind": "jeweller",
+     "url": "https://bjamil.com/en/blogs/bjamil/ou-vendre-ou-acheter-de-l-or-des-bijoux-et-des-montres-de-luxe-au-meilleur-prix-a-montreal",
+     "buys": [
+      "luxury watches (Rolex, Cartier, Omega, Breitling and others)",
+      "watches without box or papers, case by case",
+      "gold and jewellery"
+     ],
+     "deal": "quote-first",
+     "dealNote": "They buy luxury watches and evaluate each one on condition and brand, including watches without box or papers. Depending on the amount, they pay by cash, e-transfer or certified cheque.",
+     "collects": "no",
+     "locationsNote": "Two Montréal stores: 2816 Rue Masson (514-522-2224) and 1230 Mont-Royal Avenue East (514-525-8047).",
+     "phone": "514-522-2224",
+     "caution": "Watches without papers are judged case by case, so bring any box, papers or service records you have.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://bjamil.com/en/blogs/bjamil/ou-vendre-ou-acheter-de-l-or-des-bijoux-et-des-montres-de-luxe-au-meilleur-prix-a-montreal"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Ameublement de Lorimier",
+     "kind": "used-dealer",
+     "url": "https://www.electrosdelorimier.com/",
+     "buys": [
+      "used appliances, depending on condition, age and their stock level"
+     ],
+     "deal": "quote-first",
+     "dealNote": "This used appliance store mentions buying back your old appliances. Whether they take yours depends on its condition and age and on their inventory, so you call first to discuss. The site does not say how they pay.",
+     "collects": "unknown",
+     "singleAddress": "10530 Boulevard Pie-IX, Montréal-Nord, QC",
+     "phone": "(514) 955-3242",
+     "caution": "Buying back is not guaranteed and depends on their stock, so call before hauling anything over.",
+     "cats": [
+      "appliance"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.electrosdelorimier.com/",
+      "https://www.electrosdelorimier.com/contact-frigos-electros-usages-montreal-nord/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Proliko Électros",
+     "kind": "used-dealer",
+     "url": "https://electros.proliko.ca/",
+     "buys": [
+      "working stainless steel appliances"
+     ],
+     "refuses": [
+      "appliances that are not working",
+      "appliances that are not stainless steel"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Their FAQ says they will buy appliances that work and are stainless steel. You fill in the form on their site, and if you agree on a price their drivers pick the appliance up. The site does not say how payment is made.",
+     "collects": "conditional",
+     "singleAddress": "101f rue Saint-Laurent, Saint-Eustache, QC",
+     "phone": "(450) 231-7070",
+     "caution": "Located in Saint-Eustache on the North Shore. The warehouse is not always staffed, so book an appointment before visiting.",
+     "cats": [
+      "appliance"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://electros.proliko.ca/"
+     ],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "SubSell",
+     "kind": "buyback",
+     "url": "https://subselltrade.ca/",
+     "buys": [
+      "iPhones (X and newer)",
+      "Samsung Galaxy",
+      "Google Pixel",
+      "iPads",
+      "MacBooks",
+      "Apple Watch",
+      "PS4, PS5, Xbox, Switch",
+      "AirPods",
+      "damaged phones (price adjusted)"
+     ],
+     "deal": "sell-outright",
+     "dealNote": "Walk in with no appointment and get paid on the spot in cash or by instant Interac e-Transfer, your choice. Remote sellers can ship for free and are paid by Interac or bank transfer once the phone is checked. Phones with no resale value are recycled for free.",
+     "collects": "no",
+     "singleAddress": "757 Rue Beaubien Est, Montréal, QC",
+     "phone": "438-258-7895",
+     "caution": "Photo ID is required, and every phone is checked against stolen-phone databases. Call first for Huawei, Xiaomi or OnePlus.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://subselltrade.ca/vendre/",
+      "https://subselltrade.ca/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Comptant 24H",
+     "kind": "buyback",
+     "url": "https://comptant24h.com/",
+     "buys": [
+      "PS5, Xbox, Switch",
+      "iPhone, iPad, Apple Watch, Samsung phones",
+      "MacBook, PC, monitors",
+      "TVs",
+      "guitars and studio gear",
+      "gold, silver and diamonds"
+     ],
+     "deal": "sell-outright",
+     "dealNote": "They pay immediate cash and say all sales are final. It is an office only, with no storefront, and they come to pick up items at your place anywhere in Montréal for free. They are not a pawn lender.",
+     "collects": "conditional",
+     "locationsNote": "Office only, no storefront. Free pick-up anywhere in Montréal, 8 a.m. to 9 p.m., seven days.",
+     "phone": "514-578-5339",
+     "caution": "All sales are final, so settle the price before they leave with your item.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://comptant24h.com/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "ITcares (iPhone buyback)",
+     "kind": "buyback",
+     "url": "https://itcares.ca/itcares-mobile/rachat-cellulaire.html",
+     "buys": [
+      "iPhone 11 and newer, working or broken"
+     ],
+     "deal": "sell-outright",
+     "dealNote": "They buy iPhone 11 and newer models, including broken ones, and pay cash on the spot once you accept the offer. You can instead take the value as credit toward a refurbished iPhone or iPad. You can ask for an online evaluation first.",
+     "collects": "unknown",
+     "phone": "1-888-711-9428",
+     "caution": "The buyback page lists only iPhone 11 and newer and does not give a street address, so confirm where to go before you set out.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://itcares.ca/itcares-mobile/rachat-cellulaire.html"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Éco-Dépôt Montréal",
+     "kind": "used-dealer",
+     "url": "https://ecodepotmontreal.com/en-us/pages/donations-purchasing-pickup",
+     "buys": [
+      "exceptional pieces only: designer, antique, mid-century, collectibles or valuable collections"
+     ],
+     "refuses": [
+      "broken, incomplete or needing major repair",
+      "upholstery with stains, odours or heavy wear",
+      "pet damage",
+      "significant sun fading",
+      "used mattresses and bed frames (taken for a $25 fee)"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Most items come in as donations with no payment. If you flag an exceptional piece when you submit photos and they are interested, they will discuss an offer. Final approval always happens in person.",
+     "collects": "conditional",
+     "locationsNote": "Drop-off at 187 Rue Richer, Lachine; 2117 Rue Rachel E; and 1307 Mont-Royal Ave E. Pickup only for large quantities or desirable collections.",
+     "phone": "514-947-6787",
+     "caution": "Payment is the exception, not the rule. Ordinary furniture is treated as a donation, so ask for an offer before you drop anything off.",
+     "cats": [
+      "furniture"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://ecodepotmontreal.com/en-us/pages/donations-purchasing-pickup",
+      "https://ecodepotmontreal.com/en-us/collections/tous-les-meubles"
+     ],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Antiquité S.G.",
+     "kind": "used-dealer",
+     "url": "https://www.antiquitesg.ca/",
+     "buys": [
+      "antique furniture and objects",
+      "estate contents (achat succession)"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Their estate-buying section says they evaluate and buy antique objects and furniture. The site does not say how they pay.",
+     "collects": "unknown",
+     "singleAddress": "641 Rue St Pierre, Terrebonne, QC",
+     "phone": "(819) 383-3585",
+     "caution": "Open by appointment only, in Terrebonne on the North Shore. The site does not state payment method, so ask.",
+     "cats": [
+      "furniture"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.antiquitesg.ca/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
     }
    ]
   },
@@ -988,6 +1543,222 @@
      "phone": "",
      "caution": "Condition standards are strict — their own line is \"No one is buying something dirty, worn, needing repair or is more than 3 years old... unless it's Chanel\" — so a wardrobe cleared from a long-closed closet may be turned away. The consignment route pays a higher percentage but you wait for the sale and must clear $500 in a season; the outright buy pays less and ends the transaction that day.",
      "noPremises": true
+    },
+    {
+     "name": "Luxury Diamonds",
+     "kind": "jeweller",
+     "url": "https://luxurydiamonds.ca/pages/sell-your-watch",
+     "buys": [
+      "Rolex (Submariner, Daytona, Datejust, GMT-Master II)",
+      "Patek Philippe",
+      "Audemars Piguet",
+      "Cartier",
+      "other luxury watches"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Send the brand, model and condition through their online form and they reply with a no-obligation quote, usually the same business day. If you accept, they inspect the watch and pay you the same day. You can also bring the watch to the showroom for an in-person valuation. The site does not say whether payment is cash or e-transfer.",
+     "collects": "no",
+     "singleAddress": "1199 West Pender Street, Unit 608, Vancouver, BC",
+     "phone": "604-360-4858",
+     "caution": "The site does not list hours or how you are paid, so confirm the payment method and book a time before you go.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://luxurydiamonds.ca/pages/sell-your-watch"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Richmond Luxury & Loan",
+     "kind": "pawn",
+     "url": "https://www.richmondluxuryloan.com/collections/sell-or-pawn-your-luxury-watch-in-vancouver",
+     "buys": [
+      "Rolex",
+      "Omega",
+      "Cartier",
+      "Patek Philippe",
+      "Breitling",
+      "IWC",
+      "Audemars Piguet",
+      "Tudor",
+      "Grand Seiko",
+      "Panerai",
+      "TAG Heuer",
+      "other Swiss luxury brands"
+     ],
+     "deal": "both",
+     "dealNote": "You can sell your luxury watch outright for same-day payment or use it as collateral for a short-term loan and keep ownership. The site mentions same-day cash, and e-transfer on its Cartier section. Bring the watch in for an evaluation.",
+     "collects": "no",
+     "singleAddress": "3779 Sexsmith Rd, Unit 2187, Richmond, BC",
+     "phone": "604-233-0111",
+     "caution": "This is a pawn and loan shop. Say clearly that you want to sell, not pawn, so you are quoted a purchase price rather than a loan amount.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.richmondluxuryloan.com/collections/sell-or-pawn-your-luxury-watch-in-vancouver"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12",
+     "pawnWarning": true
+    },
+    {
+     "name": "Canada Gold Vancouver",
+     "kind": "jeweller",
+     "url": "https://canadagold.ca/locations/vancouver/watch/",
+     "buys": [
+      "high-end mechanical watches in steel or gold",
+      "Rolex",
+      "Omega",
+      "Tudor",
+      "Cartier",
+      "Breitling",
+      "Patek Philippe",
+      "IWC",
+      "Audemars Piguet",
+      "Tiffany"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Bring your watch in for a free, no-obligation quote based on its current value. If you decide to sell, they pay you cash on the spot.",
+     "collects": "no",
+     "singleAddress": "2490 Main St, Vancouver, BC",
+     "phone": "604-876-4653",
+     "caution": "Their watch page names high-end mechanical watches, so a fashion or quartz watch may only be valued for its metal, if at all.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://canadagold.ca/locations/vancouver/watch/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Gold Vancouver",
+     "kind": "jeweller",
+     "url": "https://www.goldvancouver.ca/vancouver-gold-buyer",
+     "buys": [
+      "Rolex",
+      "Cartier",
+      "Patek Philippe",
+      "Vacheron Constantin",
+      "Audemars Piguet",
+      "Omega",
+      "Breitling",
+      "Piaget",
+      "Panerai"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Gold Vancouver says it is interested in buying better watches and offers instant payouts. It works from a downtown office suite and asks you to book an appointment. The site also mentions mail-in and coming to you.",
+     "collects": "conditional",
+     "singleAddress": "700 West Pender St, Suite 750, Vancouver, BC",
+     "phone": "604-629-8918",
+     "caution": "It is an office suite, not a walk-in shop, and the site does not say how you are paid. Book ahead and ask about the payment method.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.goldvancouver.ca/vancouver-gold-buyer"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "PayMore (Vancouver area)",
+     "kind": "buyback",
+     "url": "https://paymore.ca/paymore-vancouver/",
+     "buys": [
+      "iPhones and Android phones",
+      "iPads and tablets",
+      "MacBooks and Windows laptops",
+      "PlayStation, Xbox, Switch, Steam Deck and video games",
+      "smartwatches, headphones, AirPods, speakers",
+      "cameras, drones, GoPros",
+      "some broken devices usable for parts"
+     ],
+     "refuses": [
+      "broken devices they cannot use for parts or refurbishing",
+      "general goods (electronics only)"
+     ],
+     "deal": "sell-outright",
+     "dealNote": "Staff test your device and make an offer. If you accept, they pay cash on the spot, and trade credit is also offered. You must be 18 or older with valid government photo ID.",
+     "collects": "no",
+     "singleAddress": "4534 Main Street, Vancouver, BC",
+     "locationsNote": "The Main Street store is open daily 11 am to 7 pm. PayMore also lists Vancouver-region stores at 1050 Marine Dr (listed as North Vancouver), 13630 72nd Ave in Surrey (Newton) and 15955 Fraser Hwy, Unit 103, Surrey.",
+     "phone": "778-375-5900",
+     "caution": "Bring chargers and remove your accounts first. Only broken devices with parts value are bought.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://paymore.ca/paymore-vancouver/",
+      "https://paymore.ca/regions/vancouver/"
+     ],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Kerrisdale Cameras",
+     "kind": "buyback",
+     "url": "https://kerrisdalecameras.com/trade-ins",
+     "buys": [
+      "most digital cameras",
+      "point-and-shoot and SLR film cameras",
+      "lenses",
+      "flashes and related gear"
+     ],
+     "refuses": [
+      "video cameras",
+      "older digital cameras"
+     ],
+     "deal": "trade-credit",
+     "dealNote": "Kerrisdale Cameras takes used photo gear as a trade-in toward a new purchase or a gift card. Gear is inspected and valued by their head-office team, and online or phone quotes are estimates only. The page does not offer cash.",
+     "collects": "no",
+     "locationsNote": "Stores in Vancouver (2170 West 41st Ave), North Vancouver, Burnaby, Richmond, Coquitlam, Langley and Victoria. Email info@kerrisdalecameras.com.",
+     "caution": "This is trade credit or a gift card, not cash, and trade-ins are not taken after 5 pm. Bring photo ID and all chargers and caps.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://kerrisdalecameras.com/trade-ins"
+     ],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Coast Consignment",
+     "kind": "consignment",
+     "url": "https://coastconsignment.com/how-to-consign/",
+     "buys": [
+      "quality used furniture (consignment)",
+      "home decor"
+     ],
+     "refuses": [
+      "items not seen and approved by the store",
+      "items that are not clean, complete and sale-ready",
+      "tarnished, unpolished silverplate"
+     ],
+     "deal": "consignment-split",
+     "dealNote": "Email clear photos and details to the store. If approved, the item sells on consignment: you receive 40% and the store keeps 60%. You are paid once all your items have sold, by cheque or by e-transfer on request.",
+     "collects": "conditional",
+     "singleAddress": "171 Pemberton Avenue, North Vancouver, BC",
+     "phone": "604-980-1110",
+     "caution": "Signing commits the item for 12 weeks, and pulling it early costs 20% of the high estimate. You pay the movers yourself.",
+     "cats": [
+      "furniture"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.coastconsignment.com/",
+      "https://coastconsignment.com/how-to-consign/"
+     ],
+     "addedIn": "2026-12"
     }
    ]
   },
@@ -1312,6 +2083,149 @@
      "phone": "",
      "caution": "No phone number is published on the site — contact is through their web form. No consignment split is published, so ask for the percentage and the term in writing before leaving anything. Because they offer both cash and consignment, confirm which of the two you are being offered. The buying statement names only 1960s–70s teak and walnut furniture; other vintage goods appear on the site as stock they sell, not as things they have said they buy. Hours listed Wed–Fri 11–6, Sat–Sun 11–5, Tuesday by appointment.",
      "pawnWarning": true
+    },
+    {
+     "name": "Calgary Coin Gallery",
+     "kind": "jeweller",
+     "url": "https://www.calgarycoin.com/pages/sell-watches",
+     "buys": [
+      "wristwatches of all kinds, especially Rolex, Patek Philippe, Breitling, Omega",
+      "pocket watches",
+      "solid gold watches (valued on gold content)"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Bring your watch in for a same-day appraisal and no-obligation offer, or contact them first to arrange secure shipping. They may open the case back to check authenticity and condition. The page does not say how sellers are paid.",
+     "collects": "no",
+     "singleAddress": "1404 Centre St SE, Calgary, AB",
+     "phone": "403-266-5262",
+     "caution": "Opening hours are short (Wednesday to Friday 12 to 5, Saturday 12 to 4), and fashion brands may have little resale value.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.calgarycoin.com/pages/sell-watches"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Diamonds Bank",
+     "kind": "jeweller",
+     "url": "https://www.diamondsbank.ca/high-end-watches",
+     "buys": [
+      "Rolex",
+      "Omega",
+      "Patek Philippe",
+      "Cartier",
+      "other luxury watch brands"
+     ],
+     "deal": "sell-outright",
+     "dealNote": "Bring your watch to the downtown store for a free evaluation. If you accept the offer, you are paid cash on the spot. There is no obligation to sell.",
+     "collects": "no",
+     "singleAddress": "540 5 Ave SW, Calgary, AB",
+     "phone": "403-243-1003",
+     "caution": "The page does not list hours, so call before you go.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.diamondsbank.ca/high-end-watches"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "PayMore Whitehorn",
+     "kind": "buyback",
+     "url": "https://paymore.ca/paymore-whitehorn/",
+     "buys": [
+      "iPhones and Android phones",
+      "tablets and iPads",
+      "MacBooks and Windows laptops",
+      "PlayStation, Xbox, Switch and video games",
+      "smartwatches, cameras, drones, GoPros, headphones, speakers",
+      "some broken devices usable for parts"
+     ],
+     "refuses": [
+      "broken devices they cannot use for parts or refurbishing"
+     ],
+     "deal": "sell-outright",
+     "dealNote": "Staff test your device and pay cash on the spot if you accept, with trade credit as an option. You must be 18 or older with valid government photo ID.",
+     "collects": "no",
+     "singleAddress": "3550 32nd Ave NE, Unit 115, Calgary, AB",
+     "phone": "403-483-4740",
+     "caution": "Hours are shorter on weekends (10 am to 4 pm). Remove your accounts and bring chargers.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://paymore.ca/paymore-whitehorn/"
+     ],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Vistek Calgary",
+     "kind": "buyback",
+     "url": "https://www.vistek.ca/sell-your-used-photography-gear",
+     "buys": [
+      "DSLR and mirrorless cameras",
+      "lenses and flashes",
+      "cinema and pro-video cameras",
+      "audio gear",
+      "tripods and lighting",
+      "film equipment"
+     ],
+     "refuses": [
+      "enlargers and darkroom gear",
+      "hard drives and monitors",
+      "drones and gimbals",
+      "printers",
+      "gear needing repair or with unreadable serial numbers"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Fill out the online form for an estimate, then drop the gear at the store or ship it. After inspection they make an offer, and if you accept they pay by electronic funds transfer, usually within 5 business days.",
+     "collects": "no",
+     "singleAddress": "1231 10th Avenue SW, Calgary, AB",
+     "phone": "403-244-0333",
+     "caution": "Gear must be in working order, and if you decline you must collect it within 15 business days.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.vistek.ca/sell-your-used-photography-gear",
+      "https://www.vistek.ca/about/contact"
+     ],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "The Camera Store",
+     "kind": "buyback",
+     "url": "https://thecamerastore.com/pages/used-gear",
+     "buys": [
+      "DSLR and mirrorless cameras",
+      "lenses and flash units",
+      "cinema and video equipment",
+      "audio, lighting and support gear"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Fill out the online form for an estimate, then drop the gear off in Calgary or ship it. Once it is evaluated and accepted, they arrange payment. The page does not say whether that is cash or trade credit.",
+     "collects": "no",
+     "singleAddress": "802 11th Ave SW, Calgary, AB",
+     "phone": "403-234-9935",
+     "caution": "Ask whether the offer is cash or store credit before you ship or drop off gear.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://thecamerastore.com/pages/used-gear"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
     }
    ]
   },
@@ -1649,6 +2563,132 @@
      "collects": "unknown",
      "caution": "30 days plus a 7-day grace period is the only loan term published. No interest rate, storage charge or service fee is stated anywhere on the site, so ask for the total repayment figure in writing before you agree.",
      "pawnWarning": true
+    },
+    {
+     "name": "Stan's Exchange & Secondhand",
+     "kind": "pawn",
+     "url": "https://stansexchange.ca/",
+     "buys": [
+      "luxury and vintage watches (Rolex, Omega)",
+      "electronics and video games",
+      "furniture",
+      "appliances",
+      "tools, bikes, musical instruments, antiques, jewellery"
+     ],
+     "deal": "both",
+     "dealNote": "Stan's buys items outright and also makes 30-day pawn loans. Its watch guide says it pays an immediate cash payout. For downsizing, they will come to your home or estate to buy items.",
+     "collects": "conditional",
+     "singleAddress": "9520 118 Ave NW, Edmonton, AB",
+     "phone": "780-477-6693",
+     "caution": "The site does not list hours or say how non-watch items are paid for. Say you want to sell, not pawn.",
+     "cats": [
+      "appliance",
+      "electronics",
+      "furniture",
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://stansexchange.ca/",
+      "https://stansexchange.ca/watch-buyer-in-edmonton-guide/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12",
+     "pawnWarning": true
+    },
+    {
+     "name": "WatchCash Edmonton",
+     "kind": "watch-buyer",
+     "url": "https://watchcash.ca/sell-my-watch/edmonton/",
+     "buys": [
+      "Rolex",
+      "Patek Philippe",
+      "Audemars Piguet",
+      "Richard Mille",
+      "Omega",
+      "Cartier",
+      "Tudor",
+      "Hublot",
+      "Breitling",
+      "IWC"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Send photos and the model and they reply with an offer range. Then have the watch appraised at their Edmonton desk or send it with their prepaid, insured shipping label. Once it is authenticated you are paid by bank transfer, wire or certified cheque, with no fees.",
+     "collects": "no",
+     "singleAddress": "9452 51 Ave NW, Unit 301, Edmonton, AB",
+     "phone": "1-866-497-3050",
+     "caution": "This is a national buyer with an appointment desk, not a retail shop. The page is not consistent about same-day payment, so confirm timing.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://watchcash.ca/sell-my-watch/edmonton/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Vistek Edmonton",
+     "kind": "buyback",
+     "url": "https://www.vistek.ca/sell-your-used-photography-gear",
+     "buys": [
+      "DSLR and mirrorless cameras",
+      "lenses and flashes",
+      "cinema and pro-video cameras",
+      "audio gear",
+      "tripods and lighting",
+      "film equipment"
+     ],
+     "refuses": [
+      "enlargers and darkroom gear",
+      "hard drives and monitors",
+      "drones and gimbals",
+      "printers",
+      "gear needing repair or with unreadable serial numbers"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Fill out the online form for an estimate, then drop the gear at the store or ship it. After inspection they make an offer, and if you accept they pay by electronic funds transfer, usually within 5 business days.",
+     "collects": "no",
+     "singleAddress": "10569 109th Street NW, Edmonton, AB",
+     "phone": "780-484-0333",
+     "caution": "Gear must be in working order, and if you decline you must collect it within 15 business days.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.vistek.ca/sell-your-used-photography-gear",
+      "https://www.vistek.ca/about/contact"
+     ],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "McBain Camera",
+     "kind": "buyback",
+     "url": "https://mcbaincamera.com/trade-ins.php",
+     "buys": [
+      "most cameras, from vintage Leica to current mirrorless",
+      "lenses",
+      "flashes and other photo gear"
+     ],
+     "refuses": [
+      "items with low resale value"
+     ],
+     "deal": "quote-first",
+     "dealNote": "McBain will quote to buy your gear or take it as a trade-in toward new or used gear or store credit. Trade-ins can earn up to a 20% bonus. Appraisals take 1 to 2 weeks, there are no phone quotes, and large collections can be picked up.",
+     "collects": "conditional",
+     "locationsNote": "Stores at Mayfield Square and Southgate Centre in Edmonton, plus St. Albert Centre and Sherwood Park. Email tradein@mcbaincamera.com.",
+     "phone": "780-420-0404",
+     "caution": "The page does not say a straight sale is paid in cash, and appraisals can take up to two weeks.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://mcbaincamera.com/trade-ins.php"
+     ],
+     "addedIn": "2026-12"
     }
    ]
   },
@@ -2035,6 +3075,136 @@
      "caution": "A buyout and a consignment are different transactions and produce different numbers for the same item. No address is published on their site, so confirm where you are going before travelling with valuables.",
      "pawnWarning": true,
      "noPremises": true
+    },
+    {
+     "name": "Howard Fine Jewellers",
+     "kind": "jeweller",
+     "url": "https://howard.ca/pages/sell-your-jewellery",
+     "buys": [
+      "luxury watches",
+      "diamonds",
+      "jewellery",
+      "precious metals"
+     ],
+     "deal": "sell-outright",
+     "dealNote": "You call, use the button or fill in the form, and they arrange a private consultation with a free estimate and no obligation. Once you accept, they pay immediately for most items, in cash or as a store credit note. A separate trade-in program gives Howard credit toward your next purchase.",
+     "collects": "no",
+     "locationsNote": "Flagship at 220 Sparks Street, Ottawa, and a boutique in the Fairmont Château Laurier, 1 Rideau Street.",
+     "phone": "613-238-3300",
+     "caution": "Immediate payment applies to most items, not all, so ask whether your watch will be paid on the spot or credited.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://howard.ca/pages/sell-your-jewellery",
+      "https://howard.ca/pages/trade-in-trade-up",
+      "https://howard.ca/collections/premier-pre-owned-watches"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "RCP Plus",
+     "kind": "buyback",
+     "url": "https://rcpplus.com/",
+     "buys": [
+      "used phones"
+     ],
+     "deal": "quote-first",
+     "dealNote": "This phone shop says it buys your phone. You send the model on WhatsApp for a quick quote. The site does not say how payment is made.",
+     "collects": "no",
+     "singleAddress": "1 Nicholas St, Ottawa, ON",
+     "phone": "613-422-6960",
+     "caution": "The site does not say whether they pay cash, so confirm payment method when you get your quote.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://rcpplus.com/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Deviceli",
+     "kind": "buyback",
+     "url": "https://deviceli.ca/pages/at-a-glance",
+     "buys": [
+      "phones",
+      "tablets",
+      "laptops",
+      "smartwatches",
+      "headphones",
+      "game consoles",
+      "broken devices (they still make an offer)"
+     ],
+     "deal": "sell-outright",
+     "dealNote": "Ottawa-based buyer of phones, tablets, laptops and other devices, including broken ones. Sellers are paid by Interac e-Transfer or cash on the day the device passes inspection, never in store credit.",
+     "collects": "unknown",
+     "locationsNote": "Ottawa-based with no storefront.",
+     "phone": "(613) 663-7072",
+     "caution": "There is no storefront, so agree on where and how the hand-off happens before you meet.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://deviceli.ca/pages/at-a-glance"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "SELLPHONES",
+     "kind": "buyback",
+     "url": "https://isellphones.ca/",
+     "buys": [
+      "phones",
+      "tablets",
+      "watches",
+      "laptops",
+      "consoles"
+     ],
+     "deal": "sell-outright",
+     "dealNote": "They buy phones, tablets, laptops and consoles, with instant estimates for iPhones and text or email quotes for other models. You are paid the same day by Interac e-Transfer, or in cash for local pickup in Ottawa-Gatineau.",
+     "collects": "conditional",
+     "locationsNote": "Based in Ottawa and Gatineau. No street address listed.",
+     "phone": "+1 (613) 986-6110",
+     "caution": "No street address is listed, so arrange the meeting place in advance and meet somewhere public.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://isellphones.ca/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Mostly Danish",
+     "kind": "used-dealer",
+     "url": "https://mostlydanish.com/",
+     "buys": [
+      "authentic mid-century Danish and Scandinavian furniture"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Their FAQ says they buy and sell authentic mid-century Danish and Scandinavian furniture. The site does not describe a selling process, so start through their contact page or by phone.",
+     "collects": "unknown",
+     "singleAddress": "381 Richmond Road, Ottawa, ON",
+     "phone": "613-291-2204",
+     "caution": "They only want authentic Danish and Scandinavian mid-century pieces, so send photos and maker marks first.",
+     "cats": [
+      "furniture"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://mostlydanish.com/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
     }
    ]
   },
@@ -2321,6 +3491,186 @@
      "singleAddress": "",
      "phone": "(204) 661-4653",
      "caution": "Their site states 'we require a piece of photo ID (to help the authorities ensure the items are not stolen)' - bring it. Check the specific branch before travelling: the South branch closes Wednesdays, the West branch closes Mondays, and both shut at 4pm on the days they do open, so only the Henderson Highway branch keeps anything like full hours. War medals and older coins can carry collector interest that has nothing to do with their metal content, and this is a buyer that values gold by weight and purity - have anything unusual looked at by a collector or numismatist before selling it by weight."
+    },
+    {
+     "name": "IJL (Independent Jewellers)",
+     "kind": "watch-buyer",
+     "url": "https://ijl.ca/pages/sell-your-timepiece",
+     "buys": [
+      "pre-owned Rolex",
+      "other premium luxury watches such as Omega, Patek Philippe, Audemars Piguet, Cartier and Tudor"
+     ],
+     "refuses": [
+      "the site does not list exclusions, but says it will tell you right away if it is not currently buying a given brand or model"
+     ],
+     "deal": "quote-first",
+     "dealNote": "You start with an online pre-screen, sending photos of the front, back and dial plus details on box, papers and recent service. If the watch passes, you bring it to the Winnipeg showroom for inspection and IJL makes a written offer that you accept by email. Payment starts the same day the deal is final: Interac e-Transfer for amounts up to $10,000, usually within 24 hours, or a business cheque for larger amounts, usually ready in 1 to 2 business days.",
+     "collects": "no",
+     "singleAddress": "493 Notre Dame Ave., Winnipeg, Manitoba",
+     "phone": "204-774-5544",
+     "caution": "The page says to allow 1 to 2 business days for inspection at the showroom, so plan to leave the watch with them for a short time before you get a final offer.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://ijl.ca/pages/sell-your-timepiece",
+      "https://ijl.ca/pages/rolex-contact-us"
+     ],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Techfleet (Winnipeg drop-off)",
+     "kind": "buyback",
+     "url": "https://techfleet.ca/pages/sell-your-phone-winnipeg",
+     "buys": [
+      "phones",
+      "tablets",
+      "laptops and desktops",
+      "game consoles",
+      "smartwatches",
+      "monitors and cameras"
+     ],
+     "refuses": [
+      "phones still locked to an account",
+      "blacklisted devices",
+      "devices still signed in to iCloud or Google"
+     ],
+     "deal": "sell-outright",
+     "dealNote": "Get an online quote, which is held for 14 days, then drop the device at the Ness Ave location with no appointment or mail it with a free label. At the drop-off you can be paid cash on the spot once the device is checked, or choose Interac e-Transfer or store credit. Mailed devices are paid the day the device is checked. Cracked screens are accepted at a lower offer, and you can decline a revised offer and get the device back free.",
+     "collects": "no",
+     "singleAddress": "4-1855 Ness Ave, Winnipeg, Manitoba",
+     "phone": "(204) 977-7090",
+     "caution": "Sign out of iCloud or Google and unlock the device before you go. The site says a locked device cannot be bought and a mismatched model will not be returned free.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://techfleet.ca/pages/sell-your-phone-winnipeg"
+     ],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "PNP Games",
+     "kind": "buyback",
+     "url": "https://pnpgamesonline.com/",
+     "buys": [
+      "video games for nearly every system",
+      "retro games",
+      "consoles"
+     ],
+     "refuses": [
+      "the site does not list exclusions"
+     ],
+     "deal": "quote-first",
+     "dealNote": "PNP Games says it will buy, sell and trade for nearly every system, and trades are only done in person at its Winnipeg stores. You can request an online quote for up to five items, but it is approximate and can change daily. The exact offer comes from an in-store appraisal.",
+     "collects": "no",
+     "locationsNote": "Three Winnipeg stores: 915 McLeod Ave, 2609 Portage Ave and 160 Meadowood Drive.",
+     "caution": "The site does not say whether trade-ins are paid in cash or store credit, so ask before you bring a big box of games.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://pnpgamesonline.com/",
+      "https://pnpgamesonline.com/about-us/"
+     ],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "THINGS (supporting the Royal Winnipeg Ballet)",
+     "kind": "consignment",
+     "url": "https://www.thingsforrwb.com/consign",
+     "buys": [
+      "furniture and home decor",
+      "artwork and decorative objects",
+      "dinnerware, silverware, glassware and serving pieces",
+      "jewellery valued at $30 or more"
+     ],
+     "refuses": [
+      "items valued at $25 or less",
+      "items not in very good to excellent condition with strong buyer appeal"
+     ],
+     "deal": "consignment-split",
+     "dealNote": "You agree on items with the consignment team and either set the price together or let them price it. You receive 60% of the final sale price and THINGS keeps 40%. Large items are usually consigned for 6 months and smaller items for 4 months, and unsold items are returned to you or can be donated. You sign a consignment contract.",
+     "collects": "unknown",
+     "singleAddress": "913 Corydon Ave, Winnipeg, Manitoba",
+     "phone": "(204) 284-7331",
+     "caution": "Consignment appointments are booked by phone or in person on Tuesdays only, and the page does not say how or when consignors are paid.",
+     "cats": [
+      "furniture"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.thingsforrwb.com/consign"
+     ],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Dominion Auctions",
+     "kind": "auction",
+     "url": "https://dominionantiques.com/consign-item-for-sale/",
+     "buys": [
+      "mid-century and fine antique furniture",
+      "hand-knotted wool and silk carpets",
+      "gold jewellery and sterling silver",
+      "Canadian and international fine art",
+      "Chinese antiques and collectables"
+     ],
+     "refuses": [
+      "no set refusal list; they tell you whether an item is a good fit for their buyers"
+     ],
+     "deal": "consignment-split",
+     "dealNote": "Dominion describes and photographs your items, lists them on an international online auction platform and runs a week-long auction. Commission is charged on a sliding scale based on item quality, and they can estimate an expected hammer price before you consign. You are paid, with a detailed sales report, about a month after the auction.",
+     "collects": "no",
+     "singleAddress": "424 Graham Ave, Winnipeg, Manitoba",
+     "phone": "(204) 477-5353",
+     "caution": "Commission rates are not published, so ask for the rate on your item before you sign. Drop-offs at the warehouse are by appointment.",
+     "cats": [
+      "furniture"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://dominionantiques.com/consign-item-for-sale/",
+      "https://dominionantiques.com/contact/",
+      "https://dominionantiques.com/"
+     ],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Neighbourhood Auctions",
+     "kind": "auction",
+     "url": "https://www.neighbourhoodauctions.com/consign-1",
+     "buys": [
+      "estates",
+      "high-end collections",
+      "vintage and antique furniture with pre-approval",
+      "liquidation goods"
+     ],
+     "refuses": [
+      "modern furniture, china cabinets and desks",
+      "used mattresses, bedding and most used clothing",
+      "renovation materials",
+      "small kitchen appliances unless new or vintage",
+      "drop-offs of only a few items"
+     ],
+     "deal": "consignment-split",
+     "dealNote": "Send a list or photos and staff decide whether items suit auction. Fees are charged per lot on a sliding scale: 35% on lots of $10 to $50, 25% on $51 to $300, 20% on $301 to $1,000 and 15% on $1,001 to $5,000, and lots under $10 pay nothing out. You are paid by cheque with a detailed invoice, mailed within two weeks of the sale or picked up at the office.",
+     "collects": "no",
+     "singleAddress": "263 Stanley Street, Winnipeg, Manitoba",
+     "phone": "(204) 306-0024",
+     "caution": "Under the consignor contract, unsold items are forfeited to the company to donate or discard, and unsold furniture you cannot retrieve can carry a dumping fee of $100 or more. You must bring items in yourself.",
+     "cats": [
+      "furniture"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://neighbourhoodauctions.com/",
+      "https://www.neighbourhoodauctions.com/consign-1",
+      "https://www.neighbourhoodauctions.com/faq"
+     ],
+     "addedIn": "2026-12"
     }
    ]
   },
@@ -2513,6 +3863,34 @@
      "singleAddress": "249, rue Saint-Vallier Est, Québec, QC G1K 3P4",
      "phone": "(418) 977-0800",
      "caution": "Do not assume cash: their own stated policy is exchange credit, with money only for retro articles. Do not phone for a valuation either — they state they do not quote by phone and require photos or a list sent by Messenger or email first. Expect a 24 to 48 hour wait after drop-off while items are tested. Email contact@laplanquejeuxvideo.ca."
+    },
+    {
+     "name": "Maison Edouard Antiquaire",
+     "kind": "used-dealer",
+     "url": "https://www.maisonedouardantiquaire.com/antiquaire-quebec",
+     "buys": [
+      "antique and traditional Québec furniture",
+      "decorative and vintage objects",
+      "silverware",
+      "antique jewellery and collector watches",
+      "paintings and sculptures",
+      "gold"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Their Québec City page says they buy antiques in the city and surrounding area and offer home visits Monday to Saturday, 8 a.m. to 7 p.m. They offer a price based on market value. The page does not list payment methods.",
+     "collects": "conditional",
+     "phone": "438 995-9335",
+     "caution": "The same page says they travel across Greater Montréal, so confirm by phone that they will come to Québec City before you book.",
+     "cats": [
+      "furniture",
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.maisonedouardantiquaire.com/antiquaire-quebec"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
     }
    ]
   },
@@ -2813,6 +4191,247 @@
      "dealNote": "IMPORTANT - this is a trade, not a cash sale, and it is not consignment either. Their site states they do not pay cash in store for used books; you receive trade credit instead. Their stated terms: \"75% of your purchase can be credit, 25% has to be cash.\" Trade credit is valid for one year from the last date on the card, is transferable to friends and family, and cannot be redeemed without the physical slip.",
      "collects": "unknown",
      "caution": "If your goal is money rather than books, this outlet does not meet it: you leave with store credit, not cash, the credit cannot cover a whole future purchase because 25% still has to be paid in cash, and it lapses a year after the last date on the card."
+    },
+    {
+     "name": "Oliver Jewellery (Hamilton)",
+     "kind": "jeweller",
+     "url": "https://www.oliverjewellery.ca/pages/sell-watches-in-hamilton",
+     "buys": [
+      "Rolex, Cartier, Omega, Patek Philippe, Audemars Piguet",
+      "TAG Heuer, Tudor, Breitling and other luxury brands",
+      "designer handbags and jewellery"
+     ],
+     "deal": "both",
+     "dealNote": "Walk in with no appointment for an offer while you wait. Accept and you are paid by cash or e-transfer in minutes. The company also offers loans against items.",
+     "collects": "no",
+     "singleAddress": "86 Mall Road, Hamilton, ON",
+     "locationsNote": "Part of a seven-store group across the GTA and Hamilton.",
+     "caution": "The Hamilton page lists no phone number or hours, so check before making the trip.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.oliverjewellery.ca/pages/sell-watches-in-hamilton",
+      "https://www.oliverjewellery.ca/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12",
+     "pawnWarning": true
+    },
+    {
+     "name": "WatchCash Hamilton",
+     "kind": "watch-buyer",
+     "url": "https://watchcash.ca/sell-my-watch/hamilton/",
+     "buys": [
+      "Rolex and other luxury watches"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Ask for a free quote, then visit or mail the watch with a prepaid insured label. Once it is authenticated you are paid the same day by bank transfer, wire or certified cheque, with no fees deducted.",
+     "collects": "no",
+     "singleAddress": "1 Hunter St E #100, Hamilton, ON",
+     "phone": "1 (866) 497-3050",
+     "caution": "Payment is by transfer or certified cheque, not cash, and the site does not list hours, so book a time first.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://watchcash.ca/sell-my-watch/hamilton/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "G.W. Thompson Jeweller & Pawnbroker",
+     "kind": "pawn",
+     "url": "https://www2.thompsonpawnbroker.com/pawn/",
+     "buys": [
+      "watches, including luxury timepieces",
+      "gold, silver and platinum jewellery",
+      "electronic equipment",
+      "tools and musical instruments"
+     ],
+     "deal": "both",
+     "dealNote": "Bring the item in and choose to sell it outright or use it as collateral for a loan. Approved purchases are paid in cash on the spot.",
+     "collects": "no",
+     "singleAddress": "190 King St. E., Hamilton, ON",
+     "phone": "905-525-9448",
+     "caution": "Make clear you want to sell, not pawn, since the shop does both. The site does not list ID rules, so bring photo ID.",
+     "cats": [
+      "electronics",
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www2.thompsonpawnbroker.com/",
+      "https://www2.thompsonpawnbroker.com/pawn/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12",
+     "pawnWarning": true
+    },
+    {
+     "name": "PayMore Hamilton",
+     "kind": "buyback",
+     "url": "https://hamiltonon.paymore.ca/",
+     "buys": [
+      "phones, tablets and laptops",
+      "video games and consoles",
+      "cameras, drones and headphones",
+      "monitors, speakers, power tools and some broken electronics"
+     ],
+     "deal": "sell-outright",
+     "dealNote": "Bring items in for an offer and take instant cash the same day, or choose store credit that never expires.",
+     "collects": "no",
+     "singleAddress": "86 Mall Road, Hamilton, ON",
+     "phone": "(365) 317-8393",
+     "caution": "Closed Sundays, and the site does not say whether ID is needed, so bring photo ID.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://hamiltonon.paymore.ca/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Mobile Klinik CF Lime Ridge",
+     "kind": "buyback",
+     "url": "https://mobileklinik.ca/sell-your-phone",
+     "buys": [
+      "smartphones and tablets, most makes",
+      "phones that need repair"
+     ],
+     "deal": "trade-credit",
+     "dealNote": "Get an instant online quote, then bring the phone to the store where a technician confirms the value and wipes it. The value is given as credit toward in-store purchases such as a pre-owned phone, not cash.",
+     "collects": "no",
+     "singleAddress": "999 Upper Wentworth Street, Hamilton, ON",
+     "locationsNote": "Also a Mobile Klinik at Meadowlands in Ancaster.",
+     "phone": "289-246-6033",
+     "caution": "You get store credit, not cash, and ID is required for every device they buy.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://mobileklinik.ca/sell-your-phone",
+      "https://mobileklinik.ca/stores/hamilton"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Appliance Girl",
+     "kind": "used-dealer",
+     "url": "https://appliancegirl.ca/blogs/news/we-buy-used-appliances",
+     "buys": [
+      "gently used, working washers",
+      "dryers",
+      "stoves",
+      "refrigerators"
+     ],
+     "refuses": [
+      "appliances that are not working"
+     ],
+     "deal": "quote-first",
+     "dealNote": "They buy working appliances that meet their condition standards and say sellers can earn cash. Pickup options are offered, but the page does not give payment method, timing or pickup fees.",
+     "collects": "conditional",
+     "singleAddress": "45 Dalkeith Drive, Unit 2, Brantford, ON",
+     "locationsNote": "Based in Brantford, about 40 km from Hamilton. The site does not state a service area.",
+     "phone": "905 529 2319",
+     "caution": "The page gives no age limits or pickup area, so confirm they will come to you before you disconnect anything.",
+     "cats": [
+      "appliance"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://appliancegirl.ca/blogs/news/we-buy-used-appliances"
+     ],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "MIW Vintage (collects in Hamilton)",
+     "kind": "used-dealer",
+     "url": "https://www.miwvintage.com/pages/sell-your-stuff-to-miw",
+     "buys": [
+      "mid-century modern and Scandinavian furniture",
+      "credenzas, dressers, dining sets, seating",
+      "vintage lighting and hi-fi consoles"
+     ],
+     "refuses": [
+      "brand-new furniture and mattresses",
+      "water-damaged or mouldy pieces",
+      "modern reproductions",
+      "current retail furniture"
+     ],
+     "deal": "sell-outright",
+     "dealNote": "Text or email photos for an offer. Most pieces are bought outright and paid by cash or e-transfer when they collect, and Hamilton is on their pickup list.",
+     "collects": "conditional",
+     "locationsNote": "Based at 110 Hollinger Rd, East York (Toronto). Hamilton is listed as a collection area.",
+     "phone": "647-888-6373",
+     "caution": "They focus on vintage and design pieces, so ordinary modern furniture is unlikely to get an offer.",
+     "cats": [
+      "furniture"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.miwvintage.com/pages/sell-your-stuff-to-miw"
+     ],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Zoey's Consignment",
+     "kind": "consignment",
+     "url": "https://zoeys.ca/pages/how-to-consign",
+     "buys": [
+      "upscale used furniture and decor on consignment"
+     ],
+     "deal": "consignment-split",
+     "dealNote": "Call first for small items, or email photos for large pieces, and a free home visit may be arranged. The store displays, advertises and sells items on a sliding price scale that drops over time. The pages read do not state the split or payment timing.",
+     "collects": "no",
+     "locationsNote": "Burlington, next door to Hamilton. Street address not shown on the pages read.",
+     "caution": "You must get items to the store yourself or pay a driver, and you are not paid until the piece sells.",
+     "cats": [
+      "furniture"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://zoeys.ca/",
+      "https://zoeys.ca/pages/how-to-consign"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Visbids (auction consignment)",
+     "kind": "auction",
+     "url": "https://www.visbids.com/services/consignment-services/",
+     "buys": [
+      "quality furnishings and antiques",
+      "collectibles, silver, clocks and fine art",
+      "jewellery and vintage toys"
+     ],
+     "refuses": [
+      "items not in good, saleable condition"
+     ],
+     "deal": "consignment-split",
+     "dealNote": "Book a consultation at home, at one of their facilities or online. Items sell at auction, they deduct the agreed commission and pay you the balance, usually within 15 business days after the buyer collects, with a sales report.",
+     "collects": "unknown",
+     "locationsNote": "Facilities in Brantford and Milton. The site says it serves Hamilton, Kitchener-Waterloo and London among other areas.",
+     "phone": "519-803-3945",
+     "caution": "The commission rate is not published, so get it in writing before you consign.",
+     "cats": [
+      "furniture"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.visbids.com/services/consignment-services/",
+      "https://www.visbids.com/contact-us/"
+     ],
+     "addedIn": "2026-12"
     }
    ]
   },
@@ -3105,6 +4724,160 @@
      "locationsNote": "One Kitchener store. Hours on their site: Mon-Sat 10:00-18:00, Sun 11:00-15:00. Their site also lists a text line, (249) 501-5601.",
      "phone": "(226) 812-1333",
      "caution": "No payout percentage is published, so the offer is whatever they quote on the day. Their site offers a choice of cash or store credit but does not state the value of either, so ask for both figures before deciding. Back up and sign out of your own accounts before handing a device over — removing an activation lock afterwards is difficult."
+    },
+    {
+     "name": "SimplyFixIT Kitchener-Waterloo",
+     "kind": "buyback",
+     "url": "https://simplyfixit.ca/",
+     "buys": [
+      "phones in any condition",
+      "tablets",
+      "laptops",
+      "devices with cracked screens"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Get a free quote with no obligation to sell. The site says they buy phones, tablets and laptops in any condition but does not say how sellers are paid.",
+     "collects": "no",
+     "singleAddress": "75 King St S, Waterloo, ON",
+     "locationsNote": "Also a store at 112 Main St, Cambridge, (519) 589-6320.",
+     "phone": "(519) 589-6584",
+     "caution": "A customer review on the site says the in-store offer came in lower than the online value, so confirm the price before you go.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://simplyfixit.ca/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Mobile Klinik Fairview Park",
+     "kind": "buyback",
+     "url": "https://mobileklinik.ca/sell-your-phone",
+     "buys": [
+      "smartphones and tablets, most makes",
+      "phones that need repair"
+     ],
+     "deal": "trade-credit",
+     "dealNote": "Get an instant online quote, then bring the phone to the store where a technician confirms the value and wipes it. The value is given as credit toward in-store purchases, not cash.",
+     "collects": "no",
+     "singleAddress": "2960 Kingsway Drive, Kitchener, ON",
+     "locationsNote": "Also stores at The Boardwalk and Conestoga Mall in Waterloo.",
+     "phone": "226-243-4214",
+     "caution": "You get store credit, not cash, and ID is required.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://mobileklinik.ca/sell-your-phone",
+      "https://mobileklinik.ca/stores/kitchener/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Virtual Video Game Store",
+     "kind": "buyback",
+     "url": "https://www.virtualvideogamestore.com/info-and-services.html",
+     "buys": [
+      "video games",
+      "game systems",
+      "accessories and anything video game related"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Contact them by email or text with what you have. They pick up locally in Kitchener, Waterloo, Cambridge and Guelph, and cash is used only for local deals.",
+     "collects": "conditional",
+     "locationsNote": "Kitchener based, no storefront address listed.",
+     "caution": "There is no street address or phone number on the site, so agree the price in writing before meeting.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.virtualvideogamestore.com/info-and-services.html"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "JT Appliances",
+     "kind": "used-dealer",
+     "url": "https://jtappliances.ca/",
+     "buys": [
+      "used appliances as trade-ins"
+     ],
+     "deal": "trade-credit",
+     "dealNote": "Trade-ins are welcome. They test and evaluate each trade-in at the shop before making an offer. The site does not say whether they pay cash for appliances without a purchase.",
+     "collects": "unknown",
+     "singleAddress": "215 Queen St W, Cambridge, ON",
+     "locationsNote": "Hespeler, Cambridge, part of Waterloo Region.",
+     "phone": "(416) 984-9199",
+     "caution": "This is a trade-in offer, so ask whether they will buy outright if you are not buying from them.",
+     "cats": [
+      "appliance"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://jtappliances.ca/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Bits & Pieces Furniture & Decor",
+     "kind": "consignment",
+     "url": "https://bits-and-pieces.ca/how-to-sell-through-us/",
+     "buys": [
+      "high-end second-hand furniture",
+      "decor items"
+     ],
+     "deal": "consignment-split",
+     "dealNote": "Email photos and measurements for approval, then book a drop-off at the back door. The store prices, displays and sells the items, and cheques for sold items are issued the following month. You can track sales in an online vendor account.",
+     "collects": "no",
+     "locationsNote": "On Gage in Kitchener. The site does not show a street number.",
+     "phone": "(519) 742-4033",
+     "caution": "They do not pick up, and you cannot advertise or pull items elsewhere once they are on consignment.",
+     "cats": [
+      "furniture"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://bits-and-pieces.ca/how-to-sell-through-us/",
+      "https://bits-and-pieces.ca/about-us/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Visbids (auction consignment)",
+     "kind": "auction",
+     "url": "https://www.visbids.com/services/consignment-services/",
+     "buys": [
+      "quality furnishings and antiques",
+      "collectibles, silver, clocks and fine art",
+      "jewellery and vintage toys"
+     ],
+     "refuses": [
+      "items not in good, saleable condition"
+     ],
+     "deal": "consignment-split",
+     "dealNote": "Book a consultation at home, at one of their facilities or online. Items sell at auction, they deduct the agreed commission and pay you the balance, usually within 15 business days after the buyer collects, with a sales report.",
+     "collects": "unknown",
+     "locationsNote": "Facilities in Brantford and Milton. The site says it serves Hamilton, Kitchener-Waterloo and London among other areas.",
+     "phone": "519-803-3945",
+     "caution": "The commission rate is not published, so get it in writing before you consign.",
+     "cats": [
+      "furniture"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.visbids.com/services/consignment-services/",
+      "https://www.visbids.com/contact-us/"
+     ],
+     "addedIn": "2026-12"
     }
    ]
   },
@@ -3422,6 +5195,164 @@
       "Not stated on their site"
      ],
      "caution": "Payment form is not published on their site. Agree what you are getting, and in what form, before you hand anything over."
+    },
+    {
+     "name": "Watches To Buy",
+     "kind": "watch-buyer",
+     "url": "https://watchestobuy.com/sell-watch/",
+     "buys": [
+      "pre-owned watches from collectors"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Email or text a photo and your asking price, or use the online form. Once a price is agreed you ship the watch to their London address and they pay immediately on receipt by PayPal, cheque or bank wire.",
+     "collects": "no",
+     "singleAddress": "3-208 Piccadilly Street, London, ON",
+     "phone": "519-808-7355",
+     "caution": "The process is set up for mail-in and the page lists no hours, so call before dropping by in person.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://watchestobuy.com/sell-watch/",
+      "https://watchestobuy.com/search/papers"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Fast Cell Repair (London)",
+     "kind": "buyback",
+     "url": "https://fastcellrepair.ca/sell-your-device/sell-phone-and-laptops-for-cash-in-london-on/",
+     "buys": [
+      "smartphones",
+      "laptops and tablets",
+      "smartwatches and audio devices",
+      "gaming consoles such as Xbox and Switch"
+     ],
+     "deal": "sell-outright",
+     "dealNote": "Walk in with no appointment. Staff check the screen, battery, buttons and water damage, then pay cash on the spot or by e-transfer, and most deals take under 5 minutes. Slightly damaged devices are accepted at a lower price.",
+     "collects": "no",
+     "singleAddress": "1280 Fanshawe Park Rd W, London, ON",
+     "locationsNote": "Inside the Walmart Supercentre.",
+     "phone": "289 201 8812",
+     "caution": "Posted prices are for devices in good condition, so expect less for wear or damage.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://fastcellrepair.ca/sell-your-device/sell-phone-and-laptops-for-cash-in-london-on/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Cellular Fix",
+     "kind": "buyback",
+     "url": "https://cellularsmartfix.ca/buy-sell-trade/",
+     "buys": [
+      "phones",
+      "tablets",
+      "smartwatches and fitness trackers",
+      "e-readers and music players"
+     ],
+     "deal": "sell-outright",
+     "dealNote": "Bring a device in or mail it for a cash offer, or trade up or down to another device. Mailed devices are paid within 3 business days, and quotes are locked for 30 days. If you disagree on value, they return the item free.",
+     "collects": "no",
+     "singleAddress": "777 Dundas St, London, ON",
+     "phone": "(519) 694-0530",
+     "caution": "Laptops are not named among the devices they buy, so call first if that is what you are selling.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://cellularsmartfix.ca/buy-sell-trade/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Dundas Pawnbrokers",
+     "kind": "pawn",
+     "url": "https://dundaspawnbrokers.ca/",
+     "buys": [
+      "phones, laptops and tablets",
+      "gaming consoles",
+      "guitars, keyboards and amplifiers",
+      "gold, silver and jewellery, including broken pieces"
+     ],
+     "deal": "both",
+     "dealNote": "Walk in and walk out with cash. They buy outright and also offer short-term pawn loans with no credit check.",
+     "collects": "no",
+     "singleAddress": "175 Dundas Street, London, ON",
+     "phone": "(519) 204-7070",
+     "caution": "Say up front that you want to sell rather than pawn. Short Saturday hours and closed Sundays.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://dundaspawnbrokers.ca/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12",
+     "pawnWarning": true
+    },
+    {
+     "name": "SimplyFixIT London",
+     "kind": "buyback",
+     "url": "https://simplyfixit.ca/",
+     "buys": [
+      "phones in any condition",
+      "tablets",
+      "laptops",
+      "devices with cracked screens"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Get a free quote with no obligation to sell. The site says they buy phones, tablets and laptops in any condition but does not say how sellers are paid.",
+     "collects": "no",
+     "singleAddress": "1299 Oxford St E, Unit 4E, London, ON",
+     "phone": "(519) 852-0517",
+     "caution": "Confirm the in-store price matches the online quote before you hand the device over.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://simplyfixit.ca/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Visbids (auction consignment)",
+     "kind": "auction",
+     "url": "https://www.visbids.com/services/consignment-services/",
+     "buys": [
+      "quality furnishings and antiques",
+      "collectibles, silver, clocks and fine art",
+      "jewellery and vintage toys"
+     ],
+     "refuses": [
+      "items not in good, saleable condition"
+     ],
+     "deal": "consignment-split",
+     "dealNote": "Book a consultation at home, at one of their facilities or online. Items sell at auction, they deduct the agreed commission and pay you the balance, usually within 15 business days after the buyer collects, with a sales report.",
+     "collects": "unknown",
+     "locationsNote": "Facilities in Brantford and Milton. The site says it serves Hamilton, Kitchener-Waterloo and London among other areas.",
+     "phone": "519-803-3945",
+     "caution": "The commission rate is not published, so get it in writing before you consign.",
+     "cats": [
+      "furniture"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.visbids.com/services/consignment-services/",
+      "https://www.visbids.com/contact-us/"
+     ],
+     "addedIn": "2026-12"
     }
    ]
   },
@@ -3738,6 +5669,57 @@
      "locationsNote": "Halifax store phone (902) 422-5976 and Dartmouth counter inside Morley's Coffee (902) 407-3899, both taken from their own location pages. Their site also lists Bedford, plus Backstreet stores in Saint John and Fredericton. Street addresses are not published on the pages I could read — call the store to confirm where to bring things.",
      "phone": "(902) 422-5976",
      "caution": "No phone or photo appraisals, so a large collection means hauling it in to find out what it is worth. Ask whether you are being paid cash or store credit before they start sorting, because the site does not say."
+    },
+    {
+     "name": "Halifax Gold",
+     "kind": "jeweller",
+     "url": "https://halifaxgold.ca/sell-to-us/watches/",
+     "buys": [
+      "luxury watches",
+      "gold, silver and platinum"
+     ],
+     "deal": "sell-outright",
+     "dealNote": "Walk in with no appointment for a free evaluation done in front of you. If you accept the offer you are paid on the spot. Metal offers follow current market rates.",
+     "collects": "no",
+     "singleAddress": "1697 Brunswick St. #1, Halifax, NS",
+     "phone": "902-444-7233",
+     "caution": "The watch page does not list which brands they buy or how they pay, so call ahead about your model. Closed Sundays and Mondays.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://halifaxgold.ca/sell-to-us/watches/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "La Mine d'Or",
+     "kind": "jeweller",
+     "url": "https://www.laminedor.com/pages/sell-gold-in-halifax-ns",
+     "buys": [
+      "luxury watches (Rolex, Patek Philippe, Cartier named)",
+      "gold and platinum",
+      "estate jewellery",
+      "large diamonds"
+     ],
+     "deal": "sell-outright",
+     "dealNote": "They buy gold, jewellery, luxury watches and big diamonds and offer instant payment once you accept. You can instead take an extra 15 percent of the gold value as in-store credit.",
+     "collects": "no",
+     "singleAddress": "276 Bedford Hwy, Suite 101, Halifax, NS",
+     "phone": "(902) 457-4745",
+     "caution": "The page does not say whether instant payment is cash, so ask, and compare the cash offer with the store-credit offer.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.laminedor.com/pages/sell-gold-in-halifax-ns",
+      "https://www.laminedor.com/pages/luxury-watches-in-halifax-ns"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
     }
    ]
   },
@@ -4056,6 +6038,161 @@
      "dealNote": "Paid by weight and grade. Their site publishes no prices and tells you to call the office to get their current prices, because rates move with the commodity market - so phone the morning you plan to go. They also offer bins and containers and will pick up household or industrial scrap for larger jobs.",
      "collects": "unknown",
      "caution": "Bring government photo ID. Their site states that, abiding by the BC laws and regulations, they ask customers to have a government ID when bringing in their material. This is not shop policy dressed up as law - see the provincial Act in the regulation note. Separating copper, brass and aluminum out of mixed steel before you arrive is what decides whether you are paid non-ferrous or scrap-steel rates."
+    },
+    {
+     "name": "Meticulous Watches",
+     "kind": "watch-buyer",
+     "url": "https://meticulouswatches.com/pages/we-buy-vintage-watches",
+     "buys": [
+      "vintage watches in any condition, working or not",
+      "Rolex, Tudor, Omega, Heuer, Longines, Patek Philippe and more",
+      "watch parts and watchmaking tools",
+      "collections and watchmaker estates"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Email details and photos of your watch to info@meticulouswatches.com and they reply with an appraisal and offer. You can also put the value toward a watch from their stock. The site does not say how sellers are paid.",
+     "collects": "no",
+     "singleAddress": "638 Johnson St, Victoria, BC",
+     "caution": "The buying page gives no phone or hours and does not say how you are paid, so start by email and ask.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://meticulouswatches.com/",
+      "https://meticulouswatches.com/pages/we-buy-vintage-watches"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Oak Bay Gold Silver & Coins",
+     "kind": "jeweller",
+     "url": "https://www.oakbaygold.ca/watches/",
+     "buys": [
+      "watches, especially Rolex and Patek Philippe",
+      "gold and silver",
+      "brand-name and broken jewellery"
+     ],
+     "deal": "quote-first",
+     "dealNote": "The shop offers to quote on your watch and says it pays top dollar. Visit during opening hours or call first. The site does not list payment methods.",
+     "collects": "no",
+     "singleAddress": "2029 Oak Bay Ave, Victoria, BC",
+     "phone": "250-592-3808",
+     "caution": "The watches page does not say how you are paid, so ask before you agree to a price.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.oakbaygold.ca/watches/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "South Island Gold & Antiques",
+     "kind": "jeweller",
+     "url": "https://www.southislandantiques.ca/",
+     "buys": [
+      "high-end and antique wristwatches, working or not",
+      "pocket watches",
+      "antique, vintage and estate jewellery",
+      "antiques and estate holdings"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Send photos first. After an initial review they come to you for a no-pressure evaluation. The site does not say how you are paid.",
+     "collects": "conditional",
+     "phone": "778-513-5316",
+     "caution": "There is no published street address or hours, so arrange everything by phone or text and confirm who is coming to your home.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.southislandantiques.ca/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Kerrisdale Cameras (Victoria)",
+     "kind": "buyback",
+     "url": "https://kerrisdalecameras.com/trade-ins",
+     "buys": [
+      "most digital cameras",
+      "point-and-shoot and SLR film cameras",
+      "lenses",
+      "flashes and related gear"
+     ],
+     "refuses": [
+      "video cameras",
+      "older digital cameras"
+     ],
+     "deal": "trade-credit",
+     "dealNote": "Kerrisdale Cameras, which lists a Victoria store, takes used photo gear as a trade-in toward a new purchase or a gift card. Gear is inspected and valued by their head-office team. The page does not offer cash.",
+     "collects": "no",
+     "locationsNote": "The trade-in page lists a Victoria store but not its address. Email info@kerrisdalecameras.com.",
+     "caution": "You get store credit or a gift card, not cash, and trade-ins are not accepted after 5 pm.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://kerrisdalecameras.com/trade-ins"
+     ],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Mobile Klinik (Hillside Shopping Centre)",
+     "kind": "buyback",
+     "url": "https://mobileklinik.ca/stores/victoria",
+     "buys": [
+      "smartphones (iPhone, Samsung, Google and others)",
+      "tablets including iPads",
+      "some broken devices"
+     ],
+     "deal": "trade-credit",
+     "dealNote": "Get an instant online quote, then a technician confirms the value in store and wipes your data. The store page says you are paid with a Visa gift card or Mobile Klinik credit. ID is required and mail-in is not accepted.",
+     "collects": "no",
+     "singleAddress": "1644 Hillside Avenue, Unit 106A, Victoria, BC",
+     "phone": "250-853-2664",
+     "caution": "This is not cash. The sell page talks about in-store credit, so confirm whether you will get a Visa gift card before you hand over the phone.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://mobileklinik.ca/sell-your-phone",
+      "https://mobileklinik.ca/stores/victoria"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Murray's Auctioneers",
+     "kind": "auction",
+     "url": "https://www.murraysauctioneers.ca/about/",
+     "buys": [
+      "furniture",
+      "antiques",
+      "estates and household contents"
+     ],
+     "deal": "consignment-split",
+     "dealNote": "Murray's takes consignments from individuals and estates and sells them at auction. They can collect single items, and their clearance partners can empty whole homes. They can usually visit a property within a few days.",
+     "collects": "conditional",
+     "singleAddress": "2013 Government Street, Victoria, BC",
+     "phone": "250-507-7072",
+     "caution": "The page does not state the commission or when you are paid, so get both in writing before you consign.",
+     "cats": [
+      "furniture"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.murraysauctioneers.ca/about/"
+     ],
+     "refuses": [],
+     "addedIn": "2026-12"
     }
    ]
   },
@@ -4358,8 +6495,214 @@
      "locationsNote": "One store on Louise Avenue. Opening times are on a separate page of their site, not on the trade policy page.",
      "phone": "306-382-5252",
      "caution": "The published offer is store credit at 50% of their sell price; cash is stated to be rare. Second-hand books and similar printed material are on the exemption list in the provincial pawned-property regulations."
+    },
+    {
+     "name": "Mike's Appliances",
+     "kind": "used-dealer",
+     "url": "https://www.mikesappliance.ca/",
+     "buys": [
+      "used appliances in good, clean condition"
+     ],
+     "refuses": [
+      "the site only says appliances must be in good, clean condition"
+     ],
+     "deal": "quote-first",
+     "dealNote": "Mike's sells reconditioned appliances with a six-month warranty and also does repairs, and its site says it also buys used appliances that are in good, clean condition. The site does not explain how offers or payment work, so call with the make, model and age of your appliance.",
+     "collects": "unknown",
+     "singleAddress": "616 33rd Street West, Saskatoon, Saskatchewan",
+     "phone": "306-202-2893",
+     "caution": "The site does not say whether they pick up or how they pay, so confirm both on the phone before you unhook anything.",
+     "cats": [
+      "appliance"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.mikesappliance.ca/"
+     ],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Dr. Phone Fix (North Saskatoon)",
+     "kind": "buyback",
+     "url": "https://www.docphonefix.com/north-saskatoon/sell-your-phone",
+     "buys": [
+      "smartphones including iPhone, Samsung, Google, LG and Huawei",
+      "tablets including iPad",
+      "damaged phones",
+      "carrier-locked phones that are legally owned"
+     ],
+     "refuses": [
+      "phones reported lost or stolen"
+     ],
+     "deal": "quote-first",
+     "dealNote": "The store says it will evaluate and potentially buy any smartphone or tablet, and you can sell several at once. If the condition differs from what you reported, the offer is revised and you can say no. Payment is by Interac e-Transfer, typically within 1 to 2 business days, or store credit, and putting the value toward a new device pays 10% more.",
+     "collects": "no",
+     "singleAddress": "801 51st St Unit 80, Saskatoon, Saskatchewan",
+     "phone": "306-979-8860",
+     "caution": "This is not a cash-on-the-spot buyer. Expect an e-Transfer a day or two later, and note that devices it cannot buy are recycled for a $10 store credit.",
+     "cats": [
+      "electronics"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://www.docphonefix.com/north-saskatoon/sell-your-phone"
+     ],
+     "addedIn": "2026-12"
+    },
+    {
+     "name": "Saskatoon Gold Buyers",
+     "kind": "jeweller",
+     "url": "https://saskatoongoldbuyers.ca/gold-watches-buyers-in-saskatoon/",
+     "buys": [
+      "gold watches, including solid gold cases and luxury brands",
+      "non-working gold watches for their gold value",
+      "gold jewellery"
+     ],
+     "refuses": [
+      "the site does not list exclusions or say whether steel watches with no gold are bought"
+     ],
+     "deal": "quote-first",
+     "dealNote": "You book a free, no-obligation appraisal and they assess weight, brand and metal purity against daily market prices. If you accept, they advertise an instant cash payout at the appointment. Free in-home appraisals are offered for large collections.",
+     "collects": "conditional",
+     "locationsNote": "Appointment only. The site refers to a Saskatoon office but gives no street address.",
+     "phone": "(306) 612-3575",
+     "caution": "The site gives no street address or business details, and pricing is built around gold content, so a steel luxury watch may get a better offer from a dedicated watch buyer.",
+     "cats": [
+      "watches"
+     ],
+     "checked": "2026-12-12",
+     "sources": [
+      "https://saskatoongoldbuyers.ca/",
+      "https://saskatoongoldbuyers.ca/gold-watches-buyers-in-saskatoon/"
+     ],
+     "addedIn": "2026-12"
     }
    ]
   }
- ]
+ ],
+ "national": [
+  {
+   "name": "WatchCash",
+   "kind": "watch-buyer",
+   "url": "https://watchcash.ca/service-areas/",
+   "buys": [
+    "Rolex, Patek Philippe, Audemars Piguet, Omega, Cartier, Tudor, Hublot, Breitling, IWC and Richard Mille",
+    "scratched, worn, non-running or unserviced watches",
+    "watches without box or papers"
+   ],
+   "refuses": [
+    "the site does not list exclusions"
+   ],
+   "deal": "quote-first",
+   "dealNote": "Send photos and the model to get an offer range, usually within the hour. If you accept, you get a prepaid, fully insured shipping label, and the watch stays covered until you are paid. After authentication you are paid the same day by bank transfer, wire or certified cheque, with no fees taken from the agreed price. If you decline, the watch is returned insured at their cost.",
+   "collects": "no",
+   "locationsNote": "Serves all of Canada by insured mail-in, including Winnipeg and Saskatoon. Walk-in locations are in Ontario (10), British Columbia (5) and Edmonton.",
+   "phone": "1 (866) 497-3050",
+   "caution": "The final price is set after they authenticate the watch in hand, so the online range is not a guaranteed figure.",
+   "cats": [
+    "watches"
+   ],
+   "checked": "2026-12-12",
+   "sources": [
+    "https://watchcash.ca/sell-my-watch/winnipeg/",
+    "https://watchcash.ca/service-areas/"
+   ],
+   "addedIn": "2026-12"
+  },
+  {
+   "name": "SELLIT9",
+   "kind": "buyback",
+   "url": "https://www.sellit9.com/locations",
+   "buys": [
+    "phones",
+    "laptops and MacBooks",
+    "tablets and desktops",
+    "smartwatches",
+    "cameras and lenses",
+    "game consoles and controllers",
+    "headphones, speakers and monitors",
+    "PC components and VR headsets"
+   ],
+   "refuses": [
+    "the page does not list exclusions"
+   ],
+   "deal": "quote-first",
+   "dealNote": "Choose the make, model and condition for an instant online quote, then drop the item at a partner location or ship it free with a prepaid label from anywhere in Canada. After the item is assessed, payment is typically issued the same day by Interac e-Transfer, or you can take store credit. The site says there are no fees.",
+   "collects": "no",
+   "locationsNote": "Free prepaid mail-in across Canada. Partner drop-offs in some cities, including two in Saskatoon whose full address is shared once a drop-off is confirmed. Home pick-up is only in the Greater Toronto Area.",
+   "phone": "(249) 505-4548",
+   "caution": "The quote depends on the condition you select, so describe scratches and battery health honestly or expect a revised offer after assessment.",
+   "cats": [
+    "electronics"
+   ],
+   "checked": "2026-12-12",
+   "sources": [
+    "https://www.sellit9.com/cities/saskatoon"
+   ],
+   "addedIn": "2026-12"
+  },
+  {
+   "name": "Cash4Device",
+   "kind": "buyback",
+   "url": "https://cash4device.ca/",
+   "buys": [
+    "iPhones and Samsung and Google phones",
+    "MacBooks",
+    "iPads",
+    "AirPods and Apple Watch",
+    "game consoles such as Xbox and PlayStation"
+   ],
+   "refuses": [
+    "devices reported lost or stolen",
+    "devices that are iCloud or Activation locked"
+   ],
+   "deal": "quote-first",
+   "dealNote": "Enter your device details for an instant offer. If you accept, a free prepaid shipping label is emailed to you, and you can ship it, book a next-business-day carrier pickup or meet in person. You are paid by cash, PayPal or Interac e-Transfer, the same day the device is received and inspected, and the site says it pays cash rather than store credit.",
+   "collects": "conditional",
+   "locationsNote": "Online quote with free prepaid mail-in from anywhere in Canada. In-person meetings are also offered.",
+   "phone": "+1-437-808-7032",
+   "caution": "The site gives no business address or company details, so keep your tracking number and photos of the device before you ship.",
+   "cats": [
+    "electronics"
+   ],
+   "checked": "2026-12-12",
+   "sources": [
+    "https://cash4device.ca/"
+   ],
+   "addedIn": "2026-12"
+  },
+  {
+   "name": "Mobile Tech Lab (mail-in trade-in)",
+   "kind": "buyback",
+   "url": "https://mobiletechlab.ca/trade-in",
+   "buys": [
+    "phones and tablets",
+    "laptops and MacBooks",
+    "game consoles, games and controllers",
+    "Apple Watch and Samsung Galaxy Watch if unlocked and testable"
+   ],
+   "refuses": [
+    "iCloud or carrier locked devices",
+    "lost, stolen or blacklisted devices",
+    "devices with financing or a balance owing",
+    "audio products",
+    "parts-only or blacked-out devices"
+   ],
+   "deal": "quote-first",
+   "dealNote": "Customers anywhere in Canada can ship a device with a discounted, trackable prepaid label, typically $12 to $20. The device is inspected within one business day of arrival and the full offer is paid the same day. Payment is cash, e-Transfer or store credit, and store credit adds a 10% bonus.",
+   "collects": "no",
+   "locationsNote": "Mail-in from anywhere in Canada. Walk-in stores in St. Vital (Winnipeg) and Thompson, Manitoba.",
+   "phone": "(204) 500-9757",
+   "caution": "Unlike some mail-in buyers, the shipping label is not free, so subtract $12 to $20 when you compare offers.",
+   "cats": [
+    "electronics"
+   ],
+   "checked": "2026-12-12",
+   "sources": [
+    "https://mobiletechlab.ca/trade-in"
+   ],
+   "addedIn": "2026-12"
+  }
+ ],
+ "additionsChecked": "2026-12-12"
 }
