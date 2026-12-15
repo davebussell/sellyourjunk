@@ -93,6 +93,11 @@ def hub_slugs(idx):
     return {it[0] for it in ITEMS if len(hub_rows(idx, it[0])) >= 2}
 
 
+def pl(n, one, many=None):
+    """'1 place', '3 places'."""
+    return f'{n} {one if n == 1 else (many or one + "s")}'
+
+
 def load(p):
     f = os.path.join(ROOT, p)
     return json.load(open(f, encoding='utf-8')) if os.path.exists(f) else None
@@ -329,20 +334,20 @@ def page(route, city, slug, item, orgs, ed, idx, checked, siblings):
         clauses = ([f'{pawn} {shop}, {n - pawn} buy outright', f'{pawn} of {n} are pawn']
                    if pawn else ['who buys, and on what terms', 'what each one pays'])
     title = fit_title(f'{verb.title()} {noun} in {label}', clauses,
-                      f'{n} places' if route == 'donate' else f'{n} buyers')
+                      pl(n, 'place') if route == 'donate' else pl(n, 'buyer'))
     # Observed snippets average 146 characters on desktop and 136 on mobile, so
     # writing to about 140 means nothing is cut on either. Real organization names
     # are what make each of these 189 descriptions different from the others, so
     # they go on the end and only as many as fit.
     if route == 'donate':
-        desc = (f'{n} places in {label} that take used {noun}, including which collect '
+        desc = (f'{pl(n, "place")} in {label} that take used {noun}, including which collect '
                 f'and what they refuse.')
-        lede = (f'{n} organizations in and around {cityname} that take donated {noun} — what '
+        lede = (f'{pl(n, "organization")} in and around {cityname} that take donated {noun} — what '
                 f'each one accepts, what it turns away, and which will come and collect it.')
     else:
-        desc = (f'{n} businesses in {label} that buy used {noun}, and whether each is a '
+        desc = (f'{pl(n, "business", "businesses")} in {label} that buy used {noun}, and whether each is a '
                 f'purchase, a consignment or a loan.')
-        lede = (f'{n} businesses in and around {cityname} that buy used {noun} from the public '
+        lede = (f'{pl(n, "business", "businesses")} in and around {cityname} that buy used {noun} from the public '
                 f'— what each takes, and whether you are offered a purchase, a consignment '
                 f'or a loan.')
     for o in orgs[:3]:
@@ -359,11 +364,11 @@ def page(route, city, slug, item, orgs, ed, idx, checked, siblings):
                  f'{"Sell" if other == "sell" else "Donate"} it instead &rarr;</a>')
 
     sibs = ''.join(
-        f'<a class="t-sib" href="/{route}/{slug}/{s[0]}">{E(s[1])}<small>{c} places</small></a>'
+        f'<a class="t-sib" href="/{route}/{slug}/{s[0]}">{E(s[1])}<small>{pl(c, "place")}</small></a>'
         for s, c in siblings if s[0] != pslug)
     cities = ''.join(
         f'<a class="g-city" href="/{route}/{cs}/{pslug}">{E(idx[cs]["n"])}'
-        f'<small>{len(idx[cs][route].get(TO_CAT[pslug], []))} places</small></a>'
+        f'<small>{pl(len(idx[cs][route].get(TO_CAT[pslug], [])), "place")}</small></a>'
         for cs in sorted(idx, key=lambda k: idx[k]['n'])
         if cs != slug and len(idx[cs][route].get(TO_CAT[pslug], [])) >= floor(route, pslug))
 

@@ -616,7 +616,7 @@
       {
         "rule": "Licence plates travel with the driver, not the vehicle",
         "jurisdiction": "Ontario",
-        "detail": "On a sale the seller keeps the licence plates and the plate portion of the permit, and gives the buyer the vehicle portion of the owner's permit with the completed and signed Application for Transfer on the back, an original signed and dated bill of sale, and a safety standards certificate where one is required.",
+        "detail": "On a sale the seller keeps the licence plates and the plate portion of the permit, and gives the buyer the vehicle portion of the owner's permit with the completed and signed Application for Transfer on the back, an original signed and dated bill of sale, and a safety standards certificate where one is required. On a private sale of a car, van, light truck, motorcycle or similar light vehicle, Ontario also requires you to give the buyer a Used Vehicle Information Package (see ontario.ca/page/used-vehicle-information-package).",
         "source": "https://www.ontario.ca/page/buy-or-sell-used-vehicle-ontario"
       },
       {
@@ -628,14 +628,14 @@
       {
         "rule": "A scrapped vehicle must be formally discarded with the SAAQ",
         "jurisdiction": "Quebec",
-        "detail": "Discard the vehicle online through SAAQclic if it is registered to an individual, or in person at a SAAQ service outlet. Where the vehicle goes to a scrap dealer or recycler, the dealer-recycler \"will give you an attestation of transaction, which you must present at one of our service outlets\"; ownership then transfers to the dealer-recycler. You are issued a new registration certificate marked \"Mise au rancart\". You must remove the licence plate: you \"can destroy it so that nobody can use it or keep it for up to 3 years to register a vehicle that requires a licence plate of the same category.\"",
+        "detail": "Discard the vehicle online through SAAQclic if it is registered to an individual, or in person at a SAAQ service outlet. There are two routes, and they end differently. If a scrap metal dealer, recycler or foundation takes it, they give you a receipt to keep, you then discard the vehicle yourself, and \"the vehicle will remain in your name and have a 'discarded' status.\" If a dealer-recycler takes it, they give you \"an attestation of transaction, which you must present at one of our service outlets\", and ownership then transfers to the dealer-recycler. Your proof of discarding is a new registration certificate marked \"Mise au rancart\". You must remove the licence plate: you \"can destroy it so that nobody can use it or keep it for up to 3 years to register a vehicle that requires a licence plate of the same category.\"",
         "source": "https://saaq.gouv.qc.ca/en/vehicle-registration/storage-licensing-for-road-use-or-discarding/vehicle-discarding/procedure-to-discard-a-vehicle"
       },
       {
         "rule": "Your registration stays with you, not the vehicle",
         "jurisdiction": "Alberta",
-        "detail": "An Alberta registration can be transferred to another vehicle you own. To do it, bring to a registry agent \"acceptable identification\", \"proof of ownership of the new vehicle\" and \"proof of valid insurance 'pink card'\". Alberta issues no separate paper title, so the registration certificate is the ownership document.",
-        "source": "https://www.alberta.ca/transfer-vehicle-registration"
+        "detail": "Alberta states that \"An original registration certificate does not constitute proof of ownership\" and that \"A bill of sale or other document proving transfer of ownership must be presented to register a vehicle in Alberta.\" So when you sell, give the buyer a signed and dated bill of sale. Your registration stays with you and can be moved to another vehicle you own.",
+        "source": "https://www.alberta.ca/register-an-alberta-vehicle-in-other-jurisdictions"
       },
       {
         "rule": "A detached catalytic converter is regulated metal, even though a whole car is not",

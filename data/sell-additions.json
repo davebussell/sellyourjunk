@@ -67,17 +67,18 @@
         "watches with papers only, box only, or neither"
       ],
       "deal": "quote-first",
-      "dealNote": "Get an online quote or book a visit, or ship the watch with a prepaid insured label. After authentication you are paid in full by bank transfer, wire or certified cheque, with no commission or fees taken off. If you decline, the watch is returned insured at their cost.",
+      "dealNote": "Get an online quote or book a visit, or ship the watch with a prepaid insured label. After authentication they pay by bank transfer, wire or certified cheque. If you decline, the watch is returned insured at their cost. Their terms and conditions are stricter than the sales pages: payment is due within five business days of accepting the offer, the price is the offer less any fees stated in it, shipping insurance covers the mid-range value of their quote, and you carry the risk of loss until the watch reaches them.",
       "collects": "no",
       "singleAddress": "2300 Yonge St #1600, Toronto, ON",
       "phone": "(647) 726-3994",
       "caution": "The site does not list opening hours, and payment is by transfer or cheque rather than cash, so book ahead and confirm timing.",
       "sources": [
-        "https://watchcash.ca/sell-my-watch/toronto-midtown/"
+        "https://watchcash.ca/sell-my-watch/toronto-midtown/",
+        "https://www.watchcash.ca/terms-and-conditions/"
       ],
       "refuses": [],
       "locationsNote": "",
-      "checked": "2026-12-12",
+      "checked": "2026-12-15",
       "cats": [
         "watches"
       ]
@@ -298,17 +299,18 @@
         "Rolex and other luxury watches"
       ],
       "deal": "quote-first",
-      "dealNote": "Ask for a free quote, then visit or mail the watch with a prepaid insured label. Once it is authenticated you are paid the same day by bank transfer, wire or certified cheque, with no fees deducted.",
+      "dealNote": "Ask for a free quote, then visit or mail the watch with a prepaid insured label. Once it is authenticated they pay by bank transfer, wire or certified cheque. Their terms and conditions are stricter than the sales pages: payment is due within five business days of accepting the offer, the price is the offer less any fees stated in it, shipping insurance covers the mid-range value of their quote, and you carry the risk of loss until the watch reaches them.",
       "collects": "no",
       "singleAddress": "1 Hunter St E #100, Hamilton, ON",
       "phone": "1 (866) 497-3050",
       "caution": "Payment is by transfer or certified cheque, not cash, and the site does not list hours, so book a time first.",
       "sources": [
-        "https://watchcash.ca/sell-my-watch/hamilton/"
+        "https://watchcash.ca/sell-my-watch/hamilton/",
+        "https://www.watchcash.ca/terms-and-conditions/"
       ],
       "refuses": [],
       "locationsNote": "",
-      "checked": "2026-12-12",
+      "checked": "2026-12-15",
       "cats": [
         "watches"
       ]
@@ -1945,17 +1947,18 @@
         "IWC"
       ],
       "deal": "quote-first",
-      "dealNote": "Send photos and the model and they reply with an offer range. Then have the watch appraised at their Edmonton desk or send it with their prepaid, insured shipping label. Once it is authenticated you are paid by bank transfer, wire or certified cheque, with no fees.",
+      "dealNote": "Send photos and the model and they reply with an offer range. Then have the watch appraised at their Edmonton desk or send it with their prepaid, insured shipping label. Once it is authenticated they pay by bank transfer, wire or certified cheque. Their terms and conditions are stricter than the sales pages: payment is due within five business days of accepting the offer, the price is the offer less any fees stated in it, shipping insurance covers the mid-range value of their quote, and you carry the risk of loss until the watch reaches them.",
       "collects": "no",
       "singleAddress": "9452 51 Ave NW, Unit 301, Edmonton, AB",
       "phone": "1-866-497-3050",
       "caution": "This is a national buyer with an appointment desk, not a retail shop. The page is not consistent about same-day payment, so confirm timing.",
       "sources": [
-        "https://watchcash.ca/sell-my-watch/edmonton/"
+        "https://watchcash.ca/sell-my-watch/edmonton/",
+        "https://www.watchcash.ca/terms-and-conditions/"
       ],
       "refuses": [],
       "locationsNote": "",
-      "checked": "2026-12-12",
+      "checked": "2026-12-15",
       "cats": [
         "watches"
       ]
@@ -2309,7 +2312,7 @@
         "the site does not list exclusions"
       ],
       "deal": "quote-first",
-      "dealNote": "Send photos and the model to get an offer range, usually within the hour. If you accept, you get a prepaid, fully insured shipping label, and the watch stays covered until you are paid. After authentication you are paid the same day by bank transfer, wire or certified cheque, with no fees taken from the agreed price. If you decline, the watch is returned insured at their cost.",
+      "dealNote": "Send photos and the model to get an offer range, usually within the hour. If you accept, you get a prepaid insured shipping label. After authentication they pay by bank transfer, wire or certified cheque. If you decline, the watch is returned insured at their cost. Their terms and conditions are stricter than the sales pages: payment is due within five business days of accepting the offer, the price is the offer less any fees stated in it, shipping insurance covers the mid-range value of their quote, and you carry the risk of loss until the watch reaches them.",
       "collects": "no",
       "singleAddress": "",
       "locationsNote": "Serves all of Canada by insured mail-in, including Winnipeg and Saskatoon. Walk-in locations are in Ontario (10), British Columbia (5) and Edmonton.",
@@ -2317,9 +2320,10 @@
       "caution": "The final price is set after they authenticate the watch in hand, so the online range is not a guaranteed figure.",
       "sources": [
         "https://watchcash.ca/sell-my-watch/winnipeg/",
-        "https://watchcash.ca/service-areas/"
+        "https://watchcash.ca/service-areas/",
+        "https://www.watchcash.ca/terms-and-conditions/"
       ],
-      "checked": "2026-12-12",
+      "checked": "2026-12-15",
       "cats": [
         "watches"
       ]

@@ -176,12 +176,12 @@ def city_page(m, all_metros, checked):
         body.extend(outlet_html(o) for o in group)
 
     items = ''.join(
-        f'<a class="g-city" href="/sell/{slug}/{it[0]}">{E(it[1].capitalize())}<small>{n} buyers</small></a>'
+        f'<a class="g-city" href="/sell/{slug}/{it[0]}">{E(it[1].capitalize())}<small>{n} {"buyer" if n == 1 else "buyers"}</small></a>'
         for it, n in item_counts(orgs) if n >= _t.floor('sell', it[0]))
 
     cities = ''.join(
         f'<a class="g-city{" here" if x["slug"] == slug else ""}" href="/sell/{x["slug"]}">{E(x["name"])}'
-        f'<small>{len(x["orgs"])} buyers</small></a>' for x in all_metros)
+        f'<small>{len(x["orgs"])} {"buyer" if len(x["orgs"]) == 1 else "buyers"}</small></a>' for x in all_metros)
 
     faq = [
         (f'Will a pawn shop in {name} give me a loan or buy it outright?',
@@ -298,10 +298,16 @@ def hub_page(metros, checked):
         f'<a class="g-city" href="/sell/{m["slug"]}">{E(m["name"])}<small>{len(m["orgs"])} buyers · {E(m["prov"])}</small></a>'
         for m in metros)
     allorgs = [o for m in metros for o in m['orgs']]
-    hubs = _t.hub_slugs(_t.collect_index())
+    idx = _t.collect_index()
+    hubs = _t.hub_slugs(idx)
+    # Count the way the /sell/<item> hub page does (cities with a page for the item), so the
+    # tile and the hub it opens show the same number.
+    def hub_count(slug):
+        rows = _t.hub_rows(idx, slug)
+        return sum(c for _, c in rows), len(rows)
     items = ''.join(
-        f'<a class="g-city" href="/sell/{it[0]}">{E(it[1].capitalize())}<small>{n} listings, all cities</small></a>'
-        for it, n in item_counts(allorgs) if it[0] in hubs)
+        f'<a class="g-city" href="/sell/{it[0]}">{E(it[1].capitalize())}<small>{hc[0]} listings in {hc[1]} cities</small></a>'
+        for it in _t.ITEMS if it[0] in hubs for hc in [hub_count(it[0])])
     ld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'url': canon, 'name': title,
           'description': desc, 'inLanguage': 'en-CA', 'dateModified': checked,
           'hasPart': [{'@type': 'WebPage', 'name': f'Where to sell used goods in {m["name"]}',

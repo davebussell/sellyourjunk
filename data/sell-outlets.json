@@ -475,7 +475,7 @@
       "watches with papers only, box only, or neither"
      ],
      "deal": "quote-first",
-     "dealNote": "Get an online quote or book a visit, or ship the watch with a prepaid insured label. After authentication you are paid in full by bank transfer, wire or certified cheque, with no commission or fees taken off. If you decline, the watch is returned insured at their cost.",
+     "dealNote": "Get an online quote or book a visit, or ship the watch with a prepaid insured label. After authentication they pay by bank transfer, wire or certified cheque. If you decline, the watch is returned insured at their cost. Their terms and conditions are stricter than the sales pages: payment is due within five business days of accepting the offer, the price is the offer less any fees stated in it, shipping insurance covers the mid-range value of their quote, and you carry the risk of loss until the watch reaches them.",
      "collects": "no",
      "singleAddress": "2300 Yonge St #1600, Toronto, ON",
      "phone": "(647) 726-3994",
@@ -483,9 +483,10 @@
      "cats": [
       "watches"
      ],
-     "checked": "2026-12-12",
+     "checked": "2026-12-15",
      "sources": [
-      "https://watchcash.ca/sell-my-watch/toronto-midtown/"
+      "https://watchcash.ca/sell-my-watch/toronto-midtown/",
+      "https://www.watchcash.ca/terms-and-conditions/"
      ],
      "refuses": [],
      "addedIn": "2026-12"
@@ -1207,7 +1208,7 @@
    "name": "Vancouver",
    "prov": "British Columbia",
    "localNote": "PAWN LOAN VERSUS SALE — THESE ARE TWO DIFFERENT TRANSACTIONS. The money can look similar on the day. A sale is final: the item is gone and you keep the cash. A pawn is secured credit: you receive less than the item is worth, you owe the principal plus interest, and if you do not redeem it in time the item is forfeited and the shop sells it. You do not receive any balance of the item's value. Of the shops below, Roath's is the only one publishing a rate: 7.5% per month flat, stated as a 90% APR, on loans of $10 to $100,000 over a term running to 90 days. Every other pawnbroker here advertises competitive rates without publishing a number. WHAT OUTLETS TYPICALLY PAY. Only three businesses here publish a payout percentage against resale value: Turnabout (25-60% outright, 40-80% consignment), Mine & Yours (30-50% cash, 40-60% store credit, 50-80% consignment) and Audiopile (one third to one half of a record's value in cash). Antique Warehouse publishes a consignment split of 40% to the consignor for the first 60 days and 30% after. Every other business leaves it unstated, and no percentage has been inferred or estimated for them — where a field is empty, the business does not publish the number, so ask them directly. VEHICLES. I could not verify any fixed-premises auto salvage yard in Metro Vancouver that publishes its buying terms, and no \"cash for cars, free towing\" operator has been included: they advertise headline figures while publishing no yard address or licence, which is the profile to avoid. ABC Recycling does list end-of-life vehicles among its accepted materials at its licensed yards. Separately, SCRAP-IT (scrapit.ca, a member of the EcoForward Solutions family of programs, 604-868-6935, info@scrapit.ca) offers a $300 cash incentive for retiring a qualifying older vehicle, paid by electronic funds transfer once the scrap yard confirms the vehicle was scrapped, with approval stated within 2 business days. That is a rebate program, not a buyer, and is worth checking before accepting a private offer. This page describes how these transactions work. It does not tell you which to choose, and nothing here is financial advice.",
-   "regulationNote": "MUNICIPAL RULES ARE WHAT ACTUALLY AFFECT YOU. I could not verify the claim that British Columbia has no pawnbroker statute in force, so that claim has been removed rather than published. What is confirmed is Vancouver's Secondhand Dealers and Pawnbrokers By-law No. 2807, consolidated for convenience to 16 September 2025 (amended to include By-law No. 14443), read directly from the City's own consolidated text at https://bylaws.vancouver.ca/2807c.pdf. BRING PHOTO ID OR YOU WILL BE TURNED AWAY. Both secondhand dealers (buying outright) and pawnbrokers (lending) must confirm your identity by \"picture identification\" and record a complete description of it and the name of the authority that issued it (ss. 2.2(b), 3.2(b)). The by-law defines picture identification (s. 1.2) as one of the following, bearing a photograph of the holder: a valid driver's licence issued by a Canadian province or territory; a BC Services Card or other photo identity card issued by the Province of British Columbia; a passport issued by a legitimate government; a certificate of Indian status; a certificate of Canadian citizenship; a conditional release card issued by Correctional Services Canada; or a valid Canadian permanent resident card. A credit card, a bus pass or an expired licence does not qualify. The dealer must also record your name, residence or street address and birth date; a complete description of the property including make, model and serial number; the price paid or the amount advanced; the precise date and hour; and any identifying marks (ss. 2.2, 3.2). Other confirmed by-law facts: - You must be at least 18. A dealer must not purchase from, and a pawnbroker must not take a pawn from, anyone under 18 (ss. 2.15, 3.15). - No evening deals. A dealer must not purchase property, and a pawnbroker must not take property in pawn, between 6 p.m. of one calendar day and 6 a.m. of the next (ss. 2.13, 3.13). A shop may be open, but it cannot take your item in. - Anything whose serial number or other identifying marking has been wholly or partially tampered with or removed will be refused outright (ss. 2.14, 3.14). - Police reporting is daily. Shops on electronic registers transmit entries to the Chief Constable electronically (ss. 2.11, 3.11); shops on handwritten registers must hand-deliver a photocopy to the Chief Constable at the Vancouver Police Department, 3585 Graveley Street, between 8:30 a.m. and 10:30 a.m. on each business day (ss. 2.10, 3.10). Registers are kept within BC for seven years after the last entry (ss. 2.9(b), 3.9(b)). Selling second-hand goods in Vancouver is a recorded transaction, not an anonymous one. - Holding period. A shop cannot repair, alter, dispose of or remove an item for the longer of 35 business days (electronic register), 49 business days (handwritten register), or the number of business days the police direct, not exceeding 90 days (ss. 2.19, 3.20). If you pawned rather than sold, s. 3.19 preserves your right to reclaim the item inside that window by paying the debt and interest owing. - A shop licensed as both must physically separate purchased goods from pawned goods and individually tag each item to show the date and whether it was purchased or taken in pawn (s. 2.21) — a useful sign of a properly licensed operator. - In the Downtown Eastside, both secondhand dealers and pawnbrokers may only remain open from 6:00 a.m. to 2:00 a.m. (ss. 2.23, 3.21). Burnaby, Surrey and Richmond license under their own bylaws, so holding periods and reporting hours differ there; I did not read those bylaws, so call ahead if your shop is outside the City of Vancouver. SCRAP YARDS ASK FOR ID TOO. Richmond Steel Recycling states all material suppliers must provide valid government-issued photo ID to sell scrap metal. ABC Recycling requires a valid driver's licence or other government-issued ID and that you drive in with a four-wheel vehicle — bicycles, motorcycles and taxis are not allowed.",
+   "regulationNote": "MUNICIPAL RULES ARE WHAT ACTUALLY AFFECT YOU. I could not verify the claim that British Columbia has no pawnbroker statute in force, so that claim has been removed rather than published. What is confirmed is Vancouver's Secondhand Dealers and Pawnbrokers By-law No. 2807, consolidated for convenience to 16 September 2025 (amended to include By-law No. 14443), read directly from the City's own consolidated text at https://bylaws.vancouver.ca/2807c.pdf. BRING PHOTO ID OR YOU WILL BE TURNED AWAY. Both secondhand dealers (buying outright) and pawnbrokers (lending) must confirm your identity by \"picture identification\" and record a complete description of it and the name of the authority that issued it (ss. 2.2(b), 3.2(b)). The by-law defines picture identification (s. 1.2) as one of the following, bearing a photograph of the holder: a valid driver's licence issued by a Canadian province or territory; a BC Services Card or other photo identity card issued by the Province of British Columbia; a passport issued by a legitimate government; a certificate of Indian status; a certificate of Canadian citizenship; a conditional release card issued by Correctional Services Canada; or a valid Canadian permanent resident card. A credit card, a bus pass or an expired licence does not qualify. The dealer must also record your name, residence or street address and birth date; a complete description of the property including make, model and serial number; the price paid or the amount advanced; the precise date and hour; and any identifying marks (ss. 2.2, 3.2). Other confirmed by-law facts: - You must be at least 18. A dealer must not purchase from, and a pawnbroker must not take a pawn from, anyone under 18 (ss. 2.15, 3.15). - No evening deals. A dealer must not purchase property, and a pawnbroker must not take property in pawn, between 6 p.m. of one calendar day and 6 a.m. of the next (ss. 2.13, 3.13). A shop may be open, but it cannot take your item in. - Anything whose serial number or other identifying marking has been wholly or partially tampered with or removed will be refused outright (ss. 2.14, 3.14). - Police reporting. Shops on electronic registers send each entry to the Chief Constable electronically immediately after the purchase or pawn (ss. 2.11, 3.11); shops on handwritten registers hand-deliver a signed photocopy of the previous day's entries to the Vancouver Police Department, 3585 Graveley Street, between 8:30 a.m. and 10:30 a.m. on each business day (ss. 2.10, 3.10). Registers are kept within BC for seven years after the last entry (ss. 2.9(b), 3.9(b)). Selling second-hand goods in Vancouver is a recorded transaction, not an anonymous one. - Holding period. A shop cannot repair, alter, dispose of or remove an item for the longer of 35 business days (electronic register), 49 business days (handwritten register), or the number of business days the police direct, not exceeding 90 days (ss. 2.19, 3.20). If you pawned rather than sold, s. 3.19 preserves your right to reclaim the item inside that window by paying the debt and interest owing. - A shop licensed as both must physically separate purchased goods from pawned goods and individually tag each item to show the date and whether it was purchased or taken in pawn (s. 2.21) — a useful sign of a properly licensed operator. - In the Downtown Eastside, both secondhand dealers and pawnbrokers may only remain open from 6:00 a.m. to 2:00 a.m. (ss. 2.23, 3.21). Burnaby, Surrey and Richmond license under their own bylaws, so holding periods and reporting hours differ there; I did not read those bylaws, so call ahead if your shop is outside the City of Vancouver. SCRAP YARDS ASK FOR ID TOO. Richmond Steel Recycling states all material suppliers must provide valid government-issued photo ID to sell scrap metal. ABC Recycling requires a valid driver's licence or other government-issued ID and that you drive in with a four-wheel vehicle — bicycles, motorcycles and taxis are not allowed.",
    "orgs": [
     {
      "name": "Audiopile Records",
@@ -1400,13 +1401,14 @@
      ],
      "refuses": [],
      "deal": "both",
-     "dealNote": "Downtown on Granville Street. They offer collateral pawn loans, advertised as \"Instant Cash Pawn\", and separately they buy outright, stating they pay cash for anything of value within limits. The site's copyright line reads \"Pawn Buy Sell\"; their contact email is charliescurrencyexchange@gmail.com, which is why this shop appears elsewhere as Charlie's Currency Exchange. Posted hours are Monday to Saturday 9am-7pm and Sunday 12-6pm, though the Vancouver by-law still prevents them taking anything in between 6 p.m. and 6 a.m.",
+     "dealNote": "Downtown on Granville Street. They offer collateral pawn loans, advertised as \"Instant Cash Pawn\", and separately they buy outright, stating they pay cash for anything of value within limits. The site's copyright line reads \"Pawn Buy Sell\"; their contact email is charliescurrencyexchange@gmail.com, which is why this shop appears elsewhere as Charlie's Currency Exchange. Their contact page lists Monday to Saturday 9am-6pm and Sunday 12-5pm, though the Vancouver by-law still prevents them taking anything in between 6 p.m. and 6 a.m.",
      "collects": "unknown",
      "singleAddress": "827 Granville Street, Vancouver, BC V6Z 1B7",
      "locationsNote": "Single storefront on Granville Street, downtown Vancouver.",
      "phone": "604-688-2516",
      "caution": "They advertise \"the most competitive pawn percent rate in the city\" but publish no rate, term or redemption period. Do not accept a loan until those three numbers are written on your pawn ticket. Pawning and selling outright are different transactions here, so be explicit about which one you are doing.",
-     "pawnWarning": true
+     "pawnWarning": true,
+     "checked": "2026-12-15"
     },
     {
      "name": "Richmond Steel Recycling (Sims)",
@@ -1897,7 +1899,7 @@
     {
      "name": "Canada Gold Calgary (north-west)",
      "kind": "jeweller",
-     "url": "https://canadagold.ca/locations/calgary/",
+     "url": "https://canadagold.ca/store-locations/calgary-north/",
      "buys": [
       "Gold jewellery, bullion, coins and dental gold",
       "Silver bullion, coins and silverware",
@@ -1910,10 +1912,11 @@
      "deal": "quote-first",
      "dealNote": "A fixed-premises buyer on the main floor of a professional office building, not a pop-up. They evaluate on site and make an offer. The site states \"A numismatic expert is typically available Monday through Friday, while a diamond grader is generally available Tuesday through Saturday to evaluate natural (non-coloured) diamonds up to three carats\", and recommends calling ahead because schedules change. A \"Best Price Guarantee\" is referenced but its terms are not set out on the page. No payout percentage is published.",
      "collects": "no",
-     "singleAddress": "1717 10th St. NW #102, Calgary, AB T2M 0P4",
-     "locationsNote": "The page fetched states the store is relocating — confirm the current address by phone before travelling.",
+     "singleAddress": "334 14 St NW, Calgary, AB T2N 1Z7",
+     "locationsNote": "The north-west store has moved to 334 14 St NW, per its own store page.",
      "phone": "(403) 282-8877",
-     "caution": "The page notes a pending relocation, so call first. If you are selling diamonds or coins, go on a day the relevant specialist is in or you risk being quoted on metal weight alone. No payout percentage is published by this or any other Calgary gold buyer reviewed — ask for the offer broken down into weight, purity and price per gram, and you are free to leave and get a second quote. A toll-free number, 1-888-219-7001, is also listed. Hours listed Mon–Fri 9:30–6, Sat 10–5, Sun 10–5."
+     "caution": "If you are selling diamonds or coins, go on a day the relevant specialist is in or you risk being quoted on metal weight alone. No payout percentage is published by this or any other Calgary gold buyer reviewed — ask for the offer broken down into weight, purity and price per gram, and you are free to leave and get a second quote. A toll-free number, 1-888-219-7001, is also listed. Hours listed Mon–Fri 9:30–6, Sat 10–5, Sun 10–5.",
+     "checked": "2026-12-15"
     },
     {
      "name": "Cash Canada (Forest Lawn)",
@@ -2059,13 +2062,14 @@
       "Items not in good condition or not well maintained — the site states it buys goods \"in good condition and well maintained\""
      ],
      "deal": "both",
-     "dealNote": "The site states they \"deal with various goods for purchase, sale, and collateral\" — so both a pawn loan and an outright purchase are on offer. On the loan side the site says \"Don't sell it, just pawn it\" and \"Our layaway plan gives you a virtually unlimited amount of time to repay your loans.\" It also states: \"If you choose not to repay the money or pick up your item, it will not affect your credit score.\" That is another way of saying the item itself is the security — no credit consequence, but you lose the item. Interest is described only as a \"competitive interest rate\"; no rate, fee or term length is published.",
+     "dealNote": "The site states they \"deal with various goods for purchase, sale, and collateral\" — so both a pawn loan and an outright purchase are on offer. On the loan side the site says \"Don't sell it, just pawn it\" and \"Our layaway plan gives you a virtually unlimited amount of time to repay your loans.\" It also states: \"If you choose not to repay the money or pick up your item, it will not affect your credit score.\" That is another way of saying the item itself is the security — no credit consequence, but you lose the item. Interest is described only as a \"competitive interest rate\"; no rate, fee or term length is published. Their pawn FAQ says pawn terms are 30 days and can be renewed for another 30, fees and interest are paid when you pick the item up, and you need two pieces of ID, one of them government photo ID (photocopies are not accepted).",
      "collects": "unknown",
      "singleAddress": "410 16 Avenue NE, Calgary, AB T2E 3L8",
      "locationsNote": "",
      "phone": "403-264-5009",
      "caution": "A second number, 403-255-3335, is also listed on their site. No interest rate, fee schedule, term length or ID requirement is published. \"Virtually unlimited time to repay\" describes the deadline, not the cost — ask what the redemption figure will be in dollars at 30, 60 and 90 days and get it in writing. Hours listed Mon–Fri 9:30am–6:30pm, Sat 10:30am–6:30pm, Sunday by appointment; the hours block also carries a dated closure notice from March 2025, so phone before travelling.",
-     "pawnWarning": true
+     "pawnWarning": true,
+     "checked": "2026-12-15"
     },
     {
      "name": "Reclaim Vintage",
@@ -2613,7 +2617,7 @@
       "IWC"
      ],
      "deal": "quote-first",
-     "dealNote": "Send photos and the model and they reply with an offer range. Then have the watch appraised at their Edmonton desk or send it with their prepaid, insured shipping label. Once it is authenticated you are paid by bank transfer, wire or certified cheque, with no fees.",
+     "dealNote": "Send photos and the model and they reply with an offer range. Then have the watch appraised at their Edmonton desk or send it with their prepaid, insured shipping label. Once it is authenticated they pay by bank transfer, wire or certified cheque. Their terms and conditions are stricter than the sales pages: payment is due within five business days of accepting the offer, the price is the offer less any fees stated in it, shipping insurance covers the mid-range value of their quote, and you carry the risk of loss until the watch reaches them.",
      "collects": "no",
      "singleAddress": "9452 51 Ave NW, Unit 301, Edmonton, AB",
      "phone": "1-866-497-3050",
@@ -2621,9 +2625,10 @@
      "cats": [
       "watches"
      ],
-     "checked": "2026-12-12",
+     "checked": "2026-12-15",
      "sources": [
-      "https://watchcash.ca/sell-my-watch/edmonton/"
+      "https://watchcash.ca/sell-my-watch/edmonton/",
+      "https://www.watchcash.ca/terms-and-conditions/"
      ],
      "refuses": [],
      "addedIn": "2026-12"
@@ -2714,9 +2719,10 @@
      "dealNote": "You request a free quote, and their site states they provide \"free towing\" and \"cash on the spot\". No price range is published, since it depends on the vehicle. Their site asks you to \"have your license and vehicle details ready\" when you call.",
      "collects": "conditional",
      "singleAddress": "6638 Bank St, Metcalfe, ON K0A 2P0",
-     "locationsNote": "Yard is in Metcalfe, south of Ottawa, with pickup offered across the Ottawa area. Yard hours listed as 9am-5pm daily, Thursday to 8pm. Yard line (343) 321-4419; their site also lists a vehicle-purchase line, 1-844-536-6987.",
-     "phone": "343-321-4419",
-     "caution": "On liens their site says: \"If there is an active lien on the vehicle, you usually need to resolve it before a licensed scrap yard can legally purchase the vehicle,\" and that an undisclosed lien may mean the transaction \"may be delayed or cancelled once the lien is discovered.\" Selling a vehicle in Ontario also means dealing with the plates and the registration."
+     "locationsNote": "Yard is at 6638 Bank St in Metcalfe, south of Ottawa, with pickup offered across the Ottawa area. Yard hours on their branch page: 9am-5pm every day. Their Ottawa car-buying page lists (613) 714-1960, Monday to Friday 7am-8pm, Saturday 8am-6pm and Sunday 9am-5pm; the company-wide vehicle line is 1-844-536-6987.",
+     "phone": "(613) 714-1960",
+     "caution": "On liens their site says: \"If there is an active lien on the vehicle, you usually need to resolve it before a licensed scrap yard can legally purchase the vehicle,\" and that an undisclosed lien may mean the transaction \"may be delayed or cancelled once the lien is discovered.\" Selling a vehicle in Ontario also means dealing with the plates and the registration.",
+     "checked": "2026-12-15"
     },
     {
      "name": "Ottawa Antique Market",
@@ -3301,12 +3307,13 @@
      ],
      "refuses": [],
      "deal": "quote-first",
-     "dealNote": "An established Winnipeg auto recycler running three yards on Springfield Road, each handling different vehicle categories. Their site states: 'If you have a car that is no longer running or just taking up space, we will give you a fair quote and handle the hard part. We buy junk cars and make the process simple, fast, and worth your while.' The route is a quote form, and they say they 'will respond within 24-48 hours'. No price figures are published, and the site does not spell out what paperwork they need or whether towing is included, so establish both by phone. Open seven days, which is unusual for a salvage yard and useful if you can only move a vehicle at the weekend: Monday to Saturday 9:00 AM - 5:00 PM, Sunday and most holidays 10:00 AM - 4:00 PM.",
+     "dealNote": "An established Winnipeg auto recycler running three yards on Springfield Road, each handling different vehicle categories. Their site states: 'If you have a car that is no longer running or just taking up space, we will give you a fair quote and handle the hard part. We buy junk cars and make the process simple, fast, and worth your while.' The route is a quote form, and they say they 'will respond within 24-48 hours'. No price figures are published, and the site does not spell out what paperwork they need or whether towing is included, so establish both by phone. Open seven days, which is unusual for a salvage yard and useful if you can only move a vehicle at the weekend: Monday to Saturday 9:00 AM - 4:30 PM, Sunday and most holidays 10:00 AM - 3:30 PM.",
      "collects": "unknown",
      "locationsNote": "Three yards at 1550, 1640 and 1650 Springfield Road, each specialising in different vehicle categories.",
      "singleAddress": "1550, 1640 & 1650 Springfield Rd, Winnipeg, MB",
      "phone": "204-925-7278",
-     "caution": "Their own navigation labels this 'Donate/Sell Vehicle'. Donating and selling are different outcomes and one of them pays you nothing, so say explicitly which you want and get the answer before the vehicle moves. The quote comes back in 24 to 48 hours rather than on the spot, so do not plan the clear-out around a same-day collection. Confirm whether towing is included and what ownership paperwork they need, and check the registration and insurance cancellation steps with Manitoba Public Insurance."
+     "caution": "Their own navigation labels this 'Donate/Sell Vehicle'. Donating and selling are different outcomes and one of them pays you nothing, so say explicitly which you want and get the answer before the vehicle moves. The quote comes back in 24 to 48 hours rather than on the spot, so do not plan the clear-out around a same-day collection. Confirm whether towing is included and what ownership paperwork they need, and check the registration and insurance cancellation steps with Manitoba Public Insurance.",
+     "checked": "2026-12-15"
     },
     {
      "name": "Canada Gold - Winnipeg",
@@ -3836,11 +3843,12 @@
      "deal": "sell-outright",
      "dealNote": "OUTRIGHT SALE, NOT A PAWN LOAN. The words 'prêt' and 'gage' do not appear anywhere on their site; they describe themselves as an 'intermédiaire entre le vendeur et l'acheteur'. Their published process, verbatim: you bring the item to the shop, they evaluate it, they compare its market value to offer the right price, they make a purchase offer, and if you accept 'nous procédons à la signature d'un contrat de vente'. They then state 'vous aurez 30 jours pour venir récupérer votre objet', subject to conditions given in store only. Ownership therefore passes at signature and the repurchase price is not published. Free in-store evaluation. No payout percentage or rate is stated anywhere on the site.",
      "collects": "no",
-     "locationsNote": "Six branches in the Quebec City area, all addresses and numbers taken from their own branch pages: Limoilou, 419 3e Avenue, G1L 2W2, 418 524-3000; Première Avenue, 3113 Première Avenue, G1L 3P6, 418 623-3333; Langelier, 6 rue Saint-Joseph Est, G1K 3A5, 418 780-2001; Beauport, 1870 avenue D'Estimauville, G1J 2G5, 418 914-9920; Hamel, 3906 boulevard Wilfrid-Hamel, G1P 2J2, 418 877-3663; Vanier, 85 avenue Plante. Ten branches company-wide, the others being Lévis, two in Sherbrooke and Drummondville. Branch hours are Mon-Wed 9:00-18:00, Thu-Fri 9:00-20:30, Sat 9:00-17:00, Sun 12:00-17:00.",
-     "singleAddress": "1870, Avenue D'Estimauville, Québec, QC G1J 2G5 (Beauport branch)",
+     "locationsNote": "Six branches in the Quebec City area, all addresses and numbers taken from their own branch pages: Limoilou, 419 3e Avenue, G1L 2W2, 418 524-3000; Première Avenue, 3113 Première Avenue, G1L 3P6, 418 623-3333; Langelier, 6 rue Saint-Joseph Est, G1K 3A5, 418 780-2001; Beauport Canardière, 1788 chemin de la Canardière, G1J 2E3, 418 914-9920; Hamel, 3906 boulevard Wilfrid-Hamel, G1P 2J2, 418 877-3663; Vanier, 85 avenue Plante. Ten branches company-wide, the others being Lévis, two in Sherbrooke and Drummondville. Branch hours are Mon-Wed 9:00-18:00, Thu-Fri 9:00-20:30, Sat 9:00-17:00, Sun 12:00-17:00.",
+     "singleAddress": "1788 chemin de la Canardière, Québec, QC G1J 2E3 (Beauport Canardière branch)",
      "phone": "418 914-9920",
      "caution": "Directories list this chain under 'prêteurs sur gages', but its own website describes only buying and selling, never lending. The 30-day buy-back resembles pawning in effect while being legally a sale — you are not a borrower, and the amount you would pay to get the item back is not published, so ask for that figure before you sign. Their 'À propos' page states they collaborate with police on all acquisitions, identify items by serial number and photographs, and ask sellers for information and ID.",
-     "pawnWarning": true
+     "pawnWarning": true,
+     "checked": "2026-12-15"
     },
     {
      "name": "La Planque Jeux Vidéo",
@@ -3927,9 +3935,9 @@
      "name": "Kenny U-Pull Hamilton",
      "kind": "auto-salvage",
      "url": "https://kennyupull.com/cash-for-cars-hamilton/",
-     "phone": "905-739-9560",
+     "phone": "(289) 768-7029",
      "singleAddress": "721 Mud St E, Hamilton, ON L8J 3B8",
-     "locationsNote": "Hamilton yard on Mud St E. Yard hours on their location page: Mon-Sat 9am-5pm, Thu to 8pm, Sun 9am-5pm. Car-sales line 1-844-536-6987.",
+     "locationsNote": "Hamilton yard at 721 Mud St E. Yard hours on their branch page: 9am-5pm every day. Their Hamilton car-buying page lists (289) 768-7029, Monday to Friday 7am-8pm, Saturday 8am-6pm and Sunday 9am-5pm; the company-wide vehicle line is 1-844-536-6987.",
      "buys": [
       "Cars, running or not",
       "Wrecked and non-running vehicles"
@@ -3940,7 +3948,8 @@
      "deal": "sell-outright",
      "dealNote": "Outright sale of the vehicle. Their site states: \"Unlike online marketplaces, we offer free towing and pay top dollar for vehicles, no matter the condition,\" that they buy vehicles \"running, not running, or completely wrecked,\" and that they bring cash for your car with immediate payment at pickup. No payout figures are published.",
      "collects": "conditional",
-     "caution": "Ownership and legal transfer have to be sorted before pickup and payment, and an active lien will normally stop the sale - disclose it up front rather than at the tow truck. Get the offer confirmed against your actual vehicle details before the truck is dispatched, and do not hand over the ownership document until you have the money."
+     "caution": "Ownership and legal transfer have to be sorted before pickup and payment, and an active lien will normally stop the sale - disclose it up front rather than at the tow truck. Get the offer confirmed against your actual vehicle details before the truck is dispatched, and do not hand over the ownership document until you have the money.",
+     "checked": "2026-12-15"
     },
     {
      "name": "Pritchard Auctions Inc.",
@@ -4227,7 +4236,7 @@
       "Rolex and other luxury watches"
      ],
      "deal": "quote-first",
-     "dealNote": "Ask for a free quote, then visit or mail the watch with a prepaid insured label. Once it is authenticated you are paid the same day by bank transfer, wire or certified cheque, with no fees deducted.",
+     "dealNote": "Ask for a free quote, then visit or mail the watch with a prepaid insured label. Once it is authenticated they pay by bank transfer, wire or certified cheque. Their terms and conditions are stricter than the sales pages: payment is due within five business days of accepting the offer, the price is the offer less any fees stated in it, shipping insurance covers the mid-range value of their quote, and you carry the risk of loss until the watch reaches them.",
      "collects": "no",
      "singleAddress": "1 Hunter St E #100, Hamilton, ON",
      "phone": "1 (866) 497-3050",
@@ -4235,9 +4244,10 @@
      "cats": [
       "watches"
      ],
-     "checked": "2026-12-12",
+     "checked": "2026-12-15",
      "sources": [
-      "https://watchcash.ca/sell-my-watch/hamilton/"
+      "https://watchcash.ca/sell-my-watch/hamilton/",
+      "https://www.watchcash.ca/terms-and-conditions/"
      ],
      "refuses": [],
      "addedIn": "2026-12"
@@ -5054,7 +5064,7 @@
       "Appliances"
      ],
      "deal": "by-weight",
-     "dealNote": "A public-facing scrap yard operating in London since 1946. They do post per-pound prices: their prices page was headed 'Updated September 23, 2026' and listed #1 Bright Copper at $8.35/lb, Yellow Brass at $5.40/lb and #1 Insulated Wire (DW) at $4.70/lb. Their stated disclaimer is that the listed prices 'are current indications only' and, where these differ from the yard, 'our yard prices will be deemed to be accurate.' For high-volume loads, industrial pricing, or items not listed, they ask you to call 519-451-5470.",
+     "dealNote": "A public-facing scrap yard operating in London since 1946. They post dated prices: their prices page, headed 'Updated December 11, 2026', listed complete car bodies at $340 per net ton and car bodies with no motor at $300 per net ton. Their stated disclaimer is that the listed prices 'are current indications only' and, where these differ from the yard, 'our yard prices will be deemed to be accurate.' For high-volume loads, industrial pricing, or items not listed, they ask you to call 519-451-5470.",
      "collects": "unknown",
      "singleAddress": "105 Clarke Road, London, ON N5W 5C9",
      "phone": "519-451-5470",
@@ -5062,7 +5072,8 @@
      "refuses": [
       "Not stated on their site"
      ],
-     "caution": "Their posted rates are described on their own page as indications only, with the yard's prices governing on the day. Their 24/7 household and electronics drop-off is listed separately from the scale — their site does not say whether that drop-off is paid, so go during scale hours if you expect payment."
+     "caution": "Their posted rates are described on their own page as indications only, with the yard's prices governing on the day. Their 24/7 household and electronics drop-off is listed separately from the scale — their site does not say whether that drop-off is paid, so go during scale hours if you expect payment.",
+     "checked": "2026-12-15"
     },
     {
      "name": "London Gold Buyer",
@@ -5100,7 +5111,7 @@
       "End-of-life cars"
      ],
      "deal": "by-weight",
-     "dealNote": "You are paid by weight against a posted price list, which is the unusual and useful part — they publish per-pound and per-ton rates, dated, on their prices page. The page was headed 'Yard Prices as of September 24, 2026' and listed bare bright copper at $8.3500/lb, #1 copper at $8.3000/lb, hard brass at $6.7500/lb, red brass at $6.5500/lb, aluminum wire at $2.3600/lb, clean aluminum beverage cans at $1.3000/lb, aluminum extrusion at $1.8200/lb and cast iron radiators at $295.00/nt. Their page states 'All prices are subject to change without prior notice,' so treat any figure as indicative and check the page the morning you go. For high-volume or long-distance loads they list 1-800-265-7897.",
+     "dealNote": "You are paid by weight against a posted price list, which is the unusual and useful part — they publish per-pound and per-ton rates, dated, on their prices page. The page headed 'Yard Prices as of December 14, 2026' listed cars with motors at $340 per net ton and cars without motors at $300 per net ton. Their page states 'All prices are subject to change without prior notice,' so treat any figure as indicative and check the page the morning you go. For high-volume or long-distance loads they list 1-800-265-7897.",
      "collects": "unknown",
      "singleAddress": "333 Egerton Street, London, ON",
      "phone": "519-451-0680",
@@ -5108,7 +5119,8 @@
      "refuses": [
       "Not stated on their site"
      ],
-     "caution": "Metal pays by weight and grade, and the grading is done by them at the scale. Separating copper from aluminum from steel before you arrive is what moves the number. Posted prices are explicitly subject to change without notice."
+     "caution": "Metal pays by weight and grade, and the grading is done by them at the scale. Separating copper from aluminum from steel before you arrive is what moves the number. Posted prices are explicitly subject to change without notice.",
+     "checked": "2026-12-15"
     },
     {
      "name": "Odyssey Records",
@@ -5745,9 +5757,10 @@
      ],
      "refuses": [],
      "deal": "quote-first",
-     "dealNote": "They quote on the vehicle or the metal and pick it up. Their site says that in many cases where there is still value to your scrap metal they may also offer cash for it - note the conditional wording, cash is not guaranteed on every load. The site advertises a range of $70 to $2000 for vehicles or scrap metal; that is an advertising range spanning almost thirty-fold, not a quote, so the only number that matters is the one they give you for your specific vehicle.",
+     "dealNote": "They quote on the vehicle or the metal and pick it up. Their site says that in many cases where there is still value to your scrap metal they may also offer cash for it - note the conditional wording, cash is not guaranteed on every load. The site advertises payment of $50 to $2000 for an unwanted vehicle; that is an advertising range, not a quote, so the only number that matters is the one they give you for your specific vehicle.",
      "collects": "conditional",
-     "caution": "Their site does not state what ownership paperwork or identification is needed to hand over a vehicle. Ask on the phone what they need from the registered owner, and get the cash figure confirmed before the tow truck is booked rather than after the car is on the deck."
+     "caution": "Their site does not state what ownership paperwork or identification is needed to hand over a vehicle. Ask on the phone what they need from the registered owner, and get the cash figure confirmed before the tow truck is booked rather than after the car is on the deck.",
+     "checked": "2026-12-15"
     },
     {
      "name": "Malahat Auto Wrecking / Cash 4 Junkers",
@@ -6201,7 +6214,7 @@
    "name": "Saskatoon",
    "prov": "Saskatchewan",
    "localNote": "Every business on this list was confirmed by fetching its own website, and every legal statement was confirmed against the Act, the Regulations and the bylaw text. What is published and what is not splits sharply by category. Nobody in Saskatoon publishes what they pay, with one exception. Resurrected Records states \\\"40-50% of your collection's value\\\" on its own sell-your-media page. Juniper & Oak publishes a full consignment schedule: 50/50 split, store sets the price, 25% markdowns every 30 days, items under $300 becoming store property after 90 days, and a 12% storage fee for taking something back early. Westgate Books and Peryton Books both publish 50% of their own sell price, in store credit rather than cash. Beyond those four, no pawnshop, scrap yard, gold buyer, salvage yard or buyback store in this city publishes a rate, a percentage or a formula. Anyone quoting one without naming the shop that said it is making it up. The two pawnshops both do loans and outright purchases, and both are silent online about interest, fees and redemption periods. That silence is the single most important fact about them: the cost of borrowing is not knowable from the internet. Scrap and salvage price against commodity markets that move, so no yard publishes rates; Bare Wire will pay in cash or e-transfer and will bring trucks with scales to your address, and supplies bins at no cost. Gold buyers price on metal content - weight and karat - rather than on what a piece is worth intact. Two categories were deliberately left off: gold buyers with no fixed street address operating by appointment only, and pop-up buyers without permanent premises.",
-   "regulationNote": "All of the following was verified against primary sources fetched directly: The Pawned Property (Recording) Act, c P-4.2 and The Pawned Property (Recording) Regulations, c P-4.2 Reg 1 (both downloaded from the Office of the King's Printer at publications.saskatchewan.ca), and The Business License Bylaw, 2002, Bylaw No. 8075, codified to Bylaw No. 9684, August 31 2020 (downloaded from saskatoon.ca). WHO THE PROVINCIAL RULES BIND. This is the point that decides whether the rest applies to a given shop. Section 2(e) of the Act defines a pawnbroker as \\\"a person who regularly conducts more than 10 pawn transactions per month\\\". The Act binds pawnbrokers. It does not impose identification or police-reporting duties on every second-hand dealer in the province, so an ordinary used-electronics shop, record shop, bookshop or jeweller that is not a pawnbroker is outside it. Section 2(g) defines an \\\"unconditional sale\\\" as the purchase of an article by a pawnbroker outright - so when a pawnbroker buys something outright, that sale is caught by the Act too, not just the loans. One further condition: section 7(4) says the identification and reporting section applies to a pawnbroker only where the chief of police has given at least 90 days' notice; in Saskatoon, bylaw section 27.7 has required electronic recording and reporting of all pawn transactions since January 1, 2005. IDENTIFICATION - TWO PIECES, ONE WITH A PHOTOGRAPH. Regulation section 4(1) requires a pawnbroker, before a pawn transaction or an unconditional sale, to obtain your name, address, telephone number and date of birth; a description of you including height, weight, gender, hair colour and eye colour; and the identification record numbers from two pieces of identification. One of the two must be one of the following types and only counts if it carries your photograph: a valid driver's licence issued by a Canadian province or territory or a US state; a passport issued by the government of origin; a Certificate of Indian Status Card issued by the Government of Canada; a Certificate of Citizenship Card issued by the Government of Canada; or a Conditional Release Card issued by Correctional Services of Canada. An original birth certificate may be used only if the accompanying second piece carries your photograph. Section 7(2) of the Act sets the consequence, quoted exactly: if a person \\\"refuses or is unable to provide the information required pursuant to subsection (1), the pawnbroker shall not complete the pawn transaction or unconditional sale.\\\" SERIAL NUMBERS. Regulation section 5 bars a pawnbroker from taking an article that bears or customarily bears a serial number \\\"unless the serial number is clearly legible and has not been totally or partially altered, removed or obscured.\\\" WHAT GETS RECORDED AND WHO SEES IT. Regulation section 4(1)(d) requires a detailed description of the article - manufacturer, year of manufacture, make and model, serial number, identifying marks, any title on the item, the media type for a CD, tape, vinyl record, DVD or VHS, and for jewellery the type, weight, karat, engraving or micro-reference, and the number, type, colour, clarity and shape of each gemstone. Section 4(2) requires the date and time, the price paid or the amount loaned on pawn, and the name of the person conducting the transaction; the dealer must issue you a receipt and retain a hard copy signed by both of you. Regulation section 6 requires the pawnbroker to record this electronically in a format approved by the chief of police immediately after the transaction, provide it to the chief of police as soon as practicable, and file a report at least once each day the shop is open - including a nil report on days with no transactions. A pawn or an outright sale at a pawnshop is therefore an identified, police-reported transaction. EXEMPTIONS - MOST HOUSE-CLEAROUT GOODS ARE OUTSIDE THE ACT. Regulation section 3(f) lists articles the Act does not apply to: second-hand books, magazines, journals, periodicals and other similar printed materials; postage stamps; second-hand infant's, toddler's or children's clothing, shoes, equipment, furniture or safety devices; adult clothing or shoes except leather or fur jackets and coats; second-hand cookware, glassware and eating utensils that do not contain precious metals; waste paper, waste cardboard and waste glass; second-hand furniture; second-hand appliances including refrigerators, freezers, stoves, washers, dryers, dishwashers and garbage compactors; and non-motorized lawn or garden equipment and tools. Section 3 also exempts retail returns for refund, exchange or credit, and acquisitions from a law enforcement agency, from a merchant, retailer or wholesaler with a permanent place of business, from a trustee in bankruptcy, executor, administrator or receiver who shows proof of position, or from a public official acting under judicial authority. SASKATOON'S BYLAW - PART V, PAWNBROKERS. Bylaw 8075 defines a \\\"pawnshop\\\" as \\\"a business wherein more than 10 pawn transactions per month are conducted\\\" and adopts the Act's definitions of pawnbroker, pawn transaction and unconditional sale. Section 27.2 requires a licence to operate a pawnshop, renewed annually. Section 27.3 bars a pawnshop from being located within 160 metres of another, measured property line to property line, with grandfathering for pawnshops that held a valid licence on October 4, 2004. Section 27.4 sets holding periods: a pawnbroker \\\"shall hold any property received in a pawn transaction or unconditional sale for at least two consecutive clear business days\\\", shall not display it for sale for 30 days, and shall not sell it until it has been displayed for sale for at least 15 days after that 30-day period. Section 27.5: a pawnbroker \\\"shall not engage in a pawn transaction or conditional sale with a person under the age of 18 years.\\\" Section 27.6: a pawnbroker \\\"shall not accept personal identification in a pawn transaction\\\" - your ID document itself cannot be the pawned article. Section 27.7 requires electronic recording and reporting of all pawn transactions under the provincial Act, effective January 1, 2005. PAWNING VERSUS SELLING. Both happen at the same counter and the paperwork looks similar, so the distinction is worth stating plainly. A pawn transaction is defined in the Act as depositing an article with a pawnbroker at interest or in expectation of profit, where it is express or implied that the article may be redeemed or repurchased. You get cash now, the shop holds the item, and you get it back only by repaying the advance plus the lender's charges by the deadline. Miss the deadline and the item is forfeited and sold, and the cash you took is the whole of what you received. An unconditional sale is final on the day. None of the Saskatoon pawnshops whose sites were checked publish interest rates, fees or redemption periods anywhere online, so those figures exist only in the store.",
+   "regulationNote": "All of the following was verified against primary sources fetched directly: The Pawned Property (Recording) Act, c P-4.2 and The Pawned Property (Recording) Regulations, c P-4.2 Reg 1 (both downloaded from the Office of the King's Printer at publications.saskatchewan.ca), and The Business Licence Bylaw, 2021, Bylaw No. 9746 (saskatoon.ca), which repealed the 2002 bylaw (No. 8075) when it was passed on February 22, 2021. WHO THE PROVINCIAL RULES BIND. This is the point that decides whether the rest applies to a given shop. Section 2(e) of the Act defines a pawnbroker as \\\"a person who regularly conducts more than 10 pawn transactions per month\\\". The Act binds pawnbrokers. It does not impose identification or police-reporting duties on every second-hand dealer in the province, so an ordinary used-electronics shop, record shop, bookshop or jeweller that is not a pawnbroker is outside it. Section 2(g) defines an \\\"unconditional sale\\\" as the purchase of an article by a pawnbroker outright - so when a pawnbroker buys something outright, that sale is caught by the Act too, not just the loans. One further condition: section 7(4) says the identification and reporting section applies to a pawnbroker only where the chief of police has given at least 90 days' notice; in Saskatoon, section 30 of Bylaw 9746 requires every pawn transaction to be recorded and reported electronically under the Act. IDENTIFICATION - TWO PIECES, ONE WITH A PHOTOGRAPH. Regulation section 4(1) requires a pawnbroker, before a pawn transaction or an unconditional sale, to obtain your name, address, telephone number and date of birth; a description of you including height, weight, gender, hair colour and eye colour; and the identification record numbers from two pieces of identification. One of the two must be one of the following types and only counts if it carries your photograph: a valid driver's licence issued by a Canadian province or territory or a US state; a passport issued by the government of origin; a Certificate of Indian Status Card issued by the Government of Canada; a Certificate of Citizenship Card issued by the Government of Canada; or a Conditional Release Card issued by Correctional Services of Canada. An original birth certificate may be used only if the accompanying second piece carries your photograph. Section 7(2) of the Act sets the consequence, quoted exactly: if a person \\\"refuses or is unable to provide the information required pursuant to subsection (1), the pawnbroker shall not complete the pawn transaction or unconditional sale.\\\" SERIAL NUMBERS. Regulation section 5 bars a pawnbroker from taking an article that bears or customarily bears a serial number \\\"unless the serial number is clearly legible and has not been totally or partially altered, removed or obscured.\\\" WHAT GETS RECORDED AND WHO SEES IT. Regulation section 4(1)(d) requires a detailed description of the article - manufacturer, year of manufacture, make and model, serial number, identifying marks, any title on the item, the media type for a CD, tape, vinyl record, DVD or VHS, and for jewellery the type, weight, karat, engraving or micro-reference, and the number, type, colour, clarity and shape of each gemstone. Section 4(2) requires the date and time, the price paid or the amount loaned on pawn, and the name of the person conducting the transaction; the dealer must issue you a receipt and retain a hard copy signed by both of you. Regulation section 6 requires the pawnbroker to record this electronically in a format approved by the chief of police immediately after the transaction, provide it to the chief of police as soon as practicable, and file a report at least once each day the shop is open - including a nil report on days with no transactions. A pawn or an outright sale at a pawnshop is therefore an identified, police-reported transaction. EXEMPTIONS - MOST HOUSE-CLEAROUT GOODS ARE OUTSIDE THE ACT. Regulation section 3(f) lists articles the Act does not apply to: second-hand books, magazines, journals, periodicals and other similar printed materials; postage stamps; second-hand infant's, toddler's or children's clothing, shoes, equipment, furniture or safety devices; adult clothing or shoes except leather or fur jackets and coats; second-hand cookware, glassware and eating utensils that do not contain precious metals; waste paper, waste cardboard and waste glass; second-hand furniture; second-hand appliances including refrigerators, freezers, stoves, washers, dryers, dishwashers and garbage compactors; and non-motorized lawn or garden equipment and tools. Section 3 also exempts retail returns for refund, exchange or credit, and acquisitions from a law enforcement agency, from a merchant, retailer or wholesaler with a permanent place of business, from a trustee in bankruptcy, executor, administrator or receiver who shows proof of position, or from a public official acting under judicial authority. SASKATOON'S BYLAW 9746 - PAWNBROKERS (DIVISION III). A pawnbroker must not deal with anyone under 18 (s. 27) and must not accept personal identification in a pawn transaction, so your ID document itself cannot be the pawned article (s. 28). Property taken in must be held for at least two business days, must not be displayed for sale for 30 days, and must not be sold until it has been displayed for at least 15 days after that (s. 29). All pawn transactions are recorded and reported electronically under the provincial Act (s. 30). SECONDHAND DEALERS AND JUNK AND SALVAGE YARDS (DIVISION IV). The bylaw also binds ordinary secondhand dealers and junk and salvage yards, so this is the part that applies when you sell a car or scrap to a yard or sell goods to a non-pawn buyer. They must not buy from anyone under 18 (s. 32). Before buying they must record your name, address, phone number, date of birth and a physical description, plus the numbers from two pieces of identification, one of them photo ID from the bylaw's list, or an original birth certificate with a photo ID (s. 33(1)); if you refuse or cannot provide them, the purchase cannot go ahead (s. 33(2)). They record a description and photo of the item and, at a junk or salvage yard, the vehicle that delivered it, issue a receipt you both sign (s. 33), record the purchase electronically right away and report to the Chief of Police daily on each day they are open (s. 34), and must not resell for five days (s. 36). PAWNING VERSUS SELLING. Both happen at the same counter and the paperwork looks similar, so the distinction is worth stating plainly. A pawn transaction is defined in the Act as depositing an article with a pawnbroker at interest or in expectation of profit, where it is express or implied that the article may be redeemed or repurchased. You get cash now, the shop holds the item, and you get it back only by repaying the advance plus the lender's charges by the deadline. Miss the deadline and the item is forfeited and sold, and the cash you took is the whole of what you received. An unconditional sale is final on the day. None of the Saskatoon pawnshops whose sites were checked publish interest rates, fees or redemption periods anywhere online, so those figures exist only in the store.",
    "orgs": [
     {
      "name": "Juniper & Oak Consignments",
@@ -6594,7 +6607,7 @@
     "the site does not list exclusions"
    ],
    "deal": "quote-first",
-   "dealNote": "Send photos and the model to get an offer range, usually within the hour. If you accept, you get a prepaid, fully insured shipping label, and the watch stays covered until you are paid. After authentication you are paid the same day by bank transfer, wire or certified cheque, with no fees taken from the agreed price. If you decline, the watch is returned insured at their cost.",
+   "dealNote": "Send photos and the model to get an offer range, usually within the hour. If you accept, you get a prepaid insured shipping label. After authentication they pay by bank transfer, wire or certified cheque. If you decline, the watch is returned insured at their cost. Their terms and conditions are stricter than the sales pages: payment is due within five business days of accepting the offer, the price is the offer less any fees stated in it, shipping insurance covers the mid-range value of their quote, and you carry the risk of loss until the watch reaches them.",
    "collects": "no",
    "locationsNote": "Serves all of Canada by insured mail-in, including Winnipeg and Saskatoon. Walk-in locations are in Ontario (10), British Columbia (5) and Edmonton.",
    "phone": "1 (866) 497-3050",
@@ -6602,10 +6615,11 @@
    "cats": [
     "watches"
    ],
-   "checked": "2026-12-12",
+   "checked": "2026-12-15",
    "sources": [
     "https://watchcash.ca/sell-my-watch/winnipeg/",
-    "https://watchcash.ca/service-areas/"
+    "https://watchcash.ca/service-areas/",
+    "https://www.watchcash.ca/terms-and-conditions/"
    ],
    "addedIn": "2026-12"
   },
