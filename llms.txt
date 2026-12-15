@@ -1,0 +1,62 @@
+# We Pay for Junk
+
+> City-by-city guides to who buys used goods and who takes donations in 14 Canadian cities: pawn shops, consignment, gold buyers, scrap yards, auto salvage and electronics buy-back, plus the charities that accept furniture, clothes and household goods. For anyone in those cities clearing out things they no longer want.
+
+We Pay for Junk (wepayforjunk.com) is free to use. Every business and organization in the guides was checked against its own website, and each listing says what kind of deal it offers (an outright sale, consignment or a pawn loan), what it takes, what it refuses and, for donations, whether it will collect from your home. The sell guides were first checked on 2026-09-24, with new listings checked on 2026-12-12; the donation guides were verified on 2026-09-24. Terms change, so the site says to check the business's own site first. Nobody pays to be listed and the site receives nothing if you sell or donate. The site does not publish an average payout, because the businesses do not publish one. Pages about selling a car that still runs point to listyourcar.ca, which is run by the same people. The home page is a prototype of a valuation and free-items service (pilot area: Mississauga, Etobicoke and Brampton); its demo views use sample data, and its one live form lets you send photos of something and get a value back from a person by email, usually within a day. Privacy and deletion requests: privacy@wepayforjunk.com.
+
+## Where to sell it
+- [Where to sell used goods, city by city](https://wepayforjunk.com/sell/): 269 businesses across 14 Canadian cities that buy used goods from the public, what each takes and how the deal works, with what nobody will pay for
+- [Pawn shops that buy outright, by city](https://wepayforjunk.com/sell/pawn-shops): 33 pawn shops in 12 cities that say they will buy for cash, not only lend against an item, and the difference between a sale and a loan
+- [Calgary](https://wepayforjunk.com/sell/calgary): 20 businesses that buy used goods from the public, and how each deal works
+- [Edmonton](https://wepayforjunk.com/sell/edmonton): 18 businesses that buy used goods from the public, and how each deal works
+- [Halifax](https://wepayforjunk.com/sell/halifax): 15 businesses that buy used goods from the public, and how each deal works
+- [Hamilton](https://wepayforjunk.com/sell/hamilton): 22 businesses that buy used goods from the public, and how each deal works
+- [Kitchener–Waterloo](https://wepayforjunk.com/sell/kitchener-waterloo): 19 businesses that buy used goods from the public, and how each deal works
+- [London](https://wepayforjunk.com/sell/london): 20 businesses that buy used goods from the public, and how each deal works
+- [Montréal](https://wepayforjunk.com/sell/montreal): 21 businesses that buy used goods from the public, and how each deal works
+- [Ottawa](https://wepayforjunk.com/sell/ottawa): 21 businesses that buy used goods from the public, and how each deal works
+- [Québec City](https://wepayforjunk.com/sell/quebec-city): 9 businesses that buy used goods from the public, and how each deal works
+- [Saskatoon](https://wepayforjunk.com/sell/saskatoon): 17 businesses that buy used goods from the public, and how each deal works
+- [Toronto](https://wepayforjunk.com/sell/toronto): 26 businesses that buy used goods from the public, and how each deal works
+- [Vancouver](https://wepayforjunk.com/sell/vancouver): 21 businesses that buy used goods from the public, and how each deal works
+- [Victoria](https://wepayforjunk.com/sell/victoria): 20 businesses that buy used goods from the public, and how each deal works
+- [Winnipeg](https://wepayforjunk.com/sell/winnipeg): 20 businesses that buy used goods from the public, and how each deal works
+
+## Sell by item
+- [Furniture](https://wepayforjunk.com/sell/furniture): businesses that buy used furniture in 10 cities: who pays outright, who consigns and who lends
+- [Appliances](https://wepayforjunk.com/sell/appliances): businesses that buy used appliances in 4 cities: who pays outright, who consigns and who lends
+- [Electronics and computers](https://wepayforjunk.com/sell/electronics): businesses that buy used electronics in 13 cities: who pays outright, who consigns and who lends
+- [Clothes and textiles](https://wepayforjunk.com/sell/clothes): businesses that buy used clothes in 14 cities: who pays outright, who consigns and who lends
+- [Tools](https://wepayforjunk.com/sell/tools): businesses that buy used tools in 6 cities: who pays outright, who consigns and who lends
+- [Bikes and sports gear](https://wepayforjunk.com/sell/bikes): businesses that buy used bikes in 5 cities: who pays outright, who consigns and who lends
+- [Cars and vehicles](https://wepayforjunk.com/sell/cars): 40 listings in 14 cities of businesses that buy cars from the public, and why a car that still runs belongs on listyourcar.ca instead of at a scrap yard
+- [Books, records and media](https://wepayforjunk.com/sell/books): businesses that buy used books in 13 cities: who pays outright, who consigns and who lends
+- [Building and renovation materials](https://wepayforjunk.com/sell/building-materials): businesses that buy used building materials in 2 cities
+- [Scrap metal](https://wepayforjunk.com/sell/scrap-metal): businesses that buy scrap metal in 13 cities
+- [Toys and baby equipment](https://wepayforjunk.com/sell/toys): businesses that buy used toys in 2 cities
+- [Musical instruments](https://wepayforjunk.com/sell/instruments): businesses that buy used musical instruments in 7 cities: who pays outright, who consigns and who lends
+- [Watches](https://wepayforjunk.com/sell/watches): businesses that buy used watches in 11 cities: who pays outright, who consigns and who lends
+
+## Where to donate it
+- [Where to donate used goods, city by city](https://wepayforjunk.com/donate/): 155 organizations across 14 Canadian cities that accept donated furniture, clothes, appliances and household goods, what each refuses and which will collect
+- [Who takes used mattresses](https://wepayforjunk.com/donate/mattresses): 12 places in 9 Canadian cities that take used mattresses, checked on their own sites, and 43 that say they will not
+- [Does Goodwill take furniture, and will it pick up?](https://wepayforjunk.com/donate/goodwill): which Goodwill in Canada picks up furniture for free, which takes couches and mattresses, and who collects where Goodwill does not
+- [Calgary](https://wepayforjunk.com/donate/calgary): 10 places that accept donations, which collect from your home and what each refuses
+- [Edmonton](https://wepayforjunk.com/donate/edmonton): 11 places that accept donations, which collect from your home and what each refuses
+- [Halifax](https://wepayforjunk.com/donate/halifax): 11 places that accept donations, which collect from your home and what each refuses
+- [Hamilton](https://wepayforjunk.com/donate/hamilton): 9 places that accept donations, which collect from your home and what each refuses
+- [Kitchener–Waterloo](https://wepayforjunk.com/donate/kitchener-waterloo): 13 places that accept donations, which collect from your home and what each refuses
+- [London](https://wepayforjunk.com/donate/london): 9 places that accept donations, which collect from your home and what each refuses
+- [Montréal](https://wepayforjunk.com/donate/montreal): 10 places that accept donations, which collect from your home and what each refuses
+- [Ottawa](https://wepayforjunk.com/donate/ottawa): 14 places that accept donations, which collect from your home and what each refuses
+- [Québec City](https://wepayforjunk.com/donate/quebec-city): 12 places that accept donations, which collect from your home and what each refuses
+- [Saskatoon](https://wepayforjunk.com/donate/saskatoon): 9 places that accept donations, which collect from your home and what each refuses
+- [Toronto](https://wepayforjunk.com/donate/toronto): 13 places that accept donations, which collect from your home and what each refuses
+- [Vancouver](https://wepayforjunk.com/donate/vancouver): 13 places that accept donations, which collect from your home and what each refuses
+- [Victoria](https://wepayforjunk.com/donate/victoria): 8 places that accept donations, all of them drop-off
+- [Winnipeg](https://wepayforjunk.com/donate/winnipeg): 13 places that accept donations, which collect from your home and what each refuses
+
+## Optional
+- [Home: what it's worth, and where it should go](https://wepayforjunk.com/): the prototype valuation and free-items service, with links to the sell and donate guides
+- [Privacy and terms](https://wepayforjunk.com/privacy): what the site collects, who sees it, how to have it deleted, and that its valuations are estimates, not appraisals
+- [Sitemap](https://wepayforjunk.com/sitemap.xml): every public page
