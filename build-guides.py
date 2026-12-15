@@ -445,6 +445,9 @@ def hub_page(metros, checked):
     <div class="g-sec"><h2>Pick your city</h2></div>
     <div class="g-cities">{cities}</div>
 
+    <div class="g-sec"><h2>Questions people ask most</h2></div>
+    <div class="g-cities"><a class="g-city" href="/donate/mattresses">Who takes used mattresses<small>Every city we cover</small></a><a class="g-city" href="/donate/goodwill">Does Goodwill take furniture or pick up?<small>The three Goodwills in Canada</small></a></div>
+
     <div class="g-cta">
       <h2>Worth money, or worth donating?</h2>
       <p>Most things people give away are worth nothing, and a thrift store is exactly the right answer for them.

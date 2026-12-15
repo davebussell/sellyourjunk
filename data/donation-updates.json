@@ -1,0 +1,259 @@
+{
+ "checked": "2026-12-15",
+ "note": "Corrections and re-checks applied over data/donations.json by prep-donation-updates.py. Each entry was read on the organization's own site on the date given.",
+ "updates": [
+  {
+   "city": "toronto",
+   "name": "Furniture Bank",
+   "set": {
+    "accepts": [
+     "Sofas and armchairs",
+     "Dining tables",
+     "Beds, mattresses and box springs (mattresses must be stain-free)",
+     "Dressers",
+     "Floor and table lamps",
+     "Rugs and artwork",
+     "Working TVs",
+     "Microwaves and small appliances"
+    ],
+    "pickupNote": "Full-service in-home pickup in the Toronto and Ottawa areas, charged as a volume-based fee starting at $150. The fee funds the charity. Free drop-off at their warehouse: walk-ins Monday to Friday, 9am to 1pm, for car and pickup-truck loads; larger loads need a dock time booked in advance. Their item list is written for pickups, so ask before you bring a mattress to drop-off."
+   },
+   "sources": [
+    "https://www.furniturebank.org/what-we-accept/"
+   ]
+  },
+  {
+   "city": "toronto",
+   "name": "Royal Furniture Bank",
+   "set": {
+    "accepts": [
+     "Beds, bed frames and mattresses in good condition (clean, stain-free, smoke-free, pest-free, fully wrapped in plastic)",
+     "Sofas and armchairs",
+     "Dining tables and chairs",
+     "Dressers and storage units",
+     "Kitchen items",
+     "Electronics",
+     "Lamps, mirrors",
+     "Shelving and bookcases"
+    ],
+    "pickupNote": "Free pickup from your home in Brampton, Mississauga and Caledon, booked through their online form. Their schedule-pickup page says: \"We'll come to you. Schedule a free pickup from your home.\""
+   },
+   "sources": [
+    "https://royalfurniturebank.org/schedule-pickup/"
+   ]
+  },
+  {
+   "city": "montreal",
+   "name": "Welcome Collective",
+   "set": {},
+   "sources": [
+    "https://www.welcomecollective.org/en/donate"
+   ]
+  },
+  {
+   "city": "vancouver",
+   "name": "Shelter to Home",
+   "set": {
+    "pickupNote": "Send photos and dimensions first: only approved items in good condition are taken. Once approved, you can arrange pickup with their preferred mover at your own cost, and they pick up furniture only from North and West Vancouver. Or drop off at their North Vancouver storage facility. Email Info@sheltertohome.ca or phone 778-653-9669."
+   },
+   "sources": [
+    "https://sheltertohome.ca/donations/"
+   ]
+  },
+  {
+   "city": "calgary",
+   "name": "WINS (Women In Need Society)",
+   "set": {},
+   "sources": [
+    "https://www.winsyyc.ca/donate-goods",
+    "https://www.winsyyc.ca/collector-services"
+   ]
+  },
+  {
+   "city": "ottawa",
+   "name": "Comptoir Saint-Vincent de Paul de Hull",
+   "set": {},
+   "sources": [
+    "https://www.comptoirstvincentdepaulhull.org/"
+   ]
+  },
+  {
+   "city": "ottawa",
+   "name": "Helping With Furniture / Aidons avec des meubles",
+   "set": {
+    "accepts": [
+     "Sofas and love seats under 7' wide, armchairs, end tables, coffee tables, lamps",
+     "Bed frames, dressers and box springs (all sizes)",
+     "Mattresses in a plastic bag with no stains or tears: single or twin under 10 years old, double, queen and king under 5 years old",
+     "Kitchen tables and dining chairs",
+     "Small appliances and kitchen items",
+     "Flatscreen TVs",
+     "Books and toys"
+    ]
+   },
+   "sources": [
+    "https://www.hwfottawa.org/eng/give-furniture",
+    "https://www.hwfottawa.org/eng/faq"
+   ]
+  },
+  {
+   "city": "winnipeg",
+   "name": "Canadian Goodwill Industries",
+   "set": {
+    "refuses": [
+     "Items that are dirty, ripped, stained, broken, missing pieces, pet- or smoke-damaged, rusty, or a health/safety hazard",
+     "Items from homes with evidence of pests, or treated for pests in the last 3 months",
+     "Wet or mouldy items",
+     "Flammable materials",
+     "CRT computer monitors and console TVs",
+     "Large exercise machines",
+     "Printers",
+     "Unsafe infant and toddler products",
+     "Food items",
+     "Utility and public service uniforms",
+     "A box spring on its own, without its mattress"
+    ]
+   },
+   "sources": [
+    "https://canadiangoodwill.ca/what-we-accept-1",
+    "https://canadiangoodwill.ca/schedule-a-free-pickup"
+   ]
+  },
+  {
+   "city": "winnipeg",
+   "name": "Oyate Tipi Cumini Yape",
+   "set": {},
+   "sources": [
+    "https://oyatetipi.com/request-a-pickup/"
+   ]
+  },
+  {
+   "city": "kitchener-waterloo",
+   "name": "Worth A Second Look Furniture and Housewares (The Working Centre)",
+   "set": {
+    "accepts": [
+     "Furniture and small appliances",
+     "Housewares",
+     "Jewelry",
+     "Electronics",
+     "Linens",
+     "Books",
+     "Toys",
+     "Tools"
+    ]
+   },
+   "why": "Mattresses and beds are on the list of things the store sells, not a stated donation item.",
+   "sources": [
+    "https://www.theworkingcentre.org/projects/worth-a-second-look/"
+   ]
+  },
+  {
+   "city": "london",
+   "name": "TRY Recycling",
+   "set": {},
+   "sources": [
+    "https://tryrecycling.com/"
+   ]
+  },
+  {
+   "city": "halifax",
+   "name": "Parker Street Food and Furniture Bank",
+   "set": {},
+   "sources": [
+    "https://parkerstreet.org/donate-furniture/"
+   ]
+  },
+  {
+   "city": "victoria",
+   "name": "Victoria Women in Need Community Cooperative (WIN)",
+   "set": {
+    "accepts": [
+     "Clothing and accessories",
+     "Linens",
+     "Housewares",
+     "Loveseats, armchairs and sofas",
+     "Dining sets",
+     "Nightstands, dressers and coffee tables",
+     "Mattresses, box springs and simple metal frames for their New Start program: like-new, single, double or queen only, from a pet-free and smoke-free home"
+    ],
+    "refuses": [
+     "King mattresses",
+     "Headboards and most bed frames",
+     "Upholstered furniture from homes that are not both pet-free and smoke-free",
+     "Pieces they cannot take due to limited warehouse and store space"
+    ],
+    "pickup": "none",
+    "pickupNote": "Their site lists the furniture pick-up service as temporarily paused, so plan to drop off. Email photos of your items to win@womeninneed.ca first so they can tell you whether the pieces are likely to be accepted."
+   },
+   "sources": [
+    "https://womeninneed.ca/",
+    "https://www.womeninneed.ca/guidelines"
+   ]
+  },
+  {
+   "city": "calgary",
+   "name": "Goodwill Industries of Alberta",
+   "set": {
+    "refuses": [
+     "Furniture at regular stores and donation centres; furniture under 50 lbs goes to the Impact Centre at 2731 57 Ave SE",
+     "Upholstered furniture, hide-a-beds, waterbeds, bed frames with springs",
+     "Mattresses",
+     "Large appliances",
+     "Pianos",
+     "Halogen lamps, lava lamps, fluorescent and ceiling lights",
+     "Console and non-flat-screen TVs",
+     "Bicycles",
+     "Ski and snowboard equipment with bindings",
+     "Guns, replica and play guns, ammunition, fireworks",
+     "Aerosols, cleaners, chemicals, paint",
+     "Barbeques, gas-powered mowers and snowblowers",
+     "Building supplies and car parts",
+     "Baby gates, cribs and cradles, strollers, playpens, swings, walkers, bath seats",
+     "Toilets and sinks",
+     "Wet or soiled furniture",
+     "Carpeting and linoleum",
+     "Medical supplies and personal care items"
+    ],
+    "pickup": "none",
+    "pickupNote": "Their FAQ says Goodwill does not have a donation pick-up service, so plan to drop off."
+   },
+   "sources": [
+    "https://www.goodwill.ab.ca/about/faqs/",
+    "https://www.goodwill.ab.ca/faq/do-you-have-a-donation-pick-up-service",
+    "https://www.goodwill.ab.ca/what-to-donate/"
+   ]
+  },
+  {
+   "city": "edmonton",
+   "name": "Goodwill Industries of Alberta",
+   "set": {
+    "accepts": [
+     "Clothing - shirts, pants, socks, underwear, footwear (washed and dried, new or gently used)",
+     "Housewares",
+     "Linens and towels",
+     "Sporting equipment",
+     "Artwork",
+     "Collectibles",
+     "Jewelry",
+     "Toys and games",
+     "Books"
+    ],
+    "refuses": [
+     "Furniture at regular stores and donation centres; furniture under 50 lbs goes to the Edmonton Impact Centre",
+     "Upholstered furniture",
+     "Mattresses",
+     "Damaged, stained or dirty items",
+     "Children's sleepwear",
+     "Clothing with drawstrings",
+     "Baby safety equipment including car seats, cribs and strollers"
+    ],
+    "pickupNote": "Their FAQ says Goodwill does not have a donation pick-up service, so plan to drop off."
+   },
+   "sources": [
+    "https://www.goodwill.ab.ca/about/faqs/",
+    "https://www.goodwill.ab.ca/faq/do-you-have-a-donation-pick-up-service",
+    "https://www.goodwill.ab.ca/what-to-donate/"
+   ]
+  }
+ ]
+}

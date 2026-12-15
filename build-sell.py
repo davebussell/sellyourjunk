@@ -308,6 +308,9 @@ def hub_page(metros, checked):
     items = ''.join(
         f'<a class="g-city" href="/sell/{it[0]}">{E(it[1].capitalize())}<small>{hc[0]} listings in {hc[1]} cities</small></a>'
         for it in _t.ITEMS if it[0] in hubs for hc in [hub_count(it[0])])
+    # Built by build-special.py from the same records.
+    items += ('<a class="g-city" href="/sell/pawn-shops">Pawn shops that buy outright'
+              '<small>Every city we cover</small></a>')
     ld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'url': canon, 'name': title,
           'description': desc, 'inLanguage': 'en-CA', 'dateModified': checked,
           'hasPart': [{'@type': 'WebPage', 'name': f'Where to sell used goods in {m["name"]}',

@@ -312,6 +312,18 @@ def ed_block(ed, route, orgs):
     return ''.join(out)
 
 
+def special_links(route, pslug):
+    """Links to the cross-city question pages that build-special.py writes."""
+    if route == 'donate' and pslug == 'furniture':
+        return ('''
+      <a class="btn ghost" href="/donate/mattresses">Who takes mattresses &rarr;</a>
+      <a class="btn ghost" href="/donate/goodwill">Goodwill furniture and pickup &rarr;</a>''')
+    if route == 'sell' and pslug in ('tools', 'electronics'):
+        return '''
+      <a class="btn ghost" href="/sell/pawn-shops">Pawn shops that buy outright &rarr;</a>'''
+    return ''
+
+
 def page(route, city, slug, item, orgs, ed, idx, checked, siblings):
     cityname, prov = city['n'], city['prov']
     pslug, noun, phrase = item
@@ -439,7 +451,7 @@ def page(route, city, slug, item, orgs, ed, idx, checked, siblings):
       <a class="btn urgent" href="/whats-it-worth">See what it&#39;s worth</a>
       {cross}
       <a class="btn ghost" href="/{route}/{slug}">Everything in {E(cityname)} &rarr;</a>{f'''
-      <a class="btn ghost" href="/sell/{pslug}">{E(noun.title())} in every city &rarr;</a>''' if route == 'sell' and pslug in hub_slugs(idx) else ''}
+      <a class="btn ghost" href="/sell/{pslug}">{E(noun.title())} in every city &rarr;</a>''' if route == 'sell' and pslug in hub_slugs(idx) else ''}{special_links(route, pslug)}
     </div>
 
 {f'''    <div class="g-sec"><h2>Common questions</h2></div>
@@ -518,7 +530,7 @@ def hub_page(item, rows, nat, idx, ed, checked):
       <p>Photograph it and we will tell you what it is and what it is worth, including when the
         honest answer is that it is worth nothing.</p>
       <a class="btn urgent" href="/whats-it-worth">See what it&#39;s worth</a>
-      <a class="btn ghost" href="/sell/">All cities &rarr;</a>
+      <a class="btn ghost" href="/sell/">All cities &rarr;</a>{special_links('sell', pslug)}
     </div>
   </div>
 </section>

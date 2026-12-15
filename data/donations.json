@@ -52,7 +52,7 @@
      "accepts": [
       "Sofas and armchairs",
       "Dining tables",
-      "Beds and mattresses",
+      "Beds, mattresses and box springs (mattresses must be stain-free)",
       "Dressers",
       "Floor and table lamps",
       "Rugs and artwork",
@@ -66,11 +66,15 @@
       "Construction materials"
      ],
      "pickup": "paid",
-     "pickupNote": "Full-service in-home pickup, charged as a volume-based fee starting at $150. The fee funds the charity. A free drop-off option at their warehouse also exists, by scheduled appointment.",
+     "pickupNote": "Full-service in-home pickup in the Toronto and Ottawa areas, charged as a volume-based fee starting at $150. The fee funds the charity. Free drop-off at their warehouse: walk-ins Monday to Friday, 9am to 1pm, for car and pickup-truck loads; larger loads need a dock time booked in advance. Their item list is written for pickups, so ask before you bring a mattress to drop-off.",
      "taxReceipt": "yes",
      "phone": "416-934-1229",
      "singleAddress": "",
-     "locationsNote": "Registered charity #87253 1843 RR0001. The warehouse street address is not published on the donation pages — it is confirmed to you when you book a pickup or drop-off slot on their site."
+     "locationsNote": "Registered charity #87253 1843 RR0001. The warehouse street address is not published on the donation pages — it is confirmed to you when you book a pickup or drop-off slot on their site.",
+     "checked": "2026-12-15",
+     "sources": [
+      "https://www.furniturebank.org/what-we-accept/"
+     ]
     },
     {
      "name": "Habitat for Humanity GTA ReStore",
@@ -146,7 +150,7 @@
      "kind": "furniture-bank",
      "url": "https://royalfurniturebank.org/schedule-pickup/",
      "accepts": [
-      "Beds, bed frames and mattresses in good condition",
+      "Beds, bed frames and mattresses in good condition (clean, stain-free, smoke-free, pest-free, fully wrapped in plastic)",
       "Sofas and armchairs",
       "Dining tables and chairs",
       "Dressers and storage units",
@@ -167,11 +171,15 @@
       "Buffet cabinets"
      ],
      "pickup": "free",
-     "pickupNote": "Free pickup from your home, booked through their online form. Verified on their own schedule-pickup page: \"We'll come to you. Schedule a free pickup from your home.\" Note their homepage separately describes a $300 delivery fee — that fee is charged to the FAMILIES RECEIVING furniture, not to donors. Do not present the $300 as a donor cost.",
+     "pickupNote": "Free pickup from your home in Brampton, Mississauga and Caledon, booked through their online form. Their schedule-pickup page says: \"We'll come to you. Schedule a free pickup from your home.\"",
      "taxReceipt": "unknown",
      "phone": "+1 647-368-6949",
      "singleAddress": "5004 Timberlea Blvd, Unit 20-22, Mississauga, ON",
-     "locationsNote": "One Mississauga warehouse serving Peel Region (Brampton, Mississauga, Caledon). Listed as \"Registered Non-Profit No. 1382968-5\" — a non-profit number, not a CRA charitable registration, so do not promise a tax receipt."
+     "locationsNote": "One Mississauga warehouse serving Peel Region (Brampton, Mississauga, Caledon). Listed as \"Registered Non-Profit No. 1382968-5\" — a non-profit number, not a CRA charitable registration, so do not promise a tax receipt.",
+     "checked": "2026-12-15",
+     "sources": [
+      "https://royalfurniturebank.org/schedule-pickup/"
+     ]
     },
     {
      "name": "reBOOT Canada",
@@ -538,7 +546,11 @@
      "locationsNote": "One warehouse in Ahuntsic, near métro Sauvé. They do not publish the street address on their site — you get it when you book.",
      "singleAddress": "",
      "phone": "",
-     "taxReceiptNote": "Their own wording: \"Once you complete your donation, you will receive a charitable tax receipt for the value of the donated items by email. Only furniture and appliances are eligible for a tax receipt.\""
+     "taxReceiptNote": "Their own wording: \"Once you complete your donation, you will receive a charitable tax receipt for the value of the donated items by email. Only furniture and appliances are eligible for a tax receipt.\"",
+     "checked": "2026-12-15",
+     "sources": [
+      "https://www.welcomecollective.org/en/donate"
+     ]
     },
     {
      "name": "Fondation La Collecte",
@@ -788,11 +800,15 @@
       "Coffee tables"
      ],
      "pickup": "paid",
-     "pickupNote": "Their page states: \"Once approved, we can pick up from your location for a minimum $130 donation (to cover moving costs)\" and \"we are able to pick up furniture only from North and West Vancouver locations.\" Email Info@sheltertohome.ca or phone 778-653-9669 with photos and dimensions to get approval first.",
+     "pickupNote": "Send photos and dimensions first: only approved items in good condition are taken. Once approved, you can arrange pickup with their preferred mover at your own cost, and they pick up furniture only from North and West Vancouver. Or drop off at their North Vancouver storage facility. Email Info@sheltertohome.ca or phone 778-653-9669.",
      "taxReceipt": "unknown",
      "phone": "778-653-9669",
      "locationsNote": "Drop-off is at a North Vancouver storage facility whose address is given once a donation is approved, not published.",
-     "singleAddress": ""
+     "singleAddress": "",
+     "checked": "2026-12-15",
+     "sources": [
+      "https://sheltertohome.ca/donations/"
+     ]
     },
     {
      "name": "Union Gospel Mission (UGM)",
@@ -1117,7 +1133,7 @@
       "Bags"
      ],
      "refuses": [
-      "Furniture over 50 lbs — furniture must go to the Impact Centres or a partner non-profit, not regular stores or donation centres",
+      "Furniture at regular stores and donation centres; furniture under 50 lbs goes to the Impact Centre at 2731 57 Ave SE",
       "Upholstered furniture, hide-a-beds, waterbeds, bed frames with springs",
       "Mattresses",
       "Large appliances",
@@ -1136,12 +1152,18 @@
       "Carpeting and linoleum",
       "Medical supplies and personal care items"
      ],
-     "pickup": "conditional",
-     "pickupNote": "CORRECTED — Goodwill does offer pickup, contrary to a common claim that it does not. Their site states: \"Goodwill has partnered with College H.U.N.K.S. Hauling to offer donation pickup.\" They also note the hauler \"will also pick up donation items that Goodwill cannot accept.\" Their site does NOT state whether this is free or paid, and does not confirm Calgary coverage — check availability and cost on their Donation Pickup page at goodwill.ab.ca/donation-pickup/ before assuming anything.",
+     "pickup": "none",
+     "pickupNote": "Their FAQ says Goodwill does not have a donation pick-up service, so plan to drop off.",
      "taxReceipt": "unknown",
      "phone": "1-866-927-1414",
      "locationsNote": "Their own donation-centre finder at goodwill.ab.ca/donate/ lists 16 Calgary locations, each with its own phone number and hours — use the finder rather than a fixed list, as hours vary by site. Furniture under 50 lbs is only taken at the Calgary Impact Centre.",
-     "singleAddress": ""
+     "singleAddress": "",
+     "checked": "2026-12-15",
+     "sources": [
+      "https://www.goodwill.ab.ca/about/faqs/",
+      "https://www.goodwill.ab.ca/faq/do-you-have-a-donation-pick-up-service",
+      "https://www.goodwill.ab.ca/what-to-donate/"
+     ]
     },
     {
      "name": "Habitat for Humanity ReStore (Southern Alberta)",
@@ -1208,7 +1230,12 @@
      "taxReceipt": "conditional",
      "phone": "(403) 255-5102",
      "locationsNote": "Several WINS thrift stores across Calgary — see their locations page. Their donation information page states: \"Please note that large items such as furniture and housewares are only accepted at Dover, Glenbrook, Macleod, Manchester and the Donation Centre.\"",
-     "singleAddress": ""
+     "singleAddress": "",
+     "checked": "2026-12-15",
+     "sources": [
+      "https://www.winsyyc.ca/donate-goods",
+      "https://www.winsyyc.ca/collector-services"
+     ]
     },
     {
      "name": "Bicycles for Humanity - Calgary Chapter",
@@ -1581,7 +1608,6 @@
       "Clothing - shirts, pants, socks, underwear, footwear (washed and dried, new or gently used)",
       "Housewares",
       "Linens and towels",
-      "Furniture",
       "Sporting equipment",
       "Artwork",
       "Collectibles",
@@ -1590,17 +1616,26 @@
       "Books"
      ],
      "refuses": [
+      "Furniture at regular stores and donation centres; furniture under 50 lbs goes to the Edmonton Impact Centre",
+      "Upholstered furniture",
+      "Mattresses",
       "Damaged, stained or dirty items",
       "Children's sleepwear",
       "Clothing with drawstrings",
       "Baby safety equipment including car seats, cribs and strollers"
      ],
      "pickup": "none",
-     "pickupNote": "Their own site states: \"Unfortunately, Goodwill does not have a pick-up service.\" They note a partnership with College H.U.N.K.S. Hauling for donation pickup in some areas - that is a paid hauling company, not a free charity pickup, so ask about cost before booking.",
+     "pickupNote": "Their FAQ says Goodwill does not have a donation pick-up service, so plan to drop off.",
      "taxReceipt": "",
      "phone": "1-866-927-1414",
      "locationsNote": "Goodwill's own site states 14 donation centres in Edmonton, part of 23+ across Alberta. Use their location finder at https://www.goodwill.ab.ca/donate/ rather than relying on a fixed list.",
-     "singleAddress": ""
+     "singleAddress": "",
+     "checked": "2026-12-15",
+     "sources": [
+      "https://www.goodwill.ab.ca/about/faqs/",
+      "https://www.goodwill.ab.ca/faq/do-you-have-a-donation-pick-up-service",
+      "https://www.goodwill.ab.ca/what-to-donate/"
+     ]
     },
     {
      "name": "Hope Mission",
@@ -1668,7 +1703,11 @@
      "phone": "819-776-1068",
      "locationsNote": "One comptoir in the Hull sector. Open Mon-Fri 9am-5pm, Sat 9am-4:30pm, Sun 10:30am-4:30pm.",
      "singleAddress": "102 rue Eddy, Gatineau (secteur Hull), QC",
-     "taxReceipt": ""
+     "taxReceipt": "",
+     "checked": "2026-12-15",
+     "sources": [
+      "https://www.comptoirstvincentdepaulhull.org/"
+     ]
     },
     {
      "name": "Diabetes Canada — Declutter (Diabetes Clothesline)",
@@ -1766,7 +1805,8 @@
      "url": "https://www.hwfottawa.org/eng/give-furniture",
      "accepts": [
       "Sofas and love seats under 7' wide, armchairs, end tables, coffee tables, lamps",
-      "Bed frames, dressers, mattresses (age and condition limits apply)",
+      "Bed frames, dressers and box springs (all sizes)",
+      "Mattresses in a plastic bag with no stains or tears: single or twin under 10 years old, double, queen and king under 5 years old",
       "Kitchen tables and dining chairs",
       "Small appliances and kitchen items",
       "Flatscreen TVs",
@@ -1784,7 +1824,12 @@
      "phone": "",
      "locationsNote": "One volunteer-run warehouse. Drop-off Wednesdays 6pm-9pm and Saturdays 10am-1pm, closed long weekends. Contact is by email: info@hwfottawa.org",
      "singleAddress": "1455 Michael Street, Unit 3, Ottawa, ON",
-     "taxReceipt": ""
+     "taxReceipt": "",
+     "checked": "2026-12-15",
+     "sources": [
+      "https://www.hwfottawa.org/eng/give-furniture",
+      "https://www.hwfottawa.org/eng/faq"
+     ]
     },
     {
      "name": "Shepherds of Good Hope",
@@ -2057,14 +2102,20 @@
       "Printers",
       "Unsafe infant and toddler products",
       "Food items",
-      "Utility and public service uniforms"
+      "Utility and public service uniforms",
+      "A box spring on its own, without its mattress"
      ],
      "pickup": "free",
      "pickupNote": "Free home pickup, booked by phone at (204) 943-6435, by email, or through their online request form, Monday to Friday 8am-4pm. Pickup runs on a city district schedule that sets which day your area is served, and you get a confirmation email with your date within 48 business hours. Service covers Winnipeg and select nearby Manitoba communities. All donations are inspected for rodent and insect activity - they will not collect from a home that has had pest activity or extermination in the last 3 months. Read their pickup terms and conditions before booking.",
      "taxReceipt": "",
      "phone": "204-943-6435",
      "locationsNote": "A registered Manitoba non-profit charity, Canadian since 1931, with six thrift stores across Manitoba and all proceeds staying in Manitoba. Head office 70 Princess Street, Winnipeg. Use their Locations & Hours page for store addresses.",
-     "singleAddress": ""
+     "singleAddress": "",
+     "checked": "2026-12-15",
+     "sources": [
+      "https://canadiangoodwill.ca/what-we-accept-1",
+      "https://canadiangoodwill.ca/schedule-a-free-pickup"
+     ]
     },
     {
      "name": "Diabetes Canada - Declutter for Diabetes",
@@ -2206,7 +2257,11 @@
      "taxReceipt": "yes",
      "phone": "204-589-2218",
      "locationsNote": "A Winnipeg furniture bank that redistributes household goods to people setting up a home. Main location 606 Selkirk Ave, phone hours Mon-Fri 8-5 and Sat-Sun 8-3. Separate donation drop-off at 429 Dufferin Ave, Mon-Fri 9am-4pm.",
-     "singleAddress": "606 Selkirk Ave, Winnipeg, MB R2W 2N1"
+     "singleAddress": "606 Selkirk Ave, Winnipeg, MB R2W 2N1",
+     "checked": "2026-12-15",
+     "sources": [
+      "https://oyatetipi.com/request-a-pickup/"
+     ]
     },
     {
      "name": "Centre Flavie",
@@ -3212,7 +3267,6 @@
       "Jewelry",
       "Electronics",
       "Linens",
-      "Mattresses and beds",
       "Books",
       "Toys",
       "Tools"
@@ -3223,7 +3277,11 @@
      "taxReceipt": "unknown",
      "phone": "519-569-7566",
      "locationsNote": "Single store at 37 Market Lane, Kitchener. Open Tuesday to Friday 9:00AM-5:00PM and Saturday 9:00AM-4:00PM; closed Monday and Sunday.",
-     "singleAddress": "37 Market Lane, Kitchener"
+     "singleAddress": "37 Market Lane, Kitchener",
+     "checked": "2026-12-15",
+     "sources": [
+      "https://www.theworkingcentre.org/projects/worth-a-second-look/"
+     ]
     },
     {
      "name": "CFUW Kitchener-Waterloo Annual Used Book Sale",
@@ -3545,7 +3603,11 @@
      "locationsNote": "Two sites: London North at 21463 Clarke Rd, Arva, ON N0M 1C0 and London South at 3544 Dingman Drive, London, ON N6E 3X1. Weekday hours 7AM-5PM at both; weekend hours differ, so link to their site.",
      "singleAddress": "",
      "taxReceipt": "unknown",
-     "notCharity": "A commercial recycling business, not a charity. They charge to take material."
+     "notCharity": "A commercial recycling business, not a charity. They charge to take material.",
+     "checked": "2026-12-15",
+     "sources": [
+      "https://tryrecycling.com/"
+     ]
     },
     {
      "name": "Talize",
@@ -3717,7 +3779,11 @@
      "taxReceipt": "unknown",
      "phone": "902-425-2125",
      "singleAddress": "2415 Maynard Street, Halifax, NS B3K 3V2",
-     "locationsNote": "One location. Furniture Bank hours: Monday to Friday, 8:00 AM – 4:00 PM."
+     "locationsNote": "One location. Furniture Bank hours: Monday to Friday, 8:00 AM – 4:00 PM.",
+     "checked": "2026-12-15",
+     "sources": [
+      "https://parkerstreet.org/donate-furniture/"
+     ]
     },
     {
      "name": "Big Brothers Big Sisters of Greater Halifax",
@@ -3953,18 +4019,25 @@
       "Loveseats, armchairs and sofas",
       "Dining sets",
       "Nightstands, dressers and coffee tables",
-      "Mattresses, box springs and frames"
+      "Mattresses, box springs and simple metal frames for their New Start program: like-new, single, double or queen only, from a pet-free and smoke-free home"
      ],
      "refuses": [
+      "King mattresses",
+      "Headboards and most bed frames",
       "Upholstered furniture from homes that are not both pet-free and smoke-free",
       "Pieces they cannot take due to limited warehouse and store space"
      ],
-     "pickup": "paid",
-     "pickupNote": "Truck pickup covers the \"Central Victoria Area\" only and carries a non-refundable $40 + GST truck usage fee. Email photos of your items to win@womeninneed.ca first so they can tell you whether the pieces are likely to be accepted. The fee does not guarantee acceptance.",
+     "pickup": "none",
+     "pickupNote": "Their site lists the furniture pick-up service as temporarily paused, so plan to drop off. Email photos of your items to win@womeninneed.ca first so they can tell you whether the pieces are likely to be accepted.",
      "taxReceipt": "unknown",
      "phone": "250-590-5137",
      "locationsNote": "Donation Centre at 555 Ardersier Rd, Victoria takes clothing, accessories, linens and housewares. Furniture goes through the Home Shop at 1803 Cook St. Administrative office is 785 Pandora Ave, Victoria BC V8W 1N9 (250-480-4006) - not a drop-off point. Their charitable status and tax receipting are not stated on the pages checked; ask them directly if you need a receipt.",
-     "singleAddress": ""
+     "singleAddress": "",
+     "checked": "2026-12-15",
+     "sources": [
+      "https://womeninneed.ca/",
+      "https://www.womeninneed.ca/guidelines"
+     ]
     },
     {
      "name": "Beacon Community Services Thrift Shops",

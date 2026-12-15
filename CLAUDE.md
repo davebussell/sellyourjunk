@@ -2,11 +2,14 @@
 
 Static site. Pages under donate/ and sell/ are generated: never hand-edit them.
 
-## Build order (sell side)
+## Build order
+python3 prep-donation-updates.py # applies dated re-checks in data/donation-updates.json to data/donations.json
+python3 build-guides.py          # /donate/<city> and /donate/ (rewrites the /donate block of sitemap.xml)
 python3 prep-sell-additions.py   # merges data/sell-additions.json into data/sell-outlets.json
 python3 build-outlets.py         # assets/outlets-data.js
 python3 build-sell.py            # /sell/<city> and /sell/ (rewrites the /sell block of sitemap.xml)
 python3 build-topics.py          # /donate|sell/<city>/<item> and /sell/<item> hubs (must run after build-sell)
+python3 build-special.py         # /donate/mattresses, /donate/goodwill, /sell/pawn-shops (must run last)
 python3 ../portfolio-hq/tools/check_html_attrs.py .
 
 ## Deploy
