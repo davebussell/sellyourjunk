@@ -87,15 +87,24 @@ HOWTO = {
 }
 
 
+# One plain note under the steps, where another page helps. loveyourpackage.com is ours, so the note says so.
+HOWTO_NOTE = {
+    'electronics': '\n      <p>Mailing it to a buyer? Keep the tracking number and the receipt until it arrives. '
+                   '<a href="https://loveyourpackage.com/resources/how-package-tracking-works.html">Love Your Package explains what '
+                   'each tracking status means and why updates stall</a>. It is run by the same people as this site.</p>',
+}
+
+
 def howto_box(pslug, cityname, E):
     if pslug not in HOWTO:
         return ''
     noun, steps = HOWTO[pslug]
     where = f' in {E(cityname)}' if cityname else ''
     items = ''.join(f'<li>{E(s)}</li>' for s in steps)
+    note = HOWTO_NOTE.get(pslug, '')
     return f'''    <div class="s-howto">
       <h2>How to sell {E(noun)}{where}</h2>
-      <ol>{items}</ol>
+      <ol>{items}</ol>{note}
     </div>
 '''
 
