@@ -275,7 +275,7 @@ def city_page(m, all_metros, checked):
         will tell you so at the counter. Photograph it first and we will tell you before you drive
         anywhere — and if the answer is that it is worth nothing, we will point you at
         <a href="/donate/{slug}">the {E(name)} charities that will still take it</a>.</p>
-      <a class="btn urgent" href="/whats-it-worth">See what it&#39;s worth</a>
+      <a class="btn urgent" href="/#real">See what it&#39;s worth</a>
       <a class="btn ghost" href="/donate/{slug}">Donate it instead</a>
     </div>
 

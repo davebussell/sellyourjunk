@@ -105,7 +105,7 @@
           "name": "Do I need an account?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Photograph something and you'll get a valuation without signing up, without an email address and without a password. We only ask for a way to reach you at the point where a buyer wants to arrange collection — and you can stop before that."
+            "text": "No. Send us a photo with the form on our home page and there is nothing to sign up for and no password. We ask for an email address only so we can send you the answer, and we never pass it on without asking you first."
           }
         },
         {
@@ -417,7 +417,7 @@
   <section class="band" id="real">
     <div class="narrow">
       <div class="realbox">
-        <div class="kicker">Pilot · Mississauga, Etobicoke &amp; Brampton</div>
+        <div class="kicker">Valuations anywhere in Canada · Buyers so far in Mississauga, Etobicoke &amp; Brampton</div>
         <h2 style="margin-bottom:10px">Want us to value something for real?</h2>
         <p style="color:var(--ink-2)">Everything else on this page is a working demo. This form isn't —
           it comes straight to us. We're valuing early submissions by hand while the buyer network is
@@ -429,10 +429,14 @@
           <p class="hp"><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p>
 
           <div class="field">
-            <label for="rf-photos">Photos of it</label>
-            <input class="input file" type="file" id="rf-photos" name="photos"
-                   accept="image/*" capture="environment" multiple required>
-            <div class="hint">One is enough. On a phone this opens the camera — point it at the thing and shoot.</div>
+            <label for="rf-photos">A photo of it</label>
+            <input class="input file" type="file" id="rf-photos" name="photos" accept="image/*" required>
+            <div class="hint">One is enough. On a phone, take one now or pick one you already have.</div>
+          </div>
+
+          <div class="field">
+            <label for="rf-photo2">The maker's mark, label or back <span class="opt">optional</span></label>
+            <input class="input file" type="file" id="rf-photo2" name="photo2" accept="image/*">
           </div>
 
           <div class="field">
@@ -605,6 +609,8 @@
 <div class="view" id="v-post">
   <section class="band">
     <div class="wrap">
+      <div class="demo-note"><span class="badge-demo">Demo</span>
+        <p>The answers here are samples. For a real one, <a href="/#real">send us a photo</a> and a person will email you what it's worth.</p></div>
       <div class="panel" id="post-panel">
         <div class="progress"><i class="on"></i><i></i><i></i><i></i></div>
         <div id="post-step"></div>
@@ -821,9 +827,8 @@
 
       <details class="faq">
         <summary>Do I need an account?</summary>
-        <div class="faq-a">No. Photograph something and you'll get a valuation without signing up,
-          without an email address and without a password. We only ask for a way to reach you at the
-          point where a buyer wants to arrange collection — and you can stop before that.</div>
+        <div class="faq-a">No. Send us a photo with <a href="/#real">the form on our home page</a> and there is nothing to sign up for and no password.
+          We ask for an email address only so we can send you the answer, and we never pass it on without asking you first.</div>
       </details>
 
       <details class="faq">
@@ -996,6 +1001,7 @@
 <script src="assets/worth.js"></script>
 <script src="assets/routes.js"></script>
 <script src="assets/nav.js"></script>
+<script src="assets/real-form.js"></script>
 <script src="assets/market-stress.js"></script>
 <script src="assets/market.js"></script>
 <script src="assets/outlets.js"></script>

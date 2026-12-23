@@ -471,7 +471,7 @@ def pawn_page(sell, idx):
       <h2>Not sure what you have got?</h2>
       <p>Photograph it and we will tell you what it is and what it is worth, including when the honest
         answer is that it is worth nothing.</p>
-      <a class="btn urgent" href="/whats-it-worth">See what it&#39;s worth</a>
+      <a class="btn urgent" href="/#real">See what it&#39;s worth</a>
       <a class="btn ghost" href="/sell/tools">Tools in every city &rarr;</a>
       <a class="btn ghost" href="/sell/electronics">Electronics in every city &rarr;</a>
     </div>

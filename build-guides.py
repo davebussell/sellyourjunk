@@ -165,7 +165,7 @@ def head(title, desc, canon, extra_ld=''):
       <span class="dot"></span><span>WePayForJunk</span>
     </a>
     <nav class="navlinks" style="display:flex;gap:2px">
-      <a class="navlink" href="/whats-it-worth">What&#39;s it worth?</a>
+      <a class="navlink" href="/#real">What&#39;s it worth?</a>
       <a class="navlink" href="/marketplace">Going free</a>
       <a class="navlink" href="/donate">Donate</a>
       <a class="navlink" href="/sell">Sell</a>
@@ -184,7 +184,7 @@ FOOT = f'''
       </div>
       <div>
         <h5>Product</h5>
-        <a href="/whats-it-worth" style="display:block;font-size:.92rem;color:var(--ink-2);padding:5px 0;text-decoration:none">What&#39;s it worth?</a>
+        <a href="/#real" style="display:block;font-size:.92rem;color:var(--ink-2);padding:5px 0;text-decoration:none">What&#39;s it worth?</a>
         <a href="/marketplace" style="display:block;font-size:.92rem;color:var(--ink-2);padding:5px 0;text-decoration:none">Everything going free</a>
         <a href="/clearing-a-home" style="display:block;font-size:.92rem;color:var(--ink-2);padding:5px 0;text-decoration:none">Clearing a home</a>
       </div>
@@ -392,7 +392,7 @@ def city_page(m, all_metros, checked):
       <p>Some of what people give away is worth real money, and some of it will cost a charity money to dispose
         of. Photograph it and we will tell you which — including when the honest answer is that it is worth
         nothing and a thrift store is exactly the right place for it. We earn nothing when you donate.</p>
-      <a class="btn urgent" href="/whats-it-worth">See what it&#39;s worth</a>
+      <a class="btn urgent" href="/#real">See what it&#39;s worth</a>
       <a class="btn ghost" href="/sell/{slug}">Where to sell it in {E(name)}</a>
     </div>
 
@@ -453,7 +453,7 @@ def hub_page(metros, checked):
       <p>Most things people give away are worth nothing, and a thrift store is exactly the right answer for them.
         Some are worth several hundred dollars and should not go in a donation bin. Photograph it and we will
         tell you which you have got — we earn nothing either way.</p>
-      <a class="btn urgent" href="/whats-it-worth">See what it&#39;s worth</a>
+      <a class="btn urgent" href="/#real">See what it&#39;s worth</a>
       <a class="btn ghost" href="/sell">Where to sell it instead</a>
     </div>
   </div>

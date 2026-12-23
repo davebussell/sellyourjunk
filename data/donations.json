@@ -5,7 +5,7 @@
    "slug": "toronto",
    "name": "Toronto",
    "prov": "Ontario",
-   "localNote": "The most useful thing to tell a Toronto reader is which routes actually get a large item out of the house, because the popular assumption is wrong. The Salvation Army — the charity most Torontonians still picture sending a truck — states outright on its own site that it cannot offer pick-up services and does not accept furniture at all. Talize, Value Village and Dress for Success also confirm no home pickup. In the GTA the verified ways to move furniture are: Habitat ReStore (free curbside, or paid in-home from $150), Furniture Bank (paid full-service in-home from $150, and the fee funds the charity), Royal Furniture Bank (genuinely free pickup, but Peel Region only — Brampton, Mississauga, Caledon), and Diabetes Canada (free pickup, but clothing and small household items only, in sealed bags under 40 lbs). Second point worth making: Value Village is a for-profit retailer that pays a nonprofit partner for your goods, and the partner differs store to store — at the Queen St E centre it is the Kidney Foundation of Canada. That is not a reason to avoid it, but readers assuming they are donating to a charity should know.",
+   "localNote": "The first thing to know in Toronto is which routes actually get a large item out of the house, because the popular assumption is wrong. The Salvation Army — the charity most Torontonians still picture sending a truck — states outright on its own site that it cannot offer pick-up services and does not accept furniture at all. Talize, Value Village and Dress for Success also confirm no home pickup. In the GTA the verified ways to move furniture are: Habitat ReStore (free curbside, or paid in-home from $150), Furniture Bank (paid full-service in-home from $150, and the fee funds the charity), Royal Furniture Bank (genuinely free pickup, but Peel Region only — Brampton, Mississauga, Caledon), and Diabetes Canada (free pickup, but clothing and small household items only, in sealed bags under 40 lbs). Also worth knowing: Value Village is a for-profit retailer that pays a nonprofit partner for your goods, and the partner differs store to store — at the Queen St E centre it is the Kidney Foundation of Canada. That is not a reason to avoid it, but it is worth knowing if you assumed you were donating to a charity.",
    "orgs": [
     {
      "name": "Diabetes Canada — Declutter for Diabetes",
@@ -43,7 +43,7 @@
      "taxReceipt": "unknown",
      "phone": "416-477-0664",
      "singleAddress": "#15 489 Brimley Rd, Toronto, ON M1J 1A3",
-     "locationsNote": "Toronto depot in Scarborough. Toll free 1-877-9EWASTE. No refusal list and no mention of charitable tax receipts on their Toronto page — do not promise a receipt."
+     "locationsNote": "Toronto depot in Scarborough. Toll free 1-877-9EWASTE. Their Toronto page has no refusal list and does not mention charitable tax receipts, so do not count on a receipt."
     },
     {
      "name": "Furniture Bank",
@@ -116,7 +116,7 @@
      "taxReceipt": "yes",
      "phone": "",
      "singleAddress": "",
-     "locationsNote": "Nine ReStores listed on their own store locator (Brampton, East York, Etobicoke, Finch West, Markham, Newmarket, North York, Oshawa, Scarborough). Confirm hours and addresses at https://habitatrestore.ca/pages/store-locator — the locator loads dynamically and individual store details could not be read."
+     "locationsNote": "Nine ReStores listed on their own store locator (Brampton, East York, Etobicoke, Finch West, Markham, Newmarket, North York, Oshawa, Scarborough). Confirm hours and addresses at https://habitatrestore.ca/pages/store-locator. We could not read the details for individual stores ourselves."
     },
     {
      "name": "New Circles Community Services (GLOW clothing bank)",
@@ -143,7 +143,7 @@
      "taxReceipt": "unknown",
      "phone": "416-422-2591",
      "singleAddress": "44 Mobile Drive, Toronto, ON M4A 2P2",
-     "locationsNote": "One location, in East York. Clothing drop-off is Tuesdays, Wednesdays and Thursdays 10am-3pm only — publish those hours prominently, since turning up outside them is a wasted trip."
+     "locationsNote": "One location, in East York. Clothing drop-off is Tuesdays, Wednesdays and Thursdays 10am-3pm only. Turning up outside those hours is a wasted trip."
     },
     {
      "name": "Royal Furniture Bank",
@@ -175,7 +175,7 @@
      "taxReceipt": "unknown",
      "phone": "+1 647-368-6949",
      "singleAddress": "5004 Timberlea Blvd, Unit 20-22, Mississauga, ON",
-     "locationsNote": "One Mississauga warehouse serving Peel Region (Brampton, Mississauga, Caledon). Listed as \"Registered Non-Profit No. 1382968-5\" — a non-profit number, not a CRA charitable registration, so do not promise a tax receipt.",
+     "locationsNote": "One Mississauga warehouse serving Peel Region (Brampton, Mississauga, Caledon). Listed as \"Registered Non-Profit No. 1382968-5\". That is a non-profit number, not a CRA charitable registration, so do not expect a tax receipt.",
      "checked": "2026-12-15",
      "sources": [
       "https://royalfurniturebank.org/schedule-pickup/"
@@ -205,7 +205,7 @@
      "taxReceipt": "yes",
      "phone": "416-534-6017",
      "singleAddress": "",
-     "locationsNote": "Registered charity refurbishing equipment for non-profits. Drop-off windows are narrow and must be published: Toronto office Wednesdays 10:30am-2:30pm (donations of 20 items or fewer); Brampton depot weekdays 9:30am-4pm (for larger volumes). Street addresses are not on the donate page — link to their site rather than printing an address.",
+     "locationsNote": "Registered charity refurbishing equipment for non-profits. Drop-off windows are narrow: Toronto office Wednesdays 10:30am-2:30pm (donations of 20 items or fewer); Brampton depot weekdays 9:30am-4pm (for larger volumes). Street addresses are not on the donate page, so look for the address on their site before you go.",
      "restricted": "Pickup is for organizational donations of roughly 20 items or more, not household drop-offs."
     },
     {
@@ -306,11 +306,11 @@
       "Books with water damage, yellowing or tears"
      ],
      "pickup": "none",
-     "pickupNote": "No pickup. Donations are accepted ONLY on specific scheduled drop-off dates at two warehouses, and they explicitly ask that you not bring book donations to their storefront at 585 Dundas St E. Always link to the live donate page for current dates rather than printing dates that will go stale.",
+     "pickupNote": "No pickup. Donations are accepted ONLY on specific scheduled drop-off dates at two warehouses, and they explicitly ask that you not bring book donations to their storefront at 585 Dundas St E. Check the donate page on their site for current dates before you go.",
      "taxReceipt": "unknown",
      "phone": "416-922-7323",
      "singleAddress": "",
-     "locationsNote": "Two donation warehouses: Sherbourne at 334 Bleecker St (416-925-1230) and Morningside at 1154 Morningside Ave (416-214-0837). Main phone listed is the Regent Park HQ. Drop-off dates are occasional, 11:00am-2:30pm — dated and must be checked live."
+     "locationsNote": "Two donation warehouses: Sherbourne at 334 Bleecker St (416-925-1230) and Morningside at 1154 Morningside Ave (416-214-0837). Main phone listed is the Regent Park HQ. Drop-off dates are occasional, 11:00am to 2:30pm, so check their site for the current ones."
     },
     {
      "name": "The Salvation Army Thrift Store, National Recycling Operations",
@@ -337,11 +337,11 @@
       "Pianos"
      ],
      "pickup": "none",
-     "pickupNote": "They state plainly: \"We are unable to offer donation pick-up services.\" Drop off at a store instead. This is the single most common misconception about them and is worth stating loudly on the page.",
+     "pickupNote": "They state plainly: \"We are unable to offer donation pick-up services.\" Drop off at a store instead. This is the single most common misconception about them.",
      "taxReceipt": "conditional",
      "phone": "1-855-984-8378",
      "singleAddress": "",
-     "locationsNote": "They state over 120 locations across Canada. Use their own finder at https://thriftstore.ca/locations rather than listing GTA branches. Tax receipts are issued only for valuables with a fair market value over $500."
+     "locationsNote": "They state over 120 locations across Canada. Use their own finder at https://thriftstore.ca/locations to find a GTA branch. Tax receipts are issued only for valuables with a fair market value over $500."
     },
     {
      "name": "Value Village (Savers Value Village)",
@@ -365,7 +365,7 @@
      "taxReceipt": "unknown",
      "phone": "",
      "singleAddress": "",
-     "locationsNote": "IMPORTANT FRAMING: this is a for-profit retailer that PAYS a nonprofit partner for donated goods — it is not itself a charity, and the partner differs by store. One confirmed example is the Queen St E Community Donation Centre at 924 Queen St E, Toronto ON M4M 1J5, phone (647) 255-7794, whose partner is the Kidney Foundation of Canada. Do not generalise that partner to other stores. Send readers to valuevillage.ca to find their nearest centre.",
+     "locationsNote": "This is a for-profit retailer that PAYS a nonprofit partner for donated goods — it is not itself a charity, and the partner differs by store. One confirmed example is the Queen St E Community Donation Centre at 924 Queen St E, Toronto ON M4M 1J5, phone (647) 255-7794, whose partner is the Kidney Foundation of Canada. Other stores may have a different partner. Go to valuevillage.ca to find your nearest centre.",
      "notCharity": "A for-profit retailer, not a charity. It pays a nonprofit partner for donated goods — the partner differs by store, so ask at the door if that matters to you."
     }
    ]
@@ -503,7 +503,7 @@
       "Books and magazines"
      ],
      "pickup": "conditional",
-     "pickupNote": "They do run a home pickup service — their site describes arranging a time and coming to your home to collect what you have to give, booked through an online application. No fee is stated on the pages that loaded, and the booking page itself did not load when checked, so confirm terms and any cost when you book. Call 514 725-9797, Monday to Friday 8 a.m. to 3:15 p.m., to check whether a specific item is accepted.",
+     "pickupNote": "They do run a home pickup service — their site describes arranging a time and coming to your home to collect what you have to give, booked through an online application. We saw no fee stated on their site, but we could not open the booking page, so confirm terms and any cost when you book. Call 514 725-9797, Monday to Friday 8 a.m. to 3:15 p.m., to check whether a specific item is accepted.",
      "taxReceipt": "unknown",
      "locationsNote": "Their site states more than 200 donation bins in the Montréal area, findable with the bin locator on lesupport.ca. They also run two \"Les Trouvailles du Support\" thrift stores, in Verdun and in Longueuil.",
      "singleAddress": "",
@@ -613,9 +613,9 @@
       "Photocopiers"
      ],
      "pickup": "unknown",
-     "pickupNote": "Call before counting on it. Two Renaissance pages state plainly that there is no home collection: the donation page says \"Please note that we do not offer home pick-ups\" and the FAQ says \"Renaissance ne peut pas offrir de service de collecte de dons à domicile.\" A third page (their donation-centres directory) points to a home-collection sign-up at collecteadomicile.renaissancequebec.ca, but that subdomain returned no readable content when checked, so the service could not be confirmed. Treat drop-off as the reliable option.",
+     "pickupNote": "Call before counting on it. Two Renaissance pages state plainly that there is no home collection: the donation page says \"Please note that we do not offer home pick-ups\" and the FAQ says \"Renaissance ne peut pas offrir de service de collecte de dons à domicile.\" A third page (their donation-centres directory) points to a home-collection sign-up at collecteadomicile.renaissancequebec.ca, but we could not open that page, so we could not confirm the service. Treat drop-off as the reliable option.",
      "taxReceipt": "conditional",
-     "locationsNote": "A large network of donation centres and thrift stores across Quebec, listed by region on their own site with a map at https://renaissancequebec.ca/en/map. No total count is published on the pages read — use their map rather than a fixed list.",
+     "locationsNote": "A large network of donation centres and thrift stores across Quebec, listed by region on their own site with a map at https://renaissancequebec.ca/en/map. We found no total count on their site, so use their map to find the nearest one.",
      "singleAddress": "",
      "phone": "514-276-3626",
      "taxReceiptNote": "Confirmed on their FAQ: \"Renaissance n'émet pas de reçus fiscaux pour les dons de vêtements et d'articles reçus par la population.\" Exceptions may be considered for very large donations (several hundred or thousand items), where Renaissance sets the value and requires a detailed inventory."
@@ -678,7 +678,7 @@
    "slug": "vancouver",
    "name": "Vancouver",
    "prov": "British Columbia",
-   "localNote": "Furniture is the real Vancouver problem, and it is worth saying so at the top of the page. Salvation Army, MCC Surrey and the Surrey Community Thrift Store all refuse furniture outright; BC SPCA takes \"small furniture items\" only and refuses mattresses. A sofa realistically means Habitat ReStore's free pickup, or paying a furniture bank to come and get it - HomeStart (minimum $100; Vancouver, Burnaby west of Royal Oak, and Richmond) or Shelter to Home (minimum $130; North and West Vancouver only, but they do take mattresses, which almost nobody else does). The only genuinely free at-home collections verified are Big Brothers of Greater Vancouver and Diabetes Canada, and both are limited to clothing, books and small household goods - neither will take a couch. Goodwill does not operate in BC; do not list it.",
+   "localNote": "Furniture is the real problem in Vancouver. Salvation Army, MCC Surrey and the Surrey Community Thrift Store all refuse furniture outright; BC SPCA takes \"small furniture items\" only and refuses mattresses. A sofa realistically means Habitat ReStore's free pickup, or paying a furniture bank to come and get it - HomeStart (minimum $100; Vancouver, Burnaby west of Royal Oak, and Richmond) or Shelter to Home (minimum $130; North and West Vancouver only, but they do take mattresses, which almost nobody else does). The only genuinely free at-home collections verified are Big Brothers of Greater Vancouver and Diabetes Canada, and both are limited to clothing, books and small household goods - neither will take a couch. Goodwill does not operate in BC.",
    "orgs": [
     {
      "name": "Big Brothers of Greater Vancouver",
@@ -699,10 +699,10 @@
       "No refusal list is published on their donation page"
      ],
      "pickup": "free",
-     "pickupNote": "Their page states: \"Free service available for clothing, books, and small household goods. Book a pickup online or call 604.526.2447.\" Note the pickup is limited to clothing, books and small household goods - not furniture. Bagging/labelling instructions and a pickup time were not confirmed on the page read.",
+     "pickupNote": "Their page states: \"Free service available for clothing, books, and small household goods. Book a pickup online or call 604.526.2447.\" Note the pickup is limited to clothing, books and small household goods - not furniture. We could not confirm bagging or labelling instructions or a pickup time, so ask when you book.",
      "taxReceipt": "unknown",
      "phone": "604-526-2447",
-     "locationsNote": "Donation bins and drop-off points across the Lower Mainland - use the donation bin map on their site rather than assuming a count. They are also the paid nonprofit partner at the Savers/Value Village Community Donation Centre at 6415 Victoria Dr, Vancouver.",
+     "locationsNote": "Donation bins and drop-off points across the Lower Mainland. Use the donation bin map on their site to find one. They are also the paid nonprofit partner at the Savers/Value Village Community Donation Centre at 6415 Victoria Dr, Vancouver.",
      "singleAddress": ""
     },
     {
@@ -776,10 +776,10 @@
       "Hard-wired lighting fixtures"
      ],
      "pickup": "paid",
-     "pickupNote": "Pickup for a minimum $100 donation. Drivers accept cash, cheque or credit card, or you can donate online in advance. Service area as written on their page: \"Vancouver, Burnaby (west of Royal Oak) and Richmond\". Book by emailing coordinator@homestart.ca to arrange pickup days and times. Note: pickup days/hours and a same-day policy were NOT found on the page read - do not publish specific hours.",
+     "pickupNote": "Pickup for a minimum $100 donation. Drivers accept cash, cheque or credit card, or you can donate online in advance. Service area as written on their page: \"Vancouver, Burnaby (west of Royal Oak) and Richmond\". Book by emailing coordinator@homestart.ca to arrange pickup days and times. We could not find their pickup days, their hours or a same-day policy, so ask when you email.",
      "taxReceipt": "yes",
      "phone": "",
-     "locationsNote": "No public warehouse address; arrange by email at coordinator@homestart.ca. Charitable registration 872814504RR0001. No phone number appears on their donations page - do not publish one.",
+     "locationsNote": "No public warehouse address; arrange by email at coordinator@homestart.ca. Charitable registration 872814504RR0001. No phone number appears on their donations page.",
      "singleAddress": ""
     },
     {
@@ -900,13 +900,13 @@
       "Blinds, curtain rods, large area rugs",
       "Hard-wired lights",
       "National Geographic and school textbooks",
-      "Computers, printers, TVs and microwaves - see note, their page contradicts itself on these"
+      "Computers, printers, TVs and microwaves (their own page contradicts itself on these, so check with them first)"
      ],
      "pickup": "none",
      "pickupNote": "No pickup service is mentioned. Drop-off at the store or at donation bins located at Surrey fire halls.",
      "taxReceipt": "unknown",
      "phone": "",
-     "locationsNote": "One store, plus donation bins at Surrey fire halls - their site does not state how many, so do not publish a count. No phone number appears on their donate page; do not publish one.",
+     "locationsNote": "One store, plus donation bins at Surrey fire halls. Their site does not say how many. No phone number appears on their donate page.",
      "singleAddress": "7138 King George Blvd, Surrey, BC V3W 5A3"
     },
     {
@@ -1024,10 +1024,10 @@
      ],
      "refuses": [],
      "pickup": "unknown",
-     "pickupNote": "No pickup service is stated. IMPORTANT for the page author: Savers/Value Village is a FOR-PROFIT retailer. It pays a nonprofit partner for the goods you drop off - at this location the partner is Big Brothers of Greater Vancouver. Donors do not get a charitable tax receipt here. Say so plainly, or readers will assume it is a charity shop.",
+     "pickupNote": "No pickup service is stated. Savers/Value Village is a FOR-PROFIT retailer. It pays a nonprofit partner for the goods you drop off - at this location the partner is Big Brothers of Greater Vancouver. Donors do not get a charitable tax receipt here. It is not a charity shop.",
      "taxReceipt": "no",
      "phone": "604-327-4434",
-     "locationsNote": "Not every Value Village store has a Community Donation Centre. This one does. Check stores.savers.com before driving over - the researcher's claim about the Granville stores could not be verified and has been dropped.",
+     "locationsNote": "Not every Value Village store has a Community Donation Centre. This one does. Check stores.savers.com before driving over. We could not verify details for the Granville stores.",
      "singleAddress": "6415 Victoria Dr, Vancouver, BC V5P 3X5",
      "notCharity": "A for-profit retailer, not a charity. It pays a nonprofit partner for donated goods — the partner differs by store, so ask at the door if that matters to you."
     },
@@ -1068,7 +1068,7 @@
    "slug": "calgary",
    "name": "Calgary",
    "prov": "Alberta",
-   "localNote": "Calgary's distinctive option is the Calgary Drop-In Centre's Free Goods Program on 11a Street NE — donated furniture and household goods are not resold but given free to Calgarians setting up a home, and their accepted-items list explicitly includes beds. WINS is the other place that takes mattresses; its own page says it accepts \"new and clean gently-used clothing, household goods, and furniture including mattresses\", though only at its Dover, Glenbrook, Macleod, Manchester and Donation Centre sites. For a sofa, Habitat ReStore is the confirmed free-pickup option in Calgary; WINS will refer you to a paid collection firm instead. Goodwill and Salvation Army both refuse furniture outright, and Salvation Army offers no pickup of any kind. Note for the page author: do not describe Diabetes Canada's clothing pickup as \"free\" — their site never says so.",
+   "localNote": "Calgary's distinctive option is the Calgary Drop-In Centre's Free Goods Program on 11a Street NE — donated furniture and household goods are not resold but given free to Calgarians setting up a home, and their accepted-items list explicitly includes beds. WINS is the other place that takes mattresses; its own page says it accepts \"new and clean gently-used clothing, household goods, and furniture including mattresses\", though only at its Dover, Glenbrook, Macleod, Manchester and Donation Centre sites. For a sofa, Habitat ReStore is the confirmed free-pickup option in Calgary; WINS will refer you to a paid collection firm instead. Goodwill and Salvation Army both refuse furniture outright, and Salvation Army offers no pickup of any kind. Diabetes Canada's site offers free pickup, so check on its booking page that your address is covered.",
    "orgs": [
     {
      "name": "Diabetes Canada Declutter Program",
@@ -1361,7 +1361,7 @@
      "pickupNote": "Their donations page states plainly: \"Please note: We are unable to offer donation pick-up services.\" Worth knowing before you load a sofa — they do not take furniture at all.",
      "taxReceipt": "conditional",
      "phone": "1-855-984-8378",
-     "locationsNote": "A national chain. Their store locator at thriftstore.ca/locations is an interactive JavaScript tool, so individual Calgary stores could not be read from the site text and NO Calgary count or address is asserted here. Send readers to the locator to find their nearest Calgary drop-off.",
+     "locationsNote": "A national chain. We could not read individual Calgary stores from their site, so we give no Calgary count or address here. Use their store locator at thriftstore.ca/locations to find your nearest Calgary drop-off.",
      "singleAddress": ""
     }
    ]
@@ -1568,7 +1568,7 @@
       "Materials promoting hate and violence"
      ],
      "pickup": "unknown",
-     "pickupNote": "Pickup is not mentioned anywhere on their website that I could read - not on the home, donate, or locations pages, and the FAQ page is currently a dead link. Treat this as drop-off only unless you phone (780) 471-6644 and arrange otherwise. Do not assume a pickup exists.",
+     "pickupNote": "We found no mention of pickup on the home, donate or locations pages of their website, and the link to their FAQ page was dead when we checked. Treat this as drop-off only unless you phone (780) 471-6644 and arrange otherwise. Do not assume a pickup exists.",
      "taxReceipt": "conditional",
      "phone": "(780) 471-6644",
      "locationsNote": "Main store on Alberta Avenue: retail hours Monday-Sunday 10:00 a.m.-5:00 p.m., donation drop-off Monday-Sunday 10:00 a.m.-4:30 p.m., free parking. A second, CLOTHES-ONLY drop-off is hosted at FIND Edmonton, 5120 122 Street - check FIND's own hours before going there.",
@@ -1983,7 +1983,7 @@
       "Bicycles"
      ],
      "pickup": "unknown",
-     "pickupNote": "Their donation page lists a separate pickup phone number, 1-613-423-2454, so a pickup route exists — but the site does not publish the price, the zones or the schedule anywhere I could reach, so call before you count on it. Drop-off is possible and must be arranged first: call 613-591-6681 ext. 2511 or email furnituredonations@matthewhouseottawa.org.",
+     "pickupNote": "Their donation page lists a separate pickup phone number, 1-613-423-2454, so a pickup route exists — but we could not find the price, the zones or the schedule anywhere on the site, so call before you count on it. Drop-off is possible and must be arranged first: call 613-591-6681 ext. 2511 or email furnituredonations@matthewhouseottawa.org.",
      "phone": "613-591-6681 ext. 2511",
      "locationsNote": "One furniture bank warehouse.",
      "singleAddress": "Unit 1B, 700 Industrial Avenue, Ottawa, ON",
@@ -2301,7 +2301,7 @@
      "pickupNote": "No home pickup is advertised. Drop off at 1085 Winnipeg Avenue, Monday to Friday 8:30am-4:30pm and Saturday 9am-3pm, closed Sunday. Worth knowing when you are clearing a pantry during a move.",
      "taxReceipt": "",
      "phone": "204-982-3663",
-     "locationsNote": "Central Winnipeg warehouse. Their donate-food page does not state how many agencies they supply, so do not quote a number.",
+     "locationsNote": "Central Winnipeg warehouse. Their donate-food page does not state how many agencies they supply.",
      "singleAddress": "1085 Winnipeg Avenue, Winnipeg, MB R3E 0S2"
     },
     {
@@ -2531,7 +2531,7 @@
       "Aliments dont l'emballage est abîmé"
      ],
      "pickup": "conditional",
-     "pickupNote": "« Nous offrons le transport des dons sous certaines conditions, contactez-nous pour plus de détails. » 418-682-5061 ou operations@moissonquebec.com. Source lue: https://moissonquebec.com/don-de-denrees/",
+     "pickupNote": "« Nous offrons le transport des dons sous certaines conditions, contactez-nous pour plus de détails. » 418-682-5061 ou operations@moissonquebec.com. Plus de détails: https://moissonquebec.com/don-de-denrees/",
      "taxReceipt": "",
      "phone": "418-682-5061",
      "singleAddress": "2909, avenue Kepler, Québec, QC G1X 3V4",
@@ -2552,7 +2552,7 @@
       "Claviers et souris"
      ],
      "pickup": "conditional",
-     "pickupNote": "Cueillette gratuite à partir de 15 appareils; pour de plus petites quantités, il faut les contacter pour convenir d'une solution. Ils acceptent les dons de particuliers autant que d'entreprises. Dons: 1 877 617-6737 (option 1) ou don@opeq.qc.ca. Source lue: https://www.opeq.qc.ca/donner/",
+     "pickupNote": "Cueillette gratuite à partir de 15 appareils; pour de plus petites quantités, il faut les contacter pour convenir d'une solution. Ils acceptent les dons de particuliers autant que d'entreprises. Dons: 1 877 617-6737 (option 1) ou don@opeq.qc.ca. Plus de détails: https://www.opeq.qc.ca/donner/",
      "taxReceipt": "",
      "phone": "418 843-5963",
      "singleAddress": "",
@@ -2569,7 +2569,7 @@
       "Articles divers (chute de dons extérieure accessible 24/7)"
      ],
      "pickup": "conditional",
-     "pickupNote": "Cueillette de meubles et d'électroménagers seulement, et uniquement sur sélection: on décrit les articles au coordonnateur de l'atelier des meubles (photo appréciée) et celui-ci détermine ce qu'il ira chercher. Territoire desservi: ville de Québec. Atelier des meubles: 418 683-4083. Leur site précise que l'atelier « ne remplace en aucun cas la cueillette des encombrants de la Ville de Québec ». Source lue: https://sebv.ca/donner/",
+     "pickupNote": "Cueillette de meubles et d'électroménagers seulement, et uniquement sur sélection: on décrit les articles au coordonnateur de l'atelier des meubles (photo appréciée) et celui-ci détermine ce qu'il ira chercher. Territoire desservi: ville de Québec. Atelier des meubles: 418 683-4083. Leur site précise que l'atelier « ne remplace en aucun cas la cueillette des encombrants de la Ville de Québec ». Plus de détails: https://sebv.ca/donner/",
      "taxReceipt": "",
      "phone": "418 683-4083",
      "singleAddress": "155, av. du Sacré-Coeur, Québec, QC G1N 2W3",
@@ -2593,7 +2593,7 @@
       "Livres vendus par les clubs de livres"
      ],
      "pickup": "none",
-     "pickupNote": "Dépôt seulement, au comptoir de n'importe laquelle de leurs bibliothèques. Pour un don important (plus de 100 documents ou 3 boîtes), il faut contacter la Bibliothèque de Québec au préalable pour l'informer de la nature du don et de la date de livraison. Source lue: https://www.bibliothequedequebec.qc.ca/politiques/dons.aspx",
+     "pickupNote": "Dépôt seulement, au comptoir de n'importe laquelle de leurs bibliothèques. Pour un don important (plus de 100 documents ou 3 boîtes), il faut contacter la Bibliothèque de Québec au préalable pour l'informer de la nature du don et de la date de livraison. Plus de détails: https://www.bibliothequedequebec.qc.ca/politiques/dons.aspx",
      "taxReceipt": "",
      "phone": "",
      "singleAddress": "",
@@ -2608,7 +2608,7 @@
       "Bijoux et vêtements de très bonne qualité, apportés directement à la friperie"
      ],
      "pickup": "none",
-     "pickupNote": "Dépôt seulement: dans leurs boîtes de dons réparties dans la ville de Québec, ou directement à la friperie (bijoux et articles de très bonne qualité, du lundi au vendredi entre 10 h et 16 h). Aucun service de cueillette n'est annoncé. Source lue: https://www.caferencontre.org/portfolio/friperie/",
+     "pickupNote": "Dépôt seulement: dans leurs boîtes de dons réparties dans la ville de Québec, ou directement à la friperie (bijoux et articles de très bonne qualité, du lundi au vendredi entre 10 h et 16 h). Aucun service de cueillette n'est annoncé. Plus de détails: https://www.caferencontre.org/portfolio/friperie/",
      "taxReceipt": "",
      "phone": "418 266 0261",
      "singleAddress": "810, rue Saint-Joseph Est, Québec, QC G1K 3C9",
@@ -2720,7 +2720,7 @@
       "Armes"
      ],
      "pickup": "none",
-     "pickupNote": "Leur page de dons est explicite: « Please note that we do not offer home pick-ups. » Un service distinct d'inscription à une collecte à domicile existe à collecteadomicile.renaissancequebec.ca avec vérification par code postal, mais cette page ne s'est pas chargée lors de la vérification — l'admissibilité des codes postaux de Québec n'est PAS confirmée. Apportez vos articles en magasin. Ils précisent aussi que la liste d'articles n'est pas exhaustive et que le préposé peut refuser un article.",
+     "pickupNote": "Leur page de dons est explicite: « Please note that we do not offer home pick-ups. » Un service distinct d'inscription à une collecte à domicile existe à collecteadomicile.renaissancequebec.ca avec vérification par code postal, mais nous n'avons pas pu ouvrir cette page. Nous ne pouvons donc pas confirmer que les codes postaux de Québec sont admissibles. Apportez vos articles en magasin. Ils précisent aussi que la liste d'articles n'est pas exhaustive et que le préposé peut refuser un article.",
      "taxReceipt": "",
      "phone": "418 204-2811",
      "singleAddress": "",
@@ -2771,7 +2771,7 @@
    "slug": "hamilton",
    "name": "Hamilton",
    "prov": "Ontario",
-   "localNote": "Two things are genuinely Hamilton-specific and both are verified on the operators' own sites. First, Drop 'n' Shop is run by Community Living Hamilton in partnership with the City, sited at the East Mountain Community Recycling Centre at 37 Kilbride Rd — so the good things and the rest go in one trip, and donation hours there run 8am–6pm, an hour either side of the store's own 9am–5pm. Second, if you have furniture, the picture narrows fast: the only at-the-door collection this check could confirm for Hamilton is St. Vincent de Paul's Parkdale store, whose own page states free pickup across upper and lower Hamilton, Ancaster, Dundas, Stoney Creek, Waterdown, Aldershot, Burlington and Oakville. Habitat ReStore takes large building materials and furniture but does not describe a pickup service — it only publishes a pickup contact, so call before assuming. Everyone else verified here is drop-off only or silent on the question. Do not write that \"most national chains refuse furniture\" as a Hamilton fact: the chains whose refusal lists say that (Salvation Army, Talize, Diabetes Canada) are not all confirmed to operate here.",
+   "localNote": "Two things are genuinely Hamilton-specific and both are verified on the operators' own sites. First, Drop 'n' Shop is run by Community Living Hamilton in partnership with the City, sited at the East Mountain Community Recycling Centre at 37 Kilbride Rd — so the good things and the rest go in one trip, and donation hours there run 8am–6pm, an hour either side of the store's own 9am–5pm. Second, if you have furniture, the picture narrows fast: the only at-the-door collection we could confirm for Hamilton is St. Vincent de Paul's Parkdale store, whose own page states free pickup across upper and lower Hamilton, Ancaster, Dundas, Stoney Creek, Waterdown, Aldershot, Burlington and Oakville. Habitat ReStore takes large building materials and furniture but does not describe a pickup service — it only publishes a pickup contact, so call before assuming. Everyone else verified here is drop-off only or silent on the question. Salvation Army, Talize and Diabetes Canada all refuse furniture on their own lists, but we have not confirmed that all three operate in Hamilton.",
    "orgs": [
     {
      "name": "St. Vincent de Paul Society — Hamilton Parkdale Store",
@@ -2792,7 +2792,7 @@
      "pickupNote": "Free pickup is stated on their own store page, with the service area given as \"Hamilton (upper/lower), Ancaster, Dundas, Stoney Creek, Waterdown, Aldershot, Burlington and Oakville.\" Book by phone.",
      "taxReceipt": "unknown",
      "phone": "905-549-3902",
-     "locationsNote": "Their site lists three stores: Hamilton – Parkdale, Hamilton West – Barton St, and Dunnville. Only the Parkdale page loaded, so only its details are published here; link readers to https://ssvphamiltonpc.org/ for the others. Parkdale hours as published: Tue–Fri 10:00am–4:30pm, Sat 10:00am–4:00pm (donations accepted Sat 10:00am–2:00pm), closed Sunday and Monday.",
+     "locationsNote": "Their site lists three stores: Hamilton – Parkdale, Hamilton West – Barton St, and Dunnville. We could only open the Parkdale page, so only its details are given here. See https://ssvphamiltonpc.org/ for the others. Parkdale hours as published: Tue–Fri 10:00am–4:30pm, Sat 10:00am–4:00pm (donations accepted Sat 10:00am–2:00pm), closed Sunday and Monday.",
      "singleAddress": "200 Parkdale Avenue North at Britannia, Hamilton, ON"
     },
     {
@@ -2809,10 +2809,10 @@
       "No refusal list is published."
      ],
      "pickup": "unknown",
-     "pickupNote": "DOWNGRADED from the researcher's \"conditional\". Their page says to email AccTech@mcmaster.ca \"to arrange a pick-up or drop-off of items on campus\" — that is campus collection, not a home pickup, and nothing on the page says they will come to a residential address. Email first.",
+     "pickupNote": "Their page says to email AccTech@mcmaster.ca \"to arrange a pick-up or drop-off of items on campus\" — that is campus collection, not a home pickup, and nothing on the page says they will come to a residential address. Email first.",
      "taxReceipt": "unknown",
      "phone": "(905) 525-9140 ext. 24740",
-     "locationsNote": "Run on McMaster's campus. The page states \"McMaster-owned and personal technology is welcome,\" which is why this is included as open to the public — but it does not spell out a public drop-off point, so tell readers to email before travelling.",
+     "locationsNote": "Run on McMaster's campus. The page states \"McMaster-owned and personal technology is welcome,\" so the public can donate, but it does not spell out a public drop-off point. Email before travelling.",
      "singleAddress": "",
      "restricted": "University drop-off logistics rather than a residential donation service."
     },
@@ -2875,7 +2875,7 @@
      "pickupNote": "No pickup service is described. Two rules matter before you load the car: there is a two-bag limit on clothing donations, and \"Furniture donations must be pre-approved before drop-off\" — arrange that first on the number below.",
      "taxReceipt": "unknown",
      "phone": "905.972.9485 x2210",
-     "locationsNote": "Drop-off is at 155 Cannon Street East, Hamilton, 9:00am–3:00pm Monday to Friday. This address is the publicly advertised donation drop-off published on their own donate page, not a shelter location — Good Shepherd's residential and women's services addresses are not listed here and must not be added.",
+     "locationsNote": "Drop-off is at 155 Cannon Street East, Hamilton, 9:00am–3:00pm Monday to Friday. This is the donation drop-off address on their own donate page, not a shelter location. The addresses of Good Shepherd's residential and women's services are deliberately not listed here.",
      "singleAddress": "155 Cannon Street East, Hamilton"
     },
     {
@@ -2906,7 +2906,7 @@
      "pickupNote": "No pickup service is described anywhere on their donation page — it describes taking donations to a Donation Centre, where \"our Donation Attendant will be there to accept your donation.\"",
      "taxReceipt": "unknown",
      "phone": "",
-     "locationsNote": "Hamilton presence confirmed on their own About page, which names Hamilton among the regions they operate in. Their locator page states they operate \"over 45 Donation Centres across Southern Ontario\" but the interactive list does not render, so no Hamilton address could be read. Link to https://www.goodwillindustries.ca/donation-centre-locator/ and let readers search.",
+     "locationsNote": "Hamilton presence confirmed on their own About page, which names Hamilton among the regions they operate in. Their locator page states they operate \"over 45 Donation Centres across Southern Ontario\" but we could not read the list on that page, so we have no Hamilton address to give you. Search for one at https://www.goodwillindustries.ca/donation-centre-locator/.",
      "singleAddress": ""
     },
     {
@@ -2937,10 +2937,10 @@
       "No list of refused items is published on their site. Contact the ReStore before bringing anything large or unusual."
      ],
      "pickup": "unknown",
-     "pickupNote": "DOWNGRADED from the researcher's \"conditional\". Neither their donation page nor their ReStore page describes a pickup service, free or paid. What is on the page is a pickup contact: restorepickups@habitathamilton.ca and 905-560-6707 ext. 104. Email or call to ask whether they will collect and on what terms — do not promise readers a pickup.",
+     "pickupNote": "Neither their donation page nor their ReStore page describes a pickup service, free or paid. What is on the page is a pickup contact: restorepickups@habitathamilton.ca and 905-560-6707 ext. 104. Email or call to ask whether they will collect and on what terms. Do not count on a pickup.",
      "taxReceipt": "yes",
      "phone": "905-560-6707 ext. 104",
-     "locationsNote": "Two ReStores, both addresses confirmed on their own site: 285 Nash Road North, Unit 1, Hamilton, ON L8H 7P4 and 1525 Stone Church Rd E, Hamilton, ON L8W 3P8. DO NOT PUBLISH HOURS: their own two pages contradict each other — the donation page says Mon–Sat 9am–5pm, the ReStore page says Mon–Fri 10am–6pm, Sat 9am–5pm. Tell readers to check the site or phone ahead.",
+     "locationsNote": "Two ReStores, both addresses confirmed on their own site: 285 Nash Road North, Unit 1, Hamilton, ON L8H 7P4 and 1525 Stone Church Rd E, Hamilton, ON L8W 3P8. Their own two pages give different hours. The donation page says Mon to Sat 9am to 5pm. The ReStore page says Mon to Fri 10am to 6pm and Sat 9am to 5pm. Check their site or phone before you go.",
      "singleAddress": ""
     },
     {
@@ -2962,10 +2962,10 @@
       "Car seats"
      ],
      "pickup": "unknown",
-     "pickupNote": "There is an online form to schedule a donation pickup, but their page does not state whether donor pickup is free or which areas it covers. CRITICAL, and the researcher got this right: the $200–$400 figures on that page are DELIVERY charges paid by the families receiving furniture, not by donors. Do not let the page imply a donor fee. Confirm terms at furniture@safetynetservices.ca or 905-845-7233.",
+     "pickupNote": "There is an online form to schedule a donation pickup, but their page does not state whether donor pickup is free or which areas it covers. The $200 to $400 figures on that page are delivery charges paid by the families receiving furniture, not by donors. Confirm terms at furniture@safetynetservices.ca or 905-845-7233.",
      "taxReceipt": "unknown",
      "phone": "905-845-7233",
-     "locationsNote": "No public storefront. Hamilton is confirmed in their service area on their own page (\"Mississauga, Hamilton add $50 for extra distance\"), alongside Oakville, Halton and Mississauga. The researcher's charity BN number was not verified and has been removed.",
+     "locationsNote": "No public storefront. Hamilton is confirmed in their service area on their own page (\"Mississauga, Hamilton add $50 for extra distance\"), alongside Oakville, Halton and Mississauga. We could not verify their charity registration number.",
      "singleAddress": "",
      "restricted": "Works by Ontario Works / ODSP referral rather than public donation, and its $200–$400 charge is a delivery fee paid by the receiving family — not a donor pickup fee."
     },
@@ -2996,7 +2996,7 @@
      "pickupNote": "Stated plainly on their own donation page: \"Talize unfortunately doesn't offer home pick-ups.\" Drop off bagged items at the store's Donation Centre.",
      "taxReceipt": "unknown",
      "phone": "",
-     "locationsNote": "Their own locations page lists 15 stores (13 in Ontario, 2 in BC) and Hamilton is one of them, but the Hamilton address and donation hours did not render. Link to https://talize.com/locations/ rather than publishing an address.",
+     "locationsNote": "Their own locations page lists 15 stores (13 in Ontario, 2 in BC) and Hamilton is one of them, but we could not read the Hamilton address or donation hours. Look them up at https://talize.com/locations/.",
      "singleAddress": ""
     },
     {
@@ -3022,7 +3022,7 @@
      "pickupNote": "No pickup service is described. Donations are handed in at the Community Donation Centre at the store, open Mon–Sat 9:00am–9:00pm and Sun 9:00am–7:00pm.",
      "taxReceipt": "unknown",
      "phone": "(905) 318-0409",
-     "locationsNote": "This one store's address, phone and donation hours are confirmed on the company's own store page. The researcher's claim of a second Hamilton store and a Stoney Creek store could not be confirmed and has been removed — link to the Value Village store finder instead. Important and confirmed on the page: donations here \"benefit Diabetes Canada\" — Value Village is a for-profit retailer that pays a nonprofit partner for the goods, so this is not a direct charitable donation and no tax receipt is offered.",
+     "locationsNote": "This one store's address, phone and donation hours are confirmed on the company's own store page. We could not confirm a second Hamilton store or a Stoney Creek store, so use the Value Village store finder to look for others. Donations here \"benefit Diabetes Canada\" — Value Village is a for-profit retailer that pays a nonprofit partner for the goods, so this is not a direct charitable donation and no tax receipt is offered.",
      "singleAddress": "530 Fennell Avenue East, Hamilton, ON L8V 1S9",
      "notCharity": "A for-profit retailer, not a charity. It pays a nonprofit partner for donated goods — the partner differs by store, so ask at the door if that matters to you."
     }
@@ -3342,7 +3342,7 @@
      "pickupNote": "No home pickup service is mentioned anywhere on their donation page. Treat this as drop-off only unless you confirm otherwise with a local donation centre.",
      "taxReceipt": "unknown",
      "phone": "",
-     "locationsNote": "Their locator page states that \"Goodwill, Ontario Great Lakes operates over 45 Donation Centres across Southern Ontario.\" Use the locator at goodwillindustries.ca/donation-centre-locator/ to find the nearest one - the locator is loaded by script and publishes no fetchable address list, so no specific Kitchener-Waterloo address could be confirmed from their own site.",
+     "locationsNote": "Their locator page states that \"Goodwill, Ontario Great Lakes operates over 45 Donation Centres across Southern Ontario.\" Use the locator at goodwillindustries.ca/donation-centre-locator/ to find the nearest one. We could not confirm a specific Kitchener-Waterloo address from their own site.",
      "singleAddress": ""
     },
     {
@@ -3383,7 +3383,7 @@
    "slug": "london",
    "name": "London",
    "prov": "Ontario",
-   "localNote": "London's practical problem is furniture. Only two organizations on this page will come to a house for it, and only one of them — St. Vincent de Paul — will take an actual couch, on a fixed neighbourhood rota (Monday northeast, Tuesday northwest, Thursday southwest, Friday southeast). Habitat's no-cost collection is a pre-renovation salvage crew for cabinets, doors and sinks, not a moving service. Everyone else in this city refuses furniture outright: Diabetes Canada, Talize and Goodwill all name it explicitly, and Goodwill draws the line at 50 lbs. So the honest shape of a London page is: furniture goes to SSVP or it goes in a truck to TRY Recycling and costs money; clothing and small goods have four good homes; electronics that nobody wants go to the EPRA finder.",
+   "localNote": "London's practical problem is furniture. Only two organizations on this page will come to a house for it, and only one of them — St. Vincent de Paul — will take an actual couch, on a fixed neighbourhood rota (Monday northeast, Tuesday northwest, Thursday southwest, Friday southeast). Habitat's no-cost collection is a pre-renovation salvage crew for cabinets, doors and sinks, not a moving service. Everyone else in this city refuses furniture outright: Diabetes Canada, Talize and Goodwill all name it explicitly, and Goodwill draws the line at 50 lbs. In short: furniture goes to SSVP or it goes in a truck to TRY Recycling and costs money; clothing and small goods have four good homes; electronics that nobody wants go to the EPRA finder.",
    "orgs": [
     {
      "name": "Diabetes Canada — Declutter for Diabetes",
@@ -3410,7 +3410,7 @@
      "pickup": "conditional",
      "pickupNote": "Free home collection, but only when they have a scheduled run in your area — enter your postal code on their site to check. Items must be in sealed bags or boxes under 40 lb and left on the doorstep; loose items are not collected.",
      "phone": "1-800-505-5525",
-     "locationsNote": "National program operating as National Diabetes Trust. No London street address to publish — donors either book a pickup or use the donation bin finder on their site.",
+     "locationsNote": "National program operating as National Diabetes Trust. There is no London street address. Book a pickup or use the donation bin finder on their site.",
      "singleAddress": "",
      "taxReceipt": "unknown"
     },
@@ -3454,9 +3454,9 @@
      ],
      "refuses": [],
      "pickup": "conditional",
-     "pickupNote": "Their Mission Store page does describe a donation pickup request submitted through an online form, with conditions around item weight and whether the residence is accessible — this contradicts the researcher, who said no pickup exists. I read the existence of the form but not its full terms, so phone 519-433-2807 to confirm what they will collect before relying on it.",
+     "pickupNote": "Their Mission Store page does describe a donation pickup request submitted through an online form, with conditions around item weight and whether the residence is accessible. We have not seen the full terms, so phone 519-433-2807 to confirm what they will collect before relying on it.",
      "phone": "519-433-2807",
-     "locationsNote": "One London store. Hours from their own page: Monday to Friday 9:00 AM to 6:00 PM, Saturday 10:00 AM to 5:00 PM. Their Emergency Voucher Program runs Monday to Thursday 9am to 1pm, which means donated goods can be issued directly to someone in need rather than only sold. Their site points to an 'Accepted and Non-Accepted Items for Donations' PDF that I did not open — so the accepts list above is deliberately short, and the page should link the PDF rather than list items I have not read.",
+     "locationsNote": "One London store. Hours from their own page: Monday to Friday 9:00 AM to 6:00 PM, Saturday 10:00 AM to 5:00 PM. Their Emergency Voucher Program runs Monday to Thursday 9am to 1pm, which means donated goods can be issued directly to someone in need rather than only sold. Their site has an 'Accepted and Non-Accepted Items for Donations' PDF. We have not opened it, so our list of what they take is deliberately short. Check the PDF on their site before you go.",
      "singleAddress": "4-797 York St, London, Ontario N5W 6A8",
      "taxReceipt": "unknown"
     },
@@ -3482,9 +3482,9 @@
      ],
      "refuses": [],
      "pickup": "conditional",
-     "pickupNote": "Their book-my-pick-up page is open to households as well as businesses but states: 'programs have minimum requirements for pick-ups. If your request doesn't meet our minimum requirements - we will be in touch to arrange a customized solution.' The minimums and any fees are not published. For a normal household load the route is drop-off, via their location finder. Their site does NOT state that drop-off is free, so do not claim it is.",
+     "pickupNote": "Their book-my-pick-up page is open to households as well as businesses but states: 'programs have minimum requirements for pick-ups. If your request doesn't meet our minimum requirements - we will be in touch to arrange a customized solution.' The minimums and any fees are not published. For a normal household load the route is drop-off, via their location finder. Their site does not say that drop-off is free, so ask first.",
      "phone": "1-833-FOR-EPRA",
-     "locationsNote": "EPRA is an industry-led not-for-profit running the regulated Ontario program; there is no single address. Link to https://recyclemyelectronics.ca/on/drop-off-locations/. IMPORTANT: the location list renders dynamically and I could not confirm a specific London drop-off site, so publish the finder link and nothing more. This is still the right destination for the TVs, monitors and dead electronics that Diabetes Canada, Goodwill and the thrift chains all turn away.",
+     "locationsNote": "EPRA is an industry-led not-for-profit running the regulated Ontario program; there is no single address. Find a drop-off site at https://recyclemyelectronics.ca/on/drop-off-locations/ (we could not confirm a specific London site). This is still the right destination for the TVs, monitors and dead electronics that Diabetes Canada, Goodwill and the thrift chains all turn away.",
      "singleAddress": "",
      "taxReceipt": "unknown",
      "notCharity": "A regulated recycling program, not a charity. Electronics are dismantled and recycled, not reused."
@@ -3511,9 +3511,9 @@
       "Blinds, tanks or building materials"
      ],
      "pickup": "conditional",
-     "pickupNote": "Furniture pickup by truck, arranged in advance. Call (519) 438-7071 or email donations585york@gmail.com with photos of the furniture, the pickup address and a contact phone number. The truck runs on a neighbourhood schedule quoted on their donations page: Monday Northeast, Tuesday Northwest, Thursday Southwest, Friday Southeast. No fee is mentioned anywhere on the page, but the page never uses the word 'free' — do not badge this as free pickup. Drop-off at 585 York Street, Monday to Friday 9am-4pm.",
+     "pickupNote": "Furniture pickup by truck, arranged in advance. Call (519) 438-7071 or email donations585york@gmail.com with photos of the furniture, the pickup address and a contact phone number. The truck runs on a neighbourhood schedule quoted on their donations page: Monday Northeast, Tuesday Northwest, Thursday Southwest, Friday Southeast. No fee is mentioned anywhere on the page, but the page never says the pickup is free either, so ask when you call. Drop-off at 585 York Street, Monday to Friday 9am-4pm.",
      "phone": "(519) 438-7071",
-     "locationsNote": "One London address verified on their own site: 585 York Street. The researcher's second store (1005 Elias St, 519-433-9210, 'opened 1996') could NOT be verified — the thrift store page 404s at every URL tried, and the homepage mentions a Thrift Store section without publishing addresses. I removed it. Their donations page lists only York Street.",
+     "locationsNote": "One London address verified on their own site: 585 York Street. We could not verify a second store. Their homepage mentions a thrift store without giving an address, and their donations page lists only York Street.",
      "singleAddress": "585 York Street, London, ON N6B 1R6",
      "taxReceipt": "unknown"
     },
@@ -3529,7 +3529,7 @@
      "pickup": "none",
      "pickupNote": "Donations require an appointment. Their page states verbatim: 'Needed Item Donations Now Require an Appointment', and that the former donation centre on Wellington is closed. Book at https://www.anovafuture.org/donation-appointment-form/ or contact donations@anovafuture.org / 519-642-3003 ext. 2266. Do not turn up unannounced.",
      "phone": "519-642-3003 ext. 2266",
-     "locationsNote": "Anova supports survivors of gender-based violence and operates shelters whose locations are not published. DELIBERATE OMISSION: their site does show an administrative office address, and I have withheld it — publishing any street address next to a shelter's name invites people to arrive at the wrong place and blurs a boundary the organization maintains on purpose. Route everything through the appointment form. Their 24/7 crisis and support line is 1-800-265-1576; do not present a crisis line as a donation line.",
+     "locationsNote": "Anova supports survivors of gender-based violence and operates shelters whose locations are not published. We deliberately give no street address here, so that nobody arrives at the wrong place. Phone 519-642-3003 ext. 2266 or use the appointment form first. Their 24/7 crisis and support line is 1-800-265-1576. It is not a donation line.",
      "taxReceipt": "unknown"
     },
     {
@@ -3564,9 +3564,9 @@
       "Weapons"
      ],
      "pickup": "unknown",
-     "pickupNote": "Their donate page describes drop-off at a Donation Centre and never mentions a home pickup service. Do not imply one exists. They also state plainly: 'All donations must be clean and in resale condition.'",
+     "pickupNote": "Their donate page describes drop-off at a Donation Centre and never mentions a home pickup service. Do not count on one. They also state plainly: 'All donations must be clean and in resale condition.'",
      "phone": "519-850-9000",
-     "locationsNote": "London presence is confirmed on their own about page, which names London in the list of communities served, and their head office address is in London. Their locator page states 'Goodwill, Ontario Great Lakes operates over 45 Donation Centres across Southern Ontario' — but the actual location list renders dynamically and showed only a 'Loading…' placeholder, so I could NOT verify a single specific London donation centre address. Link to their locator at https://www.goodwillindustries.ca/donation-centre-locator/ and publish no London street address. The researcher's figure was unsourced; 'over 45' is their own wording. Head office: 255 Horton Street East, 2nd Floor, London, Ontario N6B 1L1.",
+     "locationsNote": "London presence is confirmed on their own about page, which names London in the list of communities served, and their head office address is in London. Their locator page states 'Goodwill, Ontario Great Lakes operates over 45 Donation Centres across Southern Ontario', but we could not load the list, so we could not verify a specific London donation centre address. Use their locator at https://www.goodwillindustries.ca/donation-centre-locator/ to find one. Head office: 255 Horton Street East, 2nd Floor, London, Ontario N6B 1L1.",
      "singleAddress": "",
      "taxReceipt": "unknown"
     },
@@ -3598,9 +3598,9 @@
       "Food waste"
      ],
      "pickup": "none",
-     "pickupNote": "NOT A CHARITY. This is a commercial facility that charges by weight and by item, and it must be presented that way or the page misleads. Prices read on their site: minimum charge $31.45 covering up to 190kg of mixed materials; household items $143.00/tonne; large items $9.95/item; mattresses $16.25/unit; electronics and metal free. Prices change — the page should say 'verify current pricing before you load the car' and link out rather than lean on these figures.",
+     "pickupNote": "This is not a charity. It is a commercial facility that charges by weight and by item. Prices on their site when we checked: minimum charge $31.45 covering up to 190kg of mixed materials; household items $143.00/tonne; large items $9.95/item; mattresses $16.25/unit; electronics and metal free. Prices change, so verify current pricing on their site before you load the car.",
      "phone": "519-457-1566",
-     "locationsNote": "Two sites: London North at 21463 Clarke Rd, Arva, ON N0M 1C0 and London South at 3544 Dingman Drive, London, ON N6E 3X1. Weekday hours 7AM-5PM at both; weekend hours differ, so link to their site.",
+     "locationsNote": "Two sites: London North at 21463 Clarke Rd, Arva, ON N0M 1C0 and London South at 3544 Dingman Drive, London, ON N6E 3X1. Weekday hours 7AM-5PM at both; weekend hours differ, so check their site.",
      "singleAddress": "",
      "taxReceipt": "unknown",
      "notCharity": "A commercial recycling business, not a charity. They charge to take material.",
@@ -3822,11 +3822,11 @@
       "Dehumidifiers"
      ],
      "pickup": "none",
-     "pickupNote": "Residents drop off at a collection site or participating retail partner. The \"Book My Pick Up\" link on their site sits under their Business section, not residential. I could NOT confirm on their site that residential drop-off is free of charge — do not print a fee claim either way.",
+     "pickupNote": "Residents drop off at a collection site or participating retail partner. The \"Book My Pick Up\" link on their site sits under their Business section, not residential. We could not confirm on their site whether residential drop-off is free, so ask before you go.",
      "taxReceipt": "no",
      "phone": "",
      "singleAddress": "",
-     "locationsNote": "Many approved drop-off locations across Nova Scotia — link to the \"Where Can I Recycle?\" locator at recyclemyelectronics.ca/ns/where-can-i-recycle/ rather than naming sites. They describe themselves as \"an industry-led, not-for-profit organization that operates regulated recycling programs across Canada.\"",
+     "locationsNote": "There are many approved drop-off locations across Nova Scotia. Find one with the \"Where Can I Recycle?\" locator at recyclemyelectronics.ca/ns/where-can-i-recycle/. They describe themselves as \"an industry-led, not-for-profit organization that operates regulated recycling programs across Canada.\"",
      "notCharity": "A regulated recycling program, not a charity. Electronics are dismantled and recycled, not reused."
     },
     {
@@ -3852,7 +3852,7 @@
      "taxReceipt": "no",
      "phone": "",
      "singleAddress": "",
-     "locationsNote": "Drop off at any branch across Halifax Regional Municipality — link to their branch list at halifax.bibliocommons.com/locations rather than naming branches."
+     "locationsNote": "Drop off at any branch across Halifax Regional Municipality. Their branch list is at halifax.bibliocommons.com/locations."
     },
     {
      "name": "Salvation Army Thrift Store",
@@ -3936,7 +3936,7 @@
      "taxReceipt": "unknown",
      "phone": "",
      "singleAddress": "",
-     "locationsNote": "Two Community Donation Centres in the Halifax area — Halifax (Bayers Lake) and Bedford (Bedford Commons). Those two are named on Big Brothers Big Sisters of Greater Halifax's own donation page. Value Village's store finder would not render, so I could not confirm street addresses, phone numbers or hours: link readers to the finder at valuevillage.ca rather than printing an address.",
+     "locationsNote": "Two Community Donation Centres in the Halifax area — Halifax (Bayers Lake) and Bedford (Bedford Commons). Those two are named on Big Brothers Big Sisters of Greater Halifax's own donation page. We could not open Value Village's store finder, so we could not confirm street addresses, phone numbers or hours. Look them up with the finder at valuevillage.ca before you go.",
      "notCharity": "A for-profit retailer, not a charity. It pays a nonprofit partner for donated goods — the partner differs by store, so ask at the door if that matters to you."
     },
     {
@@ -3959,7 +3959,7 @@
      "taxReceipt": "unknown",
      "phone": "902-406-2499",
      "singleAddress": "",
-     "locationsNote": "Two shops: 1595 Dresden Row, Halifax, NS B3J 2K4 (Mon–Fri 11:00 am–5:30 pm, Sat 10:00 am–5:00 pm, Sun 11:00 am–4:00 pm) and 942 Cole Harbour Road, Dartmouth, NS B2V 1E6 (phone 902-404-1650). The Dartmouth hours are laid out ambiguously on their site and differ from Halifax's — link to their location page rather than printing them. Their homepage describes Venture Thrift as \"a social enterprise that is owned and operated by Affirmative Ventures, a non-profit that provides job development to individuals experiencing barriers to work.\""
+     "locationsNote": "Two shops: 1595 Dresden Row, Halifax, NS B3J 2K4 (Mon–Fri 11:00 am–5:30 pm, Sat 10:00 am–5:00 pm, Sun 11:00 am–4:00 pm) and 942 Cole Harbour Road, Dartmouth, NS B2V 1E6 (phone 902-404-1650). The Dartmouth hours are unclear on their site and differ from Halifax's, so check their location page before you go. Their homepage describes Venture Thrift as \"a social enterprise that is owned and operated by Affirmative Ventures, a non-profit that provides job development to individuals experiencing barriers to work.\""
     }
    ]
   },
@@ -4031,7 +4031,7 @@
      "pickupNote": "Their site lists the furniture pick-up service as temporarily paused, so plan to drop off. Email photos of your items to win@womeninneed.ca first so they can tell you whether the pieces are likely to be accepted.",
      "taxReceipt": "unknown",
      "phone": "250-590-5137",
-     "locationsNote": "Donation Centre at 555 Ardersier Rd, Victoria takes clothing, accessories, linens and housewares. Furniture goes through the Home Shop at 1803 Cook St. Administrative office is 785 Pandora Ave, Victoria BC V8W 1N9 (250-480-4006) - not a drop-off point. Their charitable status and tax receipting are not stated on the pages checked; ask them directly if you need a receipt.",
+     "locationsNote": "Donation Centre at 555 Ardersier Rd, Victoria takes clothing, accessories, linens and housewares. Furniture goes through the Home Shop at 1803 Cook St. Administrative office is 785 Pandora Ave, Victoria BC V8W 1N9 (250-480-4006) - not a drop-off point. We could not find their charitable status or tax receipt policy on their site, so ask them directly if you need a receipt.",
      "singleAddress": "",
      "checked": "2026-12-15",
      "sources": [
@@ -4111,7 +4111,7 @@
      ],
      "refuses": [],
      "pickup": "unknown",
-     "pickupNote": "No pickup service is described. Drop-off at authorized locations found through their \"Where Can I Recycle?\" finder. Any drop-off fee is not stated on the pages checked - confirm with the depot.",
+     "pickupNote": "No pickup service is described. Drop-off at authorized locations found through their \"Where Can I Recycle?\" finder. We could not find whether there is a drop-off fee, so confirm with the depot.",
      "taxReceipt": "no",
      "phone": "",
      "locationsNote": "A province-wide BC network of authorized drop-off locations, found through the location finder at recyclemyelectronics.ca/bc. This is not a charity: the site states \"We are Electronic Products Recycling Association (EPRA), an industry-led, not-for-profit organization that operates regulated recycling programs across Canada.\" No tax receipt. Use it for electronics a thrift shop has already turned down.",
@@ -4178,7 +4178,7 @@
      "pickupNote": "No pickup service. Phone the Community Office on 250-592-2927 to arrange delivery of a donation. Items can only be received during office hours, 9am-4pm Monday to Friday. Complete their Donation Form - Goods and bring it with the items.",
      "taxReceipt": "unknown",
      "phone": "250-592-2927",
-     "locationsNote": "Do not publish or seek out a drop-off address for this organization. Phone 250-592-2927 first and they will tell you where and when to bring goods."
+     "locationsNote": "We deliberately give no drop-off address for this organization, so please do not go looking for one. Phone 250-592-2927 first and they will tell you where and when to bring goods."
     }
    ]
   },
@@ -4221,7 +4221,7 @@
      "pickupNote": "Free home collection, but only when they have a scheduled run in your area — enter your postal code on their site to check. Items must be in sealed bags or boxes under 40 lb and left on the doorstep; loose items are not collected.",
      "taxReceipt": "unknown",
      "singleAddress": "",
-     "locationsNote": "Saskatoon presence confirmed by searching their own bin finder at https://declutterfordiabetes.ca/donation-bin, which returned five Saskatoon donation bins within about 2 km of the city centre, including sites on Duchess St, Campus Dr, Osler St and Cumberland Ave S. Bin locations change, so link the finder rather than any one bin. Separately, the Value Village donation door at 302 Cope Lane benefits Diabetes Canada, per the Savers locator.",
+     "locationsNote": "Their own bin finder at https://declutterfordiabetes.ca/donation-bin showed five Saskatoon donation bins within about 2 km of the city centre, including sites on Duchess St, Campus Dr, Osler St and Cumberland Ave S. Bin locations change, so check the finder before you go. Separately, the Value Village donation door at 302 Cope Lane benefits Diabetes Canada, per the Savers locator.",
      "phone": "1-800-505-5525"
     },
     {
@@ -4291,7 +4291,7 @@
      "pickupNote": "Not stated on the donation page. Call before bringing anything bulky.",
      "taxReceipt": "unknown",
      "singleAddress": "485 - 1st Avenue North, Saskatoon, SK S7K 1X5",
-     "locationsNote": "The donation page publishes no drop-off hours, so phone ahead. Worth pairing on the page: EGADZ takes baby and children's items and car seats, which Value Village and the ReStore both explicitly refuse.",
+     "locationsNote": "The donation page publishes no drop-off hours, so phone ahead. EGADZ takes baby and children's items and car seats, which Value Village and the ReStore both explicitly refuse.",
      "phone": "306-931-6644"
     },
     {
@@ -4350,7 +4350,7 @@
      "taxReceipt": "no",
      "taxReceiptNote": "This is a recycling program rather than a charitable donation, and refundable deposits are paid back on beverage containers.",
      "singleAddress": "",
-     "locationsNote": "SARCAN states it operates 73 depots across 65 Saskatchewan communities, so link the depot finder at the top of sarcan.ca rather than naming a branch. One Saskatoon caveat worth spelling out: their own electronics page directs large volumes - more than 25 pieces per day - to a dedicated bulk site, Saskatoon Kochar, 3803 Kochar Ave, Saskatoon SK, (306) 975-0650. That number is the bulk line, not a general donation line, so do not present it as the way to reach SARCAN.",
+     "locationsNote": "SARCAN states it operates 73 depots across 65 Saskatchewan communities, so use the depot finder at the top of sarcan.ca to find one near you. One Saskatoon caveat: their own electronics page directs large volumes - more than 25 pieces per day - to a dedicated bulk site, Saskatoon Kochar, 3803 Kochar Ave, Saskatoon SK, (306) 975-0650. That number is the bulk line, not a general donation line.",
      "phone": "",
      "notCharity": "A recycling program, not a charity. Material is recycled, not passed on to anyone who needs it."
     },
@@ -4454,7 +4454,7 @@
      "pickup": "none",
      "pickupNote": "Drop-off only. The donation page describes bagging or boxing goods and bringing them to a Community Donation Centre during opening hours, and offers no collection service. It states plainly that leaving donations when the centre is closed is illegal, and that attendants may politely decline items.",
      "taxReceipt": "unknown",
-     "taxReceiptNote": "Tax receipts are not addressed anywhere on the donation page. Worth surfacing to readers: Value Village states on that same page that it is a for-profit company, that it pays local nonprofit partners for donated goods, and that shopping in its stores does not support any nonprofit.",
+     "taxReceiptNote": "Tax receipts are not addressed anywhere on the donation page. Value Village states on that same page that it is a for-profit company, that it pays local nonprofit partners for donated goods, and that shopping in its stores does not support any nonprofit.",
      "singleAddress": "",
      "locationsNote": "Two Saskatoon stores, both confirmed on the company's own locator at https://stores.savers.com: 2115 Faithfull Ave, Saskatoon SK S7K 1T8, (306) 668-6161, where donations benefit Saskatchewan Community Living; and 302 Cope Lane, Saskatoon SK S7T 0G3, (306) 955-8702, where donations benefit Diabetes Canada. Both were shown as store and donation centre.",
      "phone": "(306) 668-6161",
@@ -4487,7 +4487,7 @@
      "pickup": "unknown",
      "pickupNote": "Not stated. Call the in-kind donations line first and arrange drop-off with them.",
      "taxReceipt": "unknown",
-     "locationsNote": "Do not publish or seek out a street address for this one. YWCA Saskatoon operates a crisis shelter, and the correct first step is a phone call: (306) 986-4379 for item and in-kind donations, (306) 986-2870 for cash donations, partnerships, or donations requiring a receipt.",
+     "locationsNote": "We deliberately give no street address here, because YWCA Saskatoon operates a crisis shelter. Please do not go looking for one. Phone first: (306) 986-4379 for item and in-kind donations, (306) 986-2870 for cash donations, partnerships, or donations requiring a receipt.",
      "phone": "(306) 986-4379"
     }
    ]
